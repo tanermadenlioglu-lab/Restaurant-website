@@ -15,7 +15,8 @@ const CONFIG = {
   RESTAURANT_NAME: 'La Posada',
   SIGNATURE: 'Ihr Team von La Posada',
   // Werden der Reihe nach probiert, falls eines überlastet ist.
-  GEMINI_MODELS: ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-2.5-flash'],
+  GEMINI_MODELS: ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash-lite'],
+  GEMINI_MAX_SEKUNDEN: 90, // danach aufgeben (Google erlaubt max. 6 Minuten)
   SHEET_NAME: 'Bewertungen',
   MAX_NEW_PER_RUN: 20,
 };
@@ -50,7 +51,10 @@ function einrichten() {
 /** Testet nur Gemini – funktioniert schon, bevor Google den API-Zugang freigibt. */
 function geminiTesten() {
   const reply = entwurf_({ name: 'Anna', stars: 5, text: 'Super leckeres Essen und sehr nette Bedienung!' });
-  SpreadsheetApp.getUi().alert('Gemini funktioniert ✅\n\nBeispiel-Antwort:\n\n' + reply);
+  console.log('Gemini funktioniert ✅ Beispiel-Antwort:\n' + reply);
+  try {
+    SpreadsheetApp.getUi().alert('Gemini funktioniert ✅\n\nBeispiel-Antwort:\n\n' + reply);
+  } catch (e) { /* im Editor gestartet: Antwort steht im Ausführungsprotokoll */ }
 }
 
 /* ---------- Bewertungen holen ---------- */
@@ -154,27 +158,46 @@ function entwurf_(r) {
 
 /** Fragt Gemini; bei Überlastung (429/500/503) neuer Versuch und Ersatz-Modell. */
 function geminiFrage_(prompt) {
+  const start = Date.now();
+  const secs = () => Math.round((Date.now() - start) / 1000);
   let lastError = 'unbekannt';
   for (const model of CONFIG.GEMINI_MODELS) {
-    for (let attempt = 0; attempt < 3; attempt++) {
-      const res = UrlFetchApp.fetch(
-        'https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
-          method: 'post',
-          contentType: 'application/json',
-          headers: { 'x-goog-api-key': geminiKey_() },
-          payload: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
-          muteHttpExceptions: true,
-        });
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      if (secs() > CONFIG.GEMINI_MAX_SEKUNDEN) {
+        throw new Error('Gemini antwortet gerade nicht (Zeitlimit). Bitte später nochmal. Letzter Fehler: ' + lastError);
+      }
+      console.log('Gemini: ' + model + ', Versuch ' + attempt + ' (nach ' + secs() + ' s)');
+      let res;
+      try {
+        res = UrlFetchApp.fetch(
+          'https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
+            method: 'post',
+            contentType: 'application/json',
+            headers: { 'x-goog-api-key': geminiKey_() },
+            payload: JSON.stringify({
+              contents: [{ parts: [{ text: prompt }] }],
+              generationConfig: { maxOutputTokens: 1024 },
+            }),
+            muteHttpExceptions: true,
+          });
+      } catch (e) {
+        lastError = 'Verbindung: ' + e.message;
+        console.log(lastError);
+        continue;
+      }
       const code = res.getResponseCode();
       let data = {};
       try { data = JSON.parse(res.getContentText()); } catch (e) {}
-      if (code === 200 && data.candidates && data.candidates[0].content) {
-        return data.candidates[0].content.parts.map(p => p.text).join('').trim();
+      const parts = data.candidates && data.candidates[0].content && data.candidates[0].content.parts;
+      if (code === 200 && parts) {
+        console.log('Gemini OK: ' + model + ' nach ' + secs() + ' s');
+        return parts.map(p => p.text || '').join('').trim();
       }
       lastError = (data.error && data.error.message) || ('HTTP ' + code);
-      if (code === 404) break;                                   // Modell gibt es nicht -> nächstes
-      if ([429, 500, 503].indexOf(code) < 0) throw new Error(lastError); // z. B. falscher Schlüssel
-      Utilities.sleep(2000 * (attempt + 1));                     // kurz warten, nochmal
+      console.log('Gemini Fehler ' + code + ': ' + lastError);
+      if (code === 400 || code === 401 || code === 403) throw new Error(lastError); // z. B. falscher Schlüssel
+      if (code === 404) break;                                                      // Modell fehlt -> nächstes
+      Utilities.sleep(2000);
     }
   }
   throw new Error('Gemini ist gerade überlastet, bitte später nochmal. (' + lastError + ')');
