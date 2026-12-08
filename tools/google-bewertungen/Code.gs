@@ -14,7 +14,8 @@
 const CONFIG = {
   RESTAURANT_NAME: 'La Posada',
   SIGNATURE: 'Ihr Team von La Posada',
-  GEMINI_MODEL: 'gemini-flash-latest',
+  // Werden der Reihe nach probiert, falls eines überlastet ist.
+  GEMINI_MODELS: ['gemini-flash-latest', 'gemini-flash-lite-latest', 'gemini-2.5-flash'],
   SHEET_NAME: 'Bewertungen',
   MAX_NEW_PER_RUN: 20,
 };
@@ -148,17 +149,35 @@ function entwurf_(r) {
     'Bewertungstext: ' + (r.text || '(kein Text, nur Sterne)'),
   ].join('\n');
 
-  const res = UrlFetchApp.fetch(
-    'https://generativelanguage.googleapis.com/v1beta/models/' + CONFIG.GEMINI_MODEL + ':generateContent', {
-      method: 'post',
-      contentType: 'application/json',
-      headers: { 'x-goog-api-key': geminiKey_() },
-      payload: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
-      muteHttpExceptions: true,
-    });
-  const data = JSON.parse(res.getContentText());
-  if (res.getResponseCode() !== 200) throw new Error((data.error && data.error.message) || res.getResponseCode());
-  return data.candidates[0].content.parts.map(p => p.text).join('').trim();
+  return geminiFrage_(prompt);
+}
+
+/** Fragt Gemini; bei Überlastung (429/500/503) neuer Versuch und Ersatz-Modell. */
+function geminiFrage_(prompt) {
+  let lastError = 'unbekannt';
+  for (const model of CONFIG.GEMINI_MODELS) {
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const res = UrlFetchApp.fetch(
+        'https://generativelanguage.googleapis.com/v1beta/models/' + model + ':generateContent', {
+          method: 'post',
+          contentType: 'application/json',
+          headers: { 'x-goog-api-key': geminiKey_() },
+          payload: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
+          muteHttpExceptions: true,
+        });
+      const code = res.getResponseCode();
+      let data = {};
+      try { data = JSON.parse(res.getContentText()); } catch (e) {}
+      if (code === 200 && data.candidates && data.candidates[0].content) {
+        return data.candidates[0].content.parts.map(p => p.text).join('').trim();
+      }
+      lastError = (data.error && data.error.message) || ('HTTP ' + code);
+      if (code === 404) break;                                   // Modell gibt es nicht -> nächstes
+      if ([429, 500, 503].indexOf(code) < 0) throw new Error(lastError); // z. B. falscher Schlüssel
+      Utilities.sleep(2000 * (attempt + 1));                     // kurz warten, nochmal
+    }
+  }
+  throw new Error('Gemini ist gerade überlastet, bitte später nochmal. (' + lastError + ')');
 }
 
 function geminiKey_() {
