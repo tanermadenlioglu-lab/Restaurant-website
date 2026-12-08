@@ -157,11 +157,11 @@
 	<section class="testimonials" id="testimonials">
 		<div class="title white">
 			<h2 class="titleText">The <span>S</span>aid About Us</h2>
-			<p>
+			<p id="googleRatingSummary">
 				Lorem ipsum, dolor sit amet consectetur adipisicing elit.
 			</p>
 		</div>
-		<div class="content">
+		<div class="content" id="reviewsContent">
 			<div class="box">
 				<div class="imgBx">
 					<img src="img/testi1.jpg" alt="">
@@ -196,6 +196,10 @@
 				</div>
 			</div>
 		</div>
+		<div class="title googleReviewActions" id="googleReviewActions" hidden>
+			<a href="#" class="btn" id="writeReviewBtn" target="_blank" rel="noopener">Bewertung schreiben</a>
+			<a href="#" class="btn" id="allReviewsBtn" target="_blank" rel="noopener">Alle Bewertungen auf Google</a>
+		</div>
 	</section>
 
 	<section class="contact" id="contact">
@@ -218,12 +222,15 @@
 				<input type="submit" value="Send">
 			</div>
 		</div>
+		<div class="googleMap" id="googleMap" hidden></div>
 	</section>
 
 	<div class="copyrightText">
 		<p>Copyright 2020 <a href="#">Atulcodex</a>. All Rights Reserved.</p>
 	</div>
 
+	<script src="js/google-config.js"></script>
+	<script src="js/google-reviews.js"></script>
 	<script type="text/javascript">
 		window.addEventListener('scroll', function(){
 			const header = document.querySelector('header');
