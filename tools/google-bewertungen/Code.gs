@@ -1,0 +1,218 @@
+/**
+ * Google-Bewertungen automatisch mit KI beantworten (kostenlos)
+ * --------------------------------------------------------------
+ * Läuft in einer Google-Tabelle (Google Apps Script).
+ * 1. Holt jede Stunde neue Bewertungen deines Google-Unternehmensprofils.
+ * 2. Gemini schreibt einen Antwortvorschlag in die Tabelle.
+ * 3. Du prüfst den Text (kannst ihn ändern) und hakst „Freigeben“ an.
+ * 4. Das Skript veröffentlicht die Antwort bei Google.
+ *
+ * Der Gemini-Schlüssel steht NICHT im Code, sondern unter
+ * Projekteinstellungen → Skripteigenschaften → GEMINI_API_KEY.
+ */
+
+const CONFIG = {
+  RESTAURANT_NAME: 'La Posada',
+  SIGNATURE: 'Ihr Team von La Posada',
+  GEMINI_MODEL: 'gemini-flash-latest',
+  SHEET_NAME: 'Bewertungen',
+  MAX_NEW_PER_RUN: 20,
+};
+
+const HEADERS = ['Datum', 'Sterne', 'Name', 'Bewertung', 'Antwort (bearbeitbar)', 'Freigeben', 'Status', 'Review-ID'];
+const COL = { DATE: 1, STARS: 2, NAME: 3, TEXT: 4, REPLY: 5, APPROVE: 6, STATUS: 7, ID: 8 };
+const STARS = { ONE: 1, TWO: 2, THREE: 3, FOUR: 4, FIVE: 5 };
+
+/* ---------- Menü & Einrichtung ---------- */
+
+function onOpen() {
+  SpreadsheetApp.getUi().createMenu('⭐ Bewertungen')
+    .addItem('1. Einrichten', 'einrichten')
+    .addItem('Gemini testen', 'geminiTesten')
+    .addSeparator()
+    .addItem('Neue Bewertungen holen', 'bewertungenHolen')
+    .addItem('Freigegebene Antworten senden', 'antwortenSenden')
+    .addToUi();
+}
+
+/** Legt die Tabelle an und startet die Automatik (stündlich holen, alle 10 Min. senden). */
+function einrichten() {
+  const sheet = getSheet_();
+  ScriptApp.getProjectTriggers().forEach(t => ScriptApp.deleteTrigger(t));
+  ScriptApp.newTrigger('bewertungenHolen').timeBased().everyHours(1).create();
+  ScriptApp.newTrigger('antwortenSenden').timeBased().everyMinutes(10).create();
+  geminiKey_(); // prüft, ob der Schlüssel eingetragen ist
+  toast_('Eingerichtet ✅ Neue Bewertungen kommen jetzt automatisch.');
+  return sheet;
+}
+
+/** Testet nur Gemini – funktioniert schon, bevor Google den API-Zugang freigibt. */
+function geminiTesten() {
+  const reply = entwurf_({ name: 'Anna', stars: 5, text: 'Super leckeres Essen und sehr nette Bedienung!' });
+  SpreadsheetApp.getUi().alert('Gemini funktioniert ✅\n\nBeispiel-Antwort:\n\n' + reply);
+}
+
+/* ---------- Bewertungen holen ---------- */
+
+function bewertungenHolen() {
+  const sheet = getSheet_();
+  const known = new Set(sheet.getLastRow() > 1
+    ? sheet.getRange(2, COL.ID, sheet.getLastRow() - 1, 1).getValues().map(r => r[0])
+    : []);
+  let added = 0;
+
+  for (const location of alleStandorte_()) {
+    for (const review of alleBewertungen_(location)) {
+      if (added >= CONFIG.MAX_NEW_PER_RUN) break;
+      if (review.reviewReply || known.has(review.name)) continue;
+
+      const info = {
+        name: (review.reviewer && review.reviewer.displayName) || 'Gast',
+        stars: STARS[review.starRating] || 0,
+        text: review.comment || '',
+      };
+      let reply = '', status = 'Wartet auf Freigabe';
+      try { reply = entwurf_(info); } catch (e) { status = 'KI-Fehler: ' + e.message; }
+
+      sheet.appendRow([new Date(review.createTime), '⭐'.repeat(info.stars), info.name, info.text,
+        reply, false, status, review.name]);
+      sheet.getRange(sheet.getLastRow(), COL.APPROVE).insertCheckboxes();
+      known.add(review.name);
+      added++;
+    }
+  }
+  toast_(added ? added + ' neue Bewertung(en) mit Antwortvorschlag.' : 'Keine neuen Bewertungen.');
+}
+
+function alleStandorte_() {
+  const accounts = gbpGetAll_('https://mybusinessaccountmanagement.googleapis.com/v1/accounts', 'accounts');
+  const result = [];
+  accounts.forEach(acc => {
+    const locs = gbpGetAll_('https://mybusinessbusinessinformation.googleapis.com/v1/' + acc.name +
+      '/locations?readMask=name,title', 'locations');
+    // v4-Bewertungs-API erwartet "accounts/X/locations/Y"
+    locs.forEach(l => result.push(acc.name + '/' + l.name));
+  });
+  return result;
+}
+
+function alleBewertungen_(locationPath) {
+  return gbpGetAll_('https://mybusiness.googleapis.com/v4/' + locationPath + '/reviews?pageSize=50', 'reviews');
+}
+
+/* ---------- Antworten senden ---------- */
+
+function antwortenSenden() {
+  const sheet = getSheet_();
+  const n = sheet.getLastRow() - 1;
+  if (n < 1) return;
+  const rows = sheet.getRange(2, 1, n, HEADERS.length).getValues();
+  let sent = 0;
+
+  rows.forEach((row, i) => {
+    const approved = row[COL.APPROVE - 1] === true;
+    const status = String(row[COL.STATUS - 1]);
+    const reply = String(row[COL.REPLY - 1]).trim();
+    if (!approved || status.indexOf('Gesendet') === 0 || !reply) return;
+
+    const statusCell = sheet.getRange(i + 2, COL.STATUS);
+    try {
+      gbpFetch_('https://mybusiness.googleapis.com/v4/' + row[COL.ID - 1] + '/reply', 'put', { comment: reply });
+      statusCell.setValue('Gesendet ✅ ' + Utilities.formatDate(new Date(), Session.getScriptTimeZone(), 'dd.MM.yyyy HH:mm'));
+      sent++;
+    } catch (e) {
+      statusCell.setValue('Fehler: ' + e.message);
+    }
+  });
+  if (sent) toast_(sent + ' Antwort(en) bei Google veröffentlicht.');
+}
+
+/* ---------- Gemini ---------- */
+
+function entwurf_(r) {
+  const prompt = [
+    'Du bist der Inhaber des Restaurants "' + CONFIG.RESTAURANT_NAME + '" und beantwortest eine Google-Bewertung.',
+    'Regeln:',
+    '- Antworte in der Sprache der Bewertung (ohne Text: auf Deutsch).',
+    '- Freundlich, persönlich, 2–4 Sätze, keine Floskeln, keine Emojis-Flut, keine Hashtags.',
+    '- Sprich den Gast mit Vornamen an, falls vorhanden.',
+    '- Bei 1–3 Sternen: Bedauern ausdrücken, konkret auf die Kritik eingehen, nicht streiten,',
+    '  keine Ausreden, zur Klärung einladen. Nichts versprechen, was nicht sicher ist (keine Gutscheine).',
+    '- Bei 4–5 Sternen: herzlich bedanken, auf Erwähntes eingehen, zum Wiederkommen einladen.',
+    '- Erfinde keine Fakten über das Restaurant.',
+    '- Unterschreibe mit: ' + CONFIG.SIGNATURE,
+    '- Gib NUR den Antworttext aus.',
+    '',
+    'Gast: ' + r.name,
+    'Sterne: ' + r.stars + ' von 5',
+    'Bewertungstext: ' + (r.text || '(kein Text, nur Sterne)'),
+  ].join('\n');
+
+  const res = UrlFetchApp.fetch(
+    'https://generativelanguage.googleapis.com/v1beta/models/' + CONFIG.GEMINI_MODEL + ':generateContent', {
+      method: 'post',
+      contentType: 'application/json',
+      headers: { 'x-goog-api-key': geminiKey_() },
+      payload: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
+      muteHttpExceptions: true,
+    });
+  const data = JSON.parse(res.getContentText());
+  if (res.getResponseCode() !== 200) throw new Error((data.error && data.error.message) || res.getResponseCode());
+  return data.candidates[0].content.parts.map(p => p.text).join('').trim();
+}
+
+function geminiKey_() {
+  const key = PropertiesService.getScriptProperties().getProperty('GEMINI_API_KEY');
+  if (!key) throw new Error('GEMINI_API_KEY fehlt: Projekteinstellungen → Skripteigenschaften.');
+  return key;
+}
+
+/* ---------- Google Business Profile API ---------- */
+
+function gbpFetch_(url, method, body) {
+  const opts = {
+    method: method || 'get',
+    headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() },
+    muteHttpExceptions: true,
+  };
+  if (body) { opts.contentType = 'application/json'; opts.payload = JSON.stringify(body); }
+  const res = UrlFetchApp.fetch(url, opts);
+  const text = res.getContentText();
+  const data = text ? JSON.parse(text) : {};
+  if (res.getResponseCode() >= 300) {
+    throw new Error((data.error && data.error.message) || ('HTTP ' + res.getResponseCode()));
+  }
+  return data;
+}
+
+function gbpGetAll_(url, key) {
+  let items = [], token = '';
+  do {
+    const data = gbpFetch_(url + (token ? (url.indexOf('?') < 0 ? '?' : '&') + 'pageToken=' + token : ''));
+    items = items.concat(data[key] || []);
+    token = data.nextPageToken || '';
+  } while (token);
+  return items;
+}
+
+/* ---------- Hilfen ---------- */
+
+function getSheet_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let sheet = ss.getSheetByName(CONFIG.SHEET_NAME);
+  if (!sheet) {
+    sheet = ss.insertSheet(CONFIG.SHEET_NAME);
+    sheet.appendRow(HEADERS);
+    sheet.setFrozenRows(1);
+    sheet.getRange(1, 1, 1, HEADERS.length).setFontWeight('bold');
+    sheet.setColumnWidth(COL.TEXT, 350);
+    sheet.setColumnWidth(COL.REPLY, 400);
+    sheet.getRange('D:E').setWrap(true);
+    sheet.hideColumns(COL.ID);
+  }
+  return sheet;
+}
+
+function toast_(msg) {
+  try { SpreadsheetApp.getActiveSpreadsheet().toast(msg, 'Bewertungen', 8); } catch (e) { console.log(msg); }
+}
