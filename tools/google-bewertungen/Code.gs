@@ -4,7 +4,8 @@
  * Läuft in einer Google-Tabelle (Google Apps Script).
  * 1. Holt jede Stunde neue Bewertungen deines Google-Unternehmensprofils.
  * 2. Gemini schreibt einen Antwortvorschlag in die Tabelle.
- * 3. Du prüfst den Text (kannst ihn ändern) und hakst „Freigeben“ an.
+ * 3. Ab 3 Sternen veröffentlicht das Skript die Antwort automatisch.
+ *    Bei 1–2 Sternen prüfst du den Text (kannst ihn ändern) und hakst „Freigeben“ an.
  * 4. Das Skript veröffentlicht die Antwort bei Google.
  *
  * Der Gemini-Schlüssel steht NICHT im Code, sondern unter
@@ -19,6 +20,9 @@ const CONFIG = {
   GEMINI_MAX_SEKUNDEN: 90, // danach aufgeben (Google erlaubt max. 6 Minuten)
   SHEET_NAME: 'Bewertungen',
   MAX_NEW_PER_RUN: 20,
+  // Ab so vielen Sternen veröffentlicht die KI ihre Antwort selbst (ohne Haken).
+  // Darunter (1–2 Sterne) wartet die Antwort auf deinen Haken bei „Freigeben“.
+  AUTO_FREIGABE_AB_STERNEN: 3,
 };
 
 const HEADERS = ['Datum', 'Sterne', 'Name', 'Bewertung', 'Antwort (bearbeitbar)', 'Freigeben', 'Status', 'Review-ID'];
@@ -76,17 +80,21 @@ function bewertungenHolen() {
         stars: STARS[review.starRating] || 0,
         text: review.comment || '',
       };
-      let reply = '', status = 'Wartet auf Freigabe';
-      try { reply = entwurf_(info); } catch (e) { status = 'KI-Fehler: ' + e.message; }
+      let reply = '', status = 'Wartet auf Freigabe', auto = false;
+      try {
+        reply = entwurf_(info);
+        if (info.stars >= CONFIG.AUTO_FREIGABE_AB_STERNEN) { auto = true; status = 'Automatisch freigegeben'; }
+      } catch (e) { status = 'KI-Fehler: ' + e.message; }
 
       sheet.appendRow([new Date(review.createTime), '⭐'.repeat(info.stars), info.name, info.text,
-        reply, false, status, review.name]);
+        reply, auto, status, review.name]);
       sheet.getRange(sheet.getLastRow(), COL.APPROVE).insertCheckboxes();
       known.add(review.name);
       added++;
     }
   }
   toast_(added ? added + ' neue Bewertung(en) mit Antwortvorschlag.' : 'Keine neuen Bewertungen.');
+  if (added) antwortenSenden(); // automatisch freigegebene sofort veröffentlichen
 }
 
 function alleStandorte_() {
