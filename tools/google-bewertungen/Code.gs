@@ -25,8 +25,8 @@ const CONFIG = {
   AUTO_FREIGABE_AB_STERNEN: 3,
 };
 
-const HEADERS = ['Datum', 'Sterne', 'Name', 'Bewertung', 'Antwort (bearbeitbar)', 'Freigeben', 'Status', 'Review-ID'];
-const COL = { DATE: 1, STARS: 2, NAME: 3, TEXT: 4, REPLY: 5, APPROVE: 6, STATUS: 7, ID: 8 };
+const HEADERS = ['Datum', 'Sterne', 'Name', 'Bewertung', 'Antwort (bearbeitbar)', 'Freigeben', 'Status', 'Review-ID', 'Restaurant'];
+const COL = { DATE: 1, STARS: 2, NAME: 3, TEXT: 4, REPLY: 5, APPROVE: 6, STATUS: 7, ID: 8, RESTAURANT: 9 };
 const STARS = { ONE: 1, TWO: 2, THREE: 3, FOUR: 4, FIVE: 5 };
 
 /* ---------- Menü & Einrichtung ---------- */
@@ -71,7 +71,7 @@ function bewertungenHolen() {
   let added = 0;
 
   for (const location of alleStandorte_()) {
-    for (const review of alleBewertungen_(location)) {
+    for (const review of alleBewertungen_(location.path)) {
       if (added >= CONFIG.MAX_NEW_PER_RUN) break;
       if (review.reviewReply || known.has(review.name)) continue;
 
@@ -87,7 +87,7 @@ function bewertungenHolen() {
       } catch (e) { status = 'KI-Fehler: ' + e.message; }
 
       sheet.appendRow([new Date(review.createTime), '⭐'.repeat(info.stars), info.name, info.text,
-        reply, auto, status, review.name]);
+        reply, auto, status, review.name, location.title]);
       sheet.getRange(sheet.getLastRow(), COL.APPROVE).insertCheckboxes();
       known.add(review.name);
       added++;
@@ -104,7 +104,7 @@ function alleStandorte_() {
     const locs = gbpGetAll_('https://mybusinessbusinessinformation.googleapis.com/v1/' + acc.name +
       '/locations?readMask=name,title', 'locations');
     // v4-Bewertungs-API erwartet "accounts/X/locations/Y"
-    locs.forEach(l => result.push(acc.name + '/' + l.name));
+    locs.forEach(l => result.push({ path: acc.name + '/' + l.name, title: l.title || '' }));
   });
   return result;
 }
@@ -279,6 +279,10 @@ function getSheet_() {
     sheet.setColumnWidth(COL.REPLY, 400);
     sheet.getRange('D:E').setWrap(true);
     sheet.hideColumns(COL.ID);
+  }
+  // Ältere Tabellen: Spalte „Restaurant“ nachrüsten
+  if (sheet.getRange(1, COL.RESTAURANT).getValue() !== 'Restaurant') {
+    sheet.getRange(1, COL.RESTAURANT).setValue('Restaurant').setFontWeight('bold');
   }
   return sheet;
 }
