@@ -55,7 +55,15 @@ function standorteAnzeigen() {
         '/locations?readMask=name,title', 'locations');
     } catch (e) { lines.push('   Fehler: ' + e.message); }
     if (!locs.length) lines.push('   (keine Restaurants)');
-    locs.forEach(l => lines.push('   • ' + (l.title || l.name)));
+    locs.forEach(l => {
+      let info = '';
+      try {
+        const revs = alleBewertungen_(acc.name + '/' + l.name);
+        const offen = revs.filter(r => !r.reviewReply).length;
+        info = ' – ' + revs.length + ' Bewertungen, ' + offen + ' ohne Antwort';
+      } catch (e) { info = ' – Fehler: ' + e.message; }
+      lines.push('   • ' + (l.title || l.name) + info);
+    });
   });
   const text = lines.join('\n') || 'Keine Konten gefunden.';
   console.log(text);
