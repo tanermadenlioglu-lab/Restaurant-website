@@ -21,8 +21,8 @@ const CONFIG = {
   SHEET_NAME: 'Bewertungen',
   MAX_NEW_PER_RUN: 20,
   // Ab so vielen Sternen veröffentlicht die KI ihre Antwort selbst (ohne Haken).
-  // Darunter (1–2 Sterne) wartet die Antwort auf deinen Haken bei „Freigeben“.
-  AUTO_FREIGABE_AB_STERNEN: 3,
+  // 1 = alle Bewertungen werden automatisch beantwortet.
+  AUTO_FREIGABE_AB_STERNEN: 1,
   // Nur Bewertungen der letzten so vielen Tage beantworten (ältere werden übersprungen).
   NUR_LETZTE_TAGE: 42,
 };
@@ -127,8 +127,35 @@ function bewertungenHolen() {
       added++;
     }
   }
-  toast_(added ? added + ' neue Bewertung(en) mit Antwortvorschlag.' : 'Keine neuen Bewertungen.');
-  if (added) antwortenSenden(); // automatisch freigegebene sofort veröffentlichen
+  const neu = wartendeNeuSchreiben_(sheet);
+  toast_((added || neu) ? (added + neu) + ' Antwort(en) erstellt und freigegeben.' : 'Keine neuen Bewertungen.');
+  if (added || neu) antwortenSenden(); // automatisch freigegebene sofort veröffentlichen
+}
+
+/** Alte Entwürfe, die noch auf Freigabe warten, neu schreiben und automatisch freigeben. */
+function wartendeNeuSchreiben_(sheet) {
+  const n = sheet.getLastRow() - 1;
+  if (n < 1) return 0;
+  const rows = sheet.getRange(2, 1, n, HEADERS.length).getValues();
+  let count = 0;
+  for (let i = 0; i < rows.length && count < CONFIG.MAX_NEW_PER_RUN; i++) {
+    const row = rows[i];
+    const status = String(row[COL.STATUS - 1]);
+    if (row[COL.APPROVE - 1] === true) continue;
+    if (!(status.indexOf('Wartet') === 0 || status.indexOf('KI-Fehler') === 0)) continue;
+    const stars = String(row[COL.STARS - 1]).split('⭐').length - 1;
+    if (stars < CONFIG.AUTO_FREIGABE_AB_STERNEN) continue;
+    let reply;
+    try {
+      reply = entwurf_({ name: row[COL.NAME - 1] || 'Gast', stars: stars, text: row[COL.TEXT - 1] || '' });
+    } catch (e) { continue; }
+    const r = i + 2;
+    sheet.getRange(r, COL.REPLY).setValue(reply);
+    sheet.getRange(r, COL.APPROVE).setValue(true);
+    sheet.getRange(r, COL.STATUS).setValue('Automatisch freigegeben');
+    count++;
+  }
+  return count;
 }
 
 function alleStandorte_() {
@@ -187,7 +214,7 @@ function entwurf_(r) {
     '- Kein Text (nur Sterne) -> antworte auf Deutsch.',
     'Regeln:',
     '- Freundlich, persönlich, 2–4 Sätze, keine Floskeln, keine Hashtags.',
-    '- Sprich den Gast mit Vornamen an, falls vorhanden.',
+    '- Sprich den Gast IMMER mit seinem Namen an (Vorname, sonst der angezeigte Name).',
     '- Bei 1–2 Sternen: professionell und aufrichtig entschuldigen, konkret auf die Kritik eingehen,',
     '  nicht streiten, keine Ausreden. Sagen, dass wir die Rückmeldung ernst nehmen und intern mit dem Team besprechen.',
     '  KEINE Einladung zu einem persönlichen Gespräch, KEINE Bitte um Kontaktaufnahme (keine E-Mail, kein Anruf, keine Nachricht).',
