@@ -23,6 +23,8 @@ const CONFIG = {
   // Ab so vielen Sternen veröffentlicht die KI ihre Antwort selbst (ohne Haken).
   // Darunter (1–2 Sterne) wartet die Antwort auf deinen Haken bei „Freigeben“.
   AUTO_FREIGABE_AB_STERNEN: 3,
+  // Nur Bewertungen der letzten so vielen Tage beantworten (ältere werden übersprungen).
+  NUR_LETZTE_TAGE: 42,
 };
 
 const HEADERS = ['Datum', 'Sterne', 'Name', 'Bewertung', 'Antwort (bearbeitbar)', 'Freigeben', 'Status', 'Review-ID', 'Restaurant'];
@@ -59,8 +61,9 @@ function standorteAnzeigen() {
       let info = '';
       try {
         const revs = alleBewertungen_(acc.name + '/' + l.name);
-        const offen = revs.filter(r => !r.reviewReply).length;
-        info = ' – ' + revs.length + ' Bewertungen, ' + offen + ' ohne Antwort';
+        const grenze = Date.now() - CONFIG.NUR_LETZTE_TAGE * 24 * 60 * 60 * 1000;
+        const offen = revs.filter(r => !r.reviewReply && new Date(r.createTime).getTime() >= grenze).length;
+        info = ' – ' + offen + ' offen (letzte ' + CONFIG.NUR_LETZTE_TAGE + ' Tage)';
       } catch (e) { info = ' – Fehler: ' + e.message; }
       lines.push('   • ' + (l.title || l.name) + info);
     });
@@ -98,11 +101,13 @@ function bewertungenHolen() {
     ? sheet.getRange(2, COL.ID, sheet.getLastRow() - 1, 1).getValues().map(r => r[0])
     : []);
   let added = 0;
+  const grenze = Date.now() - CONFIG.NUR_LETZTE_TAGE * 24 * 60 * 60 * 1000;
 
   for (const location of alleStandorte_()) {
     for (const review of alleBewertungen_(location.path)) {
       if (added >= CONFIG.MAX_NEW_PER_RUN) break;
       if (review.reviewReply || known.has(review.name)) continue;
+      if (new Date(review.createTime).getTime() < grenze) continue; // zu alt
 
       const info = {
         name: (review.reviewer && review.reviewer.displayName) || 'Gast',
