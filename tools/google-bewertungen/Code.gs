@@ -38,7 +38,28 @@ function onOpen() {
     .addSeparator()
     .addItem('Neue Bewertungen holen', 'bewertungenHolen')
     .addItem('Freigegebene Antworten senden', 'antwortenSenden')
+    .addSeparator()
+    .addItem('Meine Restaurants anzeigen', 'standorteAnzeigen')
     .addToUi();
+}
+
+/** Zeigt, welche Konten und Restaurants das Programm sehen kann. */
+function standorteAnzeigen() {
+  const accounts = gbpGetAll_('https://mybusinessaccountmanagement.googleapis.com/v1/accounts', 'accounts');
+  const lines = [];
+  accounts.forEach(acc => {
+    lines.push('Konto: ' + (acc.accountName || acc.name) + ' (' + (acc.type || '') + ')');
+    let locs = [];
+    try {
+      locs = gbpGetAll_('https://mybusinessbusinessinformation.googleapis.com/v1/' + acc.name +
+        '/locations?readMask=name,title', 'locations');
+    } catch (e) { lines.push('   Fehler: ' + e.message); }
+    if (!locs.length) lines.push('   (keine Restaurants)');
+    locs.forEach(l => lines.push('   • ' + (l.title || l.name)));
+  });
+  const text = lines.join('\n') || 'Keine Konten gefunden.';
+  console.log(text);
+  try { SpreadsheetApp.getUi().alert('Meine Restaurants', text, SpreadsheetApp.getUi().ButtonSet.OK); } catch (e) {}
 }
 
 /** Legt die Tabelle an und startet die Automatik (stündlich holen, alle 10 Min. senden). */
