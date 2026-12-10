@@ -14,7 +14,7 @@
 
 const CONFIG = {
   RESTAURANT_NAME: 'La Posada',
-  SIGNATURE: 'Ihr Team von La Posada',
+  SIGNATURE: 'Ihr Team von La Posada', // wird in die Antwortsprache übersetzt
   // Werden der Reihe nach probiert, falls eines überlastet ist.
   GEMINI_MODELS: ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash-lite'],
   GEMINI_MAX_SEKUNDEN: 90, // danach aufgeben (Google erlaubt max. 6 Minuten)
@@ -143,22 +143,28 @@ function antwortenSenden() {
 /* ---------- Gemini ---------- */
 
 function entwurf_(r) {
+  const original = originalText_(r.text);
   const prompt = [
     'Du bist der Inhaber des Restaurants "' + CONFIG.RESTAURANT_NAME + '" und beantwortest eine Google-Bewertung.',
+    'SPRACHE (sehr wichtig):',
+    '- Erkenne die Sprache des Bewertungstextes.',
+    '- Deutsch -> antworte auf Deutsch. Englisch -> auf Englisch. Spanisch -> auf Spanisch.',
+    '- Jede andere Sprache (z. B. Chinesisch, Koreanisch, Französisch, Russisch) -> antworte auf Englisch.',
+    '- Kein Text (nur Sterne) -> antworte auf Deutsch.',
     'Regeln:',
-    '- Antworte in der Sprache der Bewertung (ohne Text: auf Deutsch).',
-    '- Freundlich, persönlich, 2–4 Sätze, keine Floskeln, keine Emojis-Flut, keine Hashtags.',
+    '- Freundlich, persönlich, 2–4 Sätze, keine Floskeln, keine Hashtags.',
     '- Sprich den Gast mit Vornamen an, falls vorhanden.',
-    '- Bei 1–3 Sternen: Bedauern ausdrücken, konkret auf die Kritik eingehen, nicht streiten,',
+    '- Bei 1–2 Sternen: Bedauern ausdrücken, konkret auf die Kritik eingehen, nicht streiten,',
     '  keine Ausreden, zur Klärung einladen. Nichts versprechen, was nicht sicher ist (keine Gutscheine).',
+    '- Bei 3 Sternen: danken, Lob aufgreifen, Kritik kurz und ehrlich ansprechen.',
     '- Bei 4–5 Sternen: herzlich bedanken, auf Erwähntes eingehen, zum Wiederkommen einladen.',
-    '- Erfinde keine Fakten über das Restaurant.',
-    '- Unterschreibe mit: ' + CONFIG.SIGNATURE,
+    '- Erfinde keine Fakten über das Restaurant (keine Telefonnummern, Namen, Angebote).',
+    '- Unterschreibe mit "' + CONFIG.SIGNATURE + '", übersetzt in die Antwortsprache.',
     '- Gib NUR den Antworttext aus.',
     '',
     'Gast: ' + r.name,
     'Sterne: ' + r.stars + ' von 5',
-    'Bewertungstext: ' + (r.text || '(kein Text, nur Sterne)'),
+    'Bewertungstext: ' + (original || '(kein Text, nur Sterne)'),
   ].join('\n');
 
   return geminiFrage_(prompt);
@@ -209,6 +215,17 @@ function geminiFrage_(prompt) {
     }
   }
   throw new Error('Gemini ist gerade überlastet, bitte später nochmal. (' + lastError + ')');
+}
+
+/** Google hängt Übersetzungen an ("(Translated by Google) …" / "(Original) …").
+ *  Für die Spracherkennung zählt nur, was der Gast selbst geschrieben hat. */
+function originalText_(text) {
+  if (!text) return '';
+  const o = text.indexOf('(Original)');
+  if (o >= 0) return text.slice(o + '(Original)'.length).trim();
+  const t = text.indexOf('(Translated by Google)');
+  if (t >= 0) return text.slice(0, t).trim();
+  return text.trim();
 }
 
 function geminiKey_() {
