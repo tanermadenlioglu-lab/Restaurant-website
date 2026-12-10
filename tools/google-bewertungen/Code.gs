@@ -16,7 +16,7 @@ const CONFIG = {
   // Ohne Restaurantnamen, damit es für alle Restaurants im Konto passt.
   SIGNATURE: 'Ihr Team', // wird in die Antwortsprache übersetzt
   // Werden der Reihe nach probiert, falls eines überlastet ist.
-  GEMINI_MODELS: ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash-lite'],
+  GEMINI_MODELS: ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-3.5-flash-lite'],
   GEMINI_MAX_SEKUNDEN: 90, // danach aufgeben (Google erlaubt max. 6 Minuten)
   SHEET_NAME: 'Bewertungen',
   MAX_NEW_PER_RUN: 20,
