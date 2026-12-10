@@ -13,8 +13,8 @@
  */
 
 const CONFIG = {
-  RESTAURANT_NAME: 'La Posada',
-  SIGNATURE: 'Ihr Team von La Posada', // wird in die Antwortsprache übersetzt
+  // Ohne Restaurantnamen, damit es für alle Restaurants im Konto passt.
+  SIGNATURE: 'Ihr Team', // wird in die Antwortsprache übersetzt
   // Werden der Reihe nach probiert, falls eines überlastet ist.
   GEMINI_MODELS: ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-2.5-flash-lite'],
   GEMINI_MAX_SEKUNDEN: 90, // danach aufgeben (Google erlaubt max. 6 Minuten)
@@ -145,7 +145,7 @@ function antwortenSenden() {
 function entwurf_(r) {
   const original = originalText_(r.text);
   const prompt = [
-    'Du bist der Inhaber des Restaurants "' + CONFIG.RESTAURANT_NAME + '" und beantwortest eine Google-Bewertung.',
+    'Du bist der Inhaber eines Restaurants und beantwortest eine Google-Bewertung.',
     'SPRACHE (sehr wichtig):',
     '- Erkenne die Sprache des Bewertungstextes.',
     '- Deutsch -> antworte auf Deutsch. Englisch -> auf Englisch. Spanisch -> auf Spanisch.',
@@ -158,6 +158,7 @@ function entwurf_(r) {
     '  keine Ausreden, zur Klärung einladen. Nichts versprechen, was nicht sicher ist (keine Gutscheine).',
     '- Bei 3 Sternen: danken, Lob aufgreifen, Kritik kurz und ehrlich ansprechen.',
     '- Bei 4–5 Sternen: herzlich bedanken, auf Erwähntes eingehen, zum Wiederkommen einladen.',
+    '- Nenne NIEMALS einen Restaurantnamen (auch nicht in der Unterschrift).',
     '- Erfinde keine Fakten über das Restaurant (keine Telefonnummern, Namen, Angebote).',
     '- Unterschreibe mit "' + CONFIG.SIGNATURE + '", übersetzt in die Antwortsprache.',
     '- Gib NUR den Antworttext aus.',
