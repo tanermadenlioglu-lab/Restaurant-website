@@ -111,8 +111,12 @@ function contactBody(lang) {
 
 const legalBody = (kind) => (lang) => {
   const t = T[lang]; const o = site.operator;
-  const extra = kind === 'imprint' && o.legalName ? `<p>${esc(o.legalName)}<br>${esc(o.address || '')}<br>${esc(o.taxId || '')}</p>` : '';
-  return `<section class="wrap"><h1>${esc(t.legal[kind + 'Title'])}</h1>${extra}<p>${esc(t.legal[kind + 'Text'])}</p></section>`;
+  if (kind === 'imprint' && o.legalName) {
+    const tel = o.phone ? `<br>${esc(t.contact.phone)}: <a href="tel:${esc(o.phone.replace(/[^\d+]/g, ''))}">${esc(o.phone)}</a>` : '';
+    const mail = site.email ? `<br>${esc(t.contact.email)}: <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>` : '';
+    return `<section class="wrap"><h1>${esc(t.legal.imprintTitle)}</h1><p><strong>${esc(o.legalName)}</strong><br>${esc(o.address || '')}<br>${esc(o.taxId || '')}${tel}${mail}</p><p>${esc(t.legal.imprintBrand.replace('{name}', site.name))}</p></section>`;
+  }
+  return `<section class="wrap"><h1>${esc(t.legal[kind + 'Title'])}</h1><p>${esc(t.legal[kind + 'Text'])}</p></section>`;
 };
 
 const BODIES = { home: homeBody, menu: menuBody, contact: contactBody, imprint: legalBody('imprint'), privacy: legalBody('privacy') };

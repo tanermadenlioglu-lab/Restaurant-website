@@ -44,7 +44,8 @@ A Git-based CMS with preview (e.g. Decap CMS or TinaCMS) can be connected to `co
 - [x] WhatsApp number (+34 606 553 525)
 - [x] Instagram & Facebook linked (current henrys.foodclub profiles, confirmed by owner; update when renamed)
 - [x] Address, phone, email confirmed by owner
-- [ ] Operator details → imprint, and a full privacy policy
+- [x] Operator details → imprint (HENRYS BISTRO S.L.U.)
+- [ ] Full privacy policy (controller = operator) and legal review of the imprint
 - [ ] Closing time Monday–Wednesday
 - [ ] Henry's → KALIMERA: list old URLs, set page-by-page 301 redirects, update the Google Business Profile name, verify Search Console and submit the sitemap
 - [ ] Test on iPhone, Android and desktop: all 7 languages, Turkish → English, direct `/de/speisekarte/`, RESToo, WhatsApp, social links, no overlapping buttons

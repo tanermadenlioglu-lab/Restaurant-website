@@ -125,7 +125,8 @@
     "imprintTitle": "Legal notice",
     "imprintText": "Operator details (company name, registered address, tax ID) are being confirmed and will be published here before launch.",
     "privacyTitle": "Privacy policy",
-    "privacyText": "This website does not use cookies or tracking and loads no third-party fonts. Your language choice is stored only in your browser (localStorage). External services – the RESToo booking system, WhatsApp, Google Maps, Instagram and Facebook – are only contacted when you click the respective link; their own privacy policies then apply. The full privacy policy, including the controller's details, will be published here before launch."
+    "privacyText": "This website does not use cookies or tracking and loads no third-party fonts. Your language choice is stored only in your browser (localStorage). External services – the RESToo booking system, WhatsApp, Google Maps, Instagram and Facebook – are only contacted when you click the respective link; their own privacy policies then apply. The full privacy policy, including the controller's details, will be published here before launch.",
+    "imprintBrand": "{name} is operated by the company named above."
   },
   "allergensTitle": "Allergens",
   "allergens": [

@@ -125,7 +125,8 @@
     "imprintTitle": "Aviso legal",
     "imprintText": "Los datos del titular (razón social, domicilio, NIF) se están confirmando y se publicarán aquí antes del lanzamiento.",
     "privacyTitle": "Política de privacidad",
-    "privacyText": "Este sitio web no utiliza cookies ni seguimiento y no carga fuentes de terceros. Tu elección de idioma solo se guarda en tu navegador (localStorage). Los servicios externos – el sistema de reservas RESToo, WhatsApp, Google Maps, Instagram y Facebook – solo se contactan al pulsar el enlace correspondiente; en ese caso se aplican sus propias políticas de privacidad. La política de privacidad completa, con los datos del responsable, se publicará aquí antes del lanzamiento."
+    "privacyText": "Este sitio web no utiliza cookies ni seguimiento y no carga fuentes de terceros. Tu elección de idioma solo se guarda en tu navegador (localStorage). Los servicios externos – el sistema de reservas RESToo, WhatsApp, Google Maps, Instagram y Facebook – solo se contactan al pulsar el enlace correspondiente; en ese caso se aplican sus propias políticas de privacidad. La política de privacidad completa, con los datos del responsable, se publicará aquí antes del lanzamiento.",
+    "imprintBrand": "{name} está gestionado por la empresa arriba indicada."
   },
   "allergensTitle": "Alérgenos",
   "allergens": [

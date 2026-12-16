@@ -125,7 +125,8 @@
     "imprintTitle": "Impressum",
     "imprintText": "Die Betreiberangaben (Firma, Anschrift, Steuernummer) werden derzeit bestätigt und vor dem Launch hier veröffentlicht.",
     "privacyTitle": "Datenschutzerklärung",
-    "privacyText": "Diese Website verwendet keine Cookies und kein Tracking und lädt keine externen Schriften. Ihre Sprachwahl wird nur in Ihrem Browser (localStorage) gespeichert. Externe Dienste – das Buchungssystem RESToo, WhatsApp, Google Maps, Instagram und Facebook – werden erst kontaktiert, wenn Sie den jeweiligen Link anklicken; dann gelten deren Datenschutzbestimmungen. Die vollständige Datenschutzerklärung mit Angaben zum Verantwortlichen wird vor dem Launch hier veröffentlicht."
+    "privacyText": "Diese Website verwendet keine Cookies und kein Tracking und lädt keine externen Schriften. Ihre Sprachwahl wird nur in Ihrem Browser (localStorage) gespeichert. Externe Dienste – das Buchungssystem RESToo, WhatsApp, Google Maps, Instagram und Facebook – werden erst kontaktiert, wenn Sie den jeweiligen Link anklicken; dann gelten deren Datenschutzbestimmungen. Die vollständige Datenschutzerklärung mit Angaben zum Verantwortlichen wird vor dem Launch hier veröffentlicht.",
+    "imprintBrand": "{name} wird von dem oben genannten Unternehmen betrieben."
   },
   "allergensTitle": "Allergene",
   "allergens": [

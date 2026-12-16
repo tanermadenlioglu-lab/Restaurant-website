@@ -125,7 +125,8 @@
     "imprintTitle": "Juridisk information",
     "imprintText": "Uppgifter om verksamhetsutövaren (företagsnamn, adress, skattenummer) håller på att bekräftas och publiceras här före lanseringen.",
     "privacyTitle": "Integritetspolicy",
-    "privacyText": "Den här webbplatsen använder inga cookies eller spårning och laddar inga externa typsnitt. Ditt språkval sparas endast i din webbläsare (localStorage). Externa tjänster – bokningssystemet RESToo, WhatsApp, Google Maps, Instagram och Facebook – kontaktas först när du klickar på respektive länk; då gäller deras egna integritetspolicyer. Den fullständiga integritetspolicyn med uppgifter om personuppgiftsansvarig publiceras här före lanseringen."
+    "privacyText": "Den här webbplatsen använder inga cookies eller spårning och laddar inga externa typsnitt. Ditt språkval sparas endast i din webbläsare (localStorage). Externa tjänster – bokningssystemet RESToo, WhatsApp, Google Maps, Instagram och Facebook – kontaktas först när du klickar på respektive länk; då gäller deras egna integritetspolicyer. Den fullständiga integritetspolicyn med uppgifter om personuppgiftsansvarig publiceras här före lanseringen.",
+    "imprintBrand": "{name} drivs av företaget ovan."
   },
   "allergensTitle": "Allergener",
   "allergens": [

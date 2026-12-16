@@ -125,7 +125,8 @@
     "imprintTitle": "Note legali",
     "imprintText": "I dati del gestore (ragione sociale, sede, codice fiscale) sono in fase di conferma e saranno pubblicati qui prima del lancio.",
     "privacyTitle": "Informativa sulla privacy",
-    "privacyText": "Questo sito non utilizza cookie né tracciamento e non carica font esterni. La lingua scelta viene salvata solo nel tuo browser (localStorage). I servizi esterni – il sistema di prenotazione RESToo, WhatsApp, Google Maps, Instagram e Facebook – vengono contattati solo quando clicchi sul relativo link; in tal caso si applicano le loro informative. L'informativa completa, con i dati del titolare, sarà pubblicata qui prima del lancio."
+    "privacyText": "Questo sito non utilizza cookie né tracciamento e non carica font esterni. La lingua scelta viene salvata solo nel tuo browser (localStorage). I servizi esterni – il sistema di prenotazione RESToo, WhatsApp, Google Maps, Instagram e Facebook – vengono contattati solo quando clicchi sul relativo link; in tal caso si applicano le loro informative. L'informativa completa, con i dati del titolare, sarà pubblicata qui prima del lancio.",
+    "imprintBrand": "{name} è gestito dalla società sopra indicata."
   },
   "allergensTitle": "Allergeni",
   "allergens": [

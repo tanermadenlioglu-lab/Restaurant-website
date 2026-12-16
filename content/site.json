@@ -24,9 +24,10 @@
   "instagram": "https://www.instagram.com/henrys.foodclub/",
   "facebook": "https://www.facebook.com/share/151eD29ZbZP/",
   "operator": {
-    "legalName": null,
-    "taxId": null,
-    "address": null
+    "legalName": "HENRYS BISTRO S.L.U.",
+    "taxId": "CIF: B-42907840",
+    "address": "Puig de Massanella 1, Loc. 4-6, 07180 Santa Ponsa (Calvià), Mallorca",
+    "phone": "+34 971 69 19 34"
   },
   "menuPdf": null
 }
