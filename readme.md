@@ -41,9 +41,9 @@ A Git-based CMS with preview (e.g. Decap CMS or TinaCMS) can be connected to `co
 - [ ] Logo and architect rendering (PDF) → colours, `heroImage` (+ `heroIsVisualisation: true` until real photos exist)
 - [ ] Replace the PLACEHOLDER sample menu (`placeholder: true`, 19 dishes, provisional prices, no photos) with the approved menu, prices & allergens (+ optional PDF)
 - [ ] Official RESToo booking link / widget
-- [ ] WhatsApp number
-- [ ] Instagram & Facebook URLs for KALIMERA (do not reuse old Henry's profiles unchecked)
-- [ ] Address, phone, email: compare sirhenry.restaurant against the restaurant (old directories differ). The site could not be reached from the build environment.
+- [x] WhatsApp number (+34 606 553 525)
+- [x] Instagram & Facebook linked (current henrys.foodclub profiles, confirmed by owner; update when renamed)
+- [x] Address, phone, email confirmed by owner
 - [ ] Operator details → imprint, and a full privacy policy
 - [ ] Closing time Monday–Wednesday
 - [ ] Henry's → KALIMERA: list old URLs, set page-by-page 301 redirects, update the Google Business Profile name, verify Search Console and submit the sitemap
