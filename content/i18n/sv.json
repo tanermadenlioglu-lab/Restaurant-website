@@ -149,5 +149,13 @@
   "pdf": "Ladda ner menyn (PDF)",
   "previewBanner": "Förhandsvisning – innehåller platshållare, ej för publicering",
   "sampleMenu": "Exempelmeny – rätter och priser är preliminära.",
-  "photoSoon": "Foto kommer snart"
+  "photoSoon": "Foto kommer snart",
+  "gallery": {
+    "title": "Intryck",
+    "alt": "Arkitektvisualisering av KALIMERA"
+  },
+  "map": {
+    "consent": "Visa kartan? Google Maps laddas då och Googles integritetspolicy gäller.",
+    "load": "Visa karta"
+  }
 }

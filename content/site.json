@@ -29,5 +29,8 @@
     "address": "Puig de Massanella 1, Loc. 4-6, 07180 Santa Ponsa (Calvià), Mallorca",
     "phone": "+34 971 69 19 34"
   },
-  "menuPdf": null
+  "menuPdf": null,
+  "heroImage": null,
+  "heroIsVisualisation": true,
+  "renderings": []
 }

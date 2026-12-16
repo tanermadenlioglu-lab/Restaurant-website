@@ -149,5 +149,13 @@
   "pdf": "Descargar la carta (PDF)",
   "previewBanner": "Vista previa – contiene marcadores, no publicar",
   "sampleMenu": "Carta de ejemplo – platos y precios provisionales.",
-  "photoSoon": "Foto próximamente"
+  "photoSoon": "Foto próximamente",
+  "gallery": {
+    "title": "Impresiones",
+    "alt": "Visualización arquitectónica de KALIMERA"
+  },
+  "map": {
+    "consent": "¿Mostrar el mapa? Se cargará Google Maps; se aplica la política de privacidad de Google.",
+    "load": "Mostrar mapa"
+  }
 }

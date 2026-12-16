@@ -125,7 +125,7 @@
     "imprintTitle": "Impressum",
     "imprintText": "Die Betreiberangaben (Firma, Anschrift, Steuernummer) werden derzeit bestätigt und vor dem Launch hier veröffentlicht.",
     "privacyTitle": "Datenschutzerklärung",
-    "privacyText": "Diese Website verwendet keine Cookies und kein Tracking und lädt keine externen Schriften. Ihre Sprachwahl wird nur in Ihrem Browser (localStorage) gespeichert. Externe Dienste – das Buchungssystem RESToo, WhatsApp, Google Maps, Instagram und Facebook – werden erst kontaktiert, wenn Sie den jeweiligen Link anklicken; dann gelten deren Datenschutzbestimmungen. Die vollständige Datenschutzerklärung mit Angaben zum Verantwortlichen wird vor dem Launch hier veröffentlicht.",
+    "privacyText": "Diese Website verwendet keine Cookies und kein Tracking und lädt keine externen Schriften. Ihre Sprachwahl wird nur in Ihrem Browser (localStorage) gespeichert. Externe Dienste – das Buchungssystem RESToo, WhatsApp, Google Maps, Instagram und Facebook – werden erst kontaktiert, wenn Sie den jeweiligen Link bzw. „Karte anzeigen“ anklicken; dann gelten deren Datenschutzbestimmungen. Die vollständige Datenschutzerklärung mit Angaben zum Verantwortlichen wird vor dem Launch hier veröffentlicht.",
     "imprintBrand": "{name} wird von dem oben genannten Unternehmen betrieben."
   },
   "allergensTitle": "Allergene",
@@ -149,5 +149,13 @@
   "pdf": "Speisekarte herunterladen (PDF)",
   "previewBanner": "Vorschau – enthält Platzhalter, nicht zur Veröffentlichung",
   "sampleMenu": "Beispielkarte – Gerichte und Preise sind vorläufig.",
-  "photoSoon": "Foto folgt"
+  "photoSoon": "Foto folgt",
+  "gallery": {
+    "title": "Eindrücke",
+    "alt": "Architektur-Visualisierung des KALIMERA"
+  },
+  "map": {
+    "consent": "Karte anzeigen? Dabei wird Google Maps geladen; es gilt die Datenschutzerklärung von Google.",
+    "load": "Karte anzeigen"
+  }
 }

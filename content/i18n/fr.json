@@ -149,5 +149,13 @@
   "pdf": "Télécharger la carte (PDF)",
   "previewBanner": "Aperçu – contient des espaces réservés, ne pas publier",
   "sampleMenu": "Carte d’exemple – plats et prix provisoires.",
-  "photoSoon": "Photo à venir"
+  "photoSoon": "Photo à venir",
+  "gallery": {
+    "title": "Impressions",
+    "alt": "Visualisation architecturale de KALIMERA"
+  },
+  "map": {
+    "consent": "Afficher la carte ? Google Maps sera chargé ; la politique de confidentialité de Google s’applique.",
+    "load": "Afficher la carte"
+  }
 }

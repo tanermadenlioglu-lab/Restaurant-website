@@ -74,21 +74,37 @@ ${i.description ? `<p>${esc(loc(i.description, lang))}</p>` : ''}${i.vegetarian 
   }).join('')}</ul></section>`).join('');
 }
 
+function gallery(lang) {
+  const r = site.renderings || [];
+  if (!r.length) return '';
+  const t = T[lang];
+  return `<section class="wrap gallery"><h2>${esc(t.gallery.title)}</h2><div class="gal">${r.map((src) =>
+    `<figure><img src="${esc(src)}" alt="${esc(t.gallery.alt)}" loading="lazy"><figcaption>${esc(t.hero.visual)}</figcaption></figure>`).join('')}</div></section>`;
+}
+
+function mapBlock(lang) {
+  const t = T[lang]; const a = site.address;
+  const q = encodeURIComponent([a.street, a.postalCode, a.locality, a.municipality, 'Mallorca'].filter(Boolean).join(', '));
+  const src = `https://maps.google.com/maps?q=${q}&z=17&output=embed`;
+  return `<div class="map" data-src="${esc(src)}"><p>${esc(t.map.consent)}</p><button type="button" class="btn primary">${esc(t.map.load)}</button>
+<p class="small"><a href="${esc(site.mapsUrl)}" target="_blank" rel="noopener">${esc(t.contact.route)} ↗</a></p></div>`;
+}
+
 // ---------- page bodies ----------
 function homeBody(lang) {
   const t = T[lang];
   const opening = site.showOpeningNotice ? `<p class="opening">${esc(t.hero.opening.replace('{date}', fmtDate(site.openingDate, lang)))}</p>` : '';
-  const hero = site.heroImage
-    ? `<figure class="hero-img"><img src="${esc(site.heroImage)}" alt="" width="1600" height="1000" fetchpriority="high">${site.heroIsVisualisation ? `<figcaption>${esc(t.hero.visual)}</figcaption>` : ''}</figure>`
-    : '<div class="hero-img placeholder" aria-hidden="true"></div>';
+  const hero = `<div class="hero-img placeholder" aria-hidden="true">${site.heroImage ? `<img class="silhouette" src="${esc(site.heroImage)}" alt="" fetchpriority="high">` : ''}</div>${site.heroImage && site.heroIsVisualisation ? `<span class="vis-badge">${esc(t.hero.visual)}</span>` : ''}`;
   return `<section class="hero">${hero}<div class="hero-text">
 <h1><span class="logo-word">${esc(site.name)}</span><span class="claim">${esc(site.claim)}</span></h1>
 <p class="where">${esc(site.address.locality)} · ${esc(site.address.municipality)} · Mallorca</p>${opening}
 <div class="btns"><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.hero.reserve)}</a><a class="btn ghost" href="${urlOf(lang, 'menu')}">${esc(t.hero.viewMenu)}</a></div></div></section>
 <section class="wrap"><h2>${esc(t.concept.title)}</h2><p class="lead">${esc(t.concept.text)}</p></section>
+${gallery(lang)}
 <section class="wrap band"><h2>${esc(t.preview.title)}</h2>${menuItems(lang, true)}<p><a class="btn ghost" href="${urlOf(lang, 'menu')}">${esc(t.preview.cta)}</a></p></section>
 <section class="wrap" id="takeaway"><h2>${esc(t.takeaway.title)}</h2><p>${esc(t.takeaway.text)}</p><p><strong>${esc(t.takeaway.note)}</strong></p>${waButtons(lang)}</section>
 <section class="wrap grid2"><div><h2>${esc(t.hours.title)}</h2>${hoursTable(lang)}</div><div><h2>${esc(t.contact.title)}</h2>${contactBlock(lang)}<p><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.nav.reserve)}</a></p></div></section>
+<section class="wrap">${mapBlock(lang)}</section>
 <section class="wrap faq"><h2>${esc(t.faq.title)}</h2>${t.faq.items.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>`;
 }
 
@@ -105,6 +121,7 @@ function contactBody(lang) {
   const t = T[lang];
   return `<section class="wrap"><h1>${esc(t.nav.contact)}</h1><div class="grid2">
 <div><h2>${esc(t.hours.title)}</h2>${hoursTable(lang)}</div><div><h2>${esc(t.contact.title)}</h2>${contactBlock(lang)}</div></div>
+${mapBlock(lang)}
 <div class="grid2"><div id="reserve"><h2>${esc(t.contact.reserveTitle)}</h2><p>${esc(t.contact.reserveText)}</p><p><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.nav.reserve)}</a></p></div>
 <div id="whatsapp"><h2>WhatsApp</h2>${waButtons(lang)}</div></div></section>`;
 }
@@ -198,6 +215,7 @@ ${BODIES[page](lang)}
 <a class="wa" href="${esc(waHref(lang, 'table'))}"${ext(waHref(lang, 'table'))}>WhatsApp · ${esc(t.nav.reserve)}</a>
 <a class="wa" href="${esc(waHref(lang, 'takeaway'))}"${ext(waHref(lang, 'takeaway'))}>WhatsApp · ${esc(t.takeaway.title)}</a>
 </nav>
+<script>document.querySelectorAll('.map button').forEach(function(btn){btn.addEventListener('click',function(){var m=btn.closest('.map');var f=document.createElement('iframe');f.src=m.dataset.src;f.title='Google Maps';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';m.innerHTML='';m.appendChild(f);m.classList.add('loaded')})});</script>
 <script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('kalimera-lang',a.dataset.lang)}catch(e){}})});</script>
 </body>
 </html>

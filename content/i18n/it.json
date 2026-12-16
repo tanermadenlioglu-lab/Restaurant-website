@@ -149,5 +149,13 @@
   "pdf": "Scarica il menu (PDF)",
   "previewBanner": "Anteprima – contiene segnaposto, non pubblicare",
   "sampleMenu": "Menu di esempio – piatti e prezzi provvisori.",
-  "photoSoon": "Foto in arrivo"
+  "photoSoon": "Foto in arrivo",
+  "gallery": {
+    "title": "Impressioni",
+    "alt": "Visualizzazione architettonica di KALIMERA"
+  },
+  "map": {
+    "consent": "Mostrare la mappa? Verrà caricato Google Maps; si applica l’informativa privacy di Google.",
+    "load": "Mostra mappa"
+  }
 }

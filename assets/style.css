@@ -104,3 +104,17 @@ address { font-style: normal; }
 .dish-img .ph { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .4rem; background: linear-gradient(150deg, #3b5a47, #1e3227); color: var(--latte); font-size: .85rem; }
 .dish-body { padding: 1rem 1.1rem 1.2rem; }
 .sample-note { background: #fff4e5; border-left: 4px solid var(--cappuccino); padding: .6rem 1rem; }
+
+/* Rendering as a soft silhouette behind the big KALIMERA */
+.hero-img .silhouette { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .28; mix-blend-mode: luminosity; filter: grayscale(.3) contrast(1.1); }
+.vis-badge { position: absolute; right: 1rem; top: 1rem; z-index: 2; background: rgba(0,0,0,.55); color: #fff; padding: .2rem .7rem; border-radius: 1rem; font-size: .8rem; }
+.gal { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
+.gal figure { position: relative; margin: 0; border-radius: .8rem; overflow: hidden; aspect-ratio: 4 / 3; }
+.gal img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gal figcaption { position: absolute; left: .6rem; bottom: .6rem; background: rgba(0,0,0,.55); color: #fff; font-size: .8rem; padding: .15rem .6rem; border-radius: 1rem; }
+
+/* Map: loads only after click (privacy) */
+.map { margin-top: 2rem; min-height: 22rem; border-radius: .8rem; overflow: hidden; background: linear-gradient(150deg, #3b5a47, #1e3227); color: var(--latte); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
+.map a { color: #fff; }
+.map.loaded { padding: 0; display: block; }
+.map iframe { width: 100%; height: 26rem; border: 0; display: block; }

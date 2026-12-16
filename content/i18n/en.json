@@ -149,5 +149,13 @@
   "pdf": "Download menu (PDF)",
   "previewBanner": "Preview – contains placeholders, not for publication",
   "sampleMenu": "Sample menu – dishes and prices are provisional.",
-  "photoSoon": "Photo coming soon"
+  "photoSoon": "Photo coming soon",
+  "gallery": {
+    "title": "Impressions",
+    "alt": "Architectural visualisation of KALIMERA"
+  },
+  "map": {
+    "consent": "Show the map? This loads Google Maps; Google’s privacy policy applies.",
+    "load": "Show map"
+  }
 }
