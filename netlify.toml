@@ -1,0 +1,9 @@
+[build]
+  command = "node scripts/build.js"
+  publish = "dist"
+
+# Preview: keep search engines out. Remove this block at launch (together with "preview": false in content/site.json).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
