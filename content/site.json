@@ -30,7 +30,20 @@
     "phone": "+34 971 69 19 34"
   },
   "menuPdf": null,
-  "heroImage": null,
+  "heroImage": "/assets/renderings/aussen-1600.webp",
   "heroIsVisualisation": true,
-  "renderings": []
+  "renderings": [
+    "/assets/renderings/terrasse-1-800.webp",
+    "/assets/renderings/bar-800.webp",
+    "/assets/renderings/innen-2-800.webp",
+    "/assets/renderings/terrasse-2-800.webp",
+    "/assets/renderings/innen-1-800.webp",
+    "/assets/renderings/innen-3-800.webp"
+  ],
+  "renderingCredit": "Moysig Design",
+  "silhouettes": {
+    "takeaway": "/assets/renderings/bar-1600.webp",
+    "footer": "/assets/renderings/terrasse-2-1600.webp",
+    "contact": "/assets/renderings/innen-2-1600.webp"
+  }
 }

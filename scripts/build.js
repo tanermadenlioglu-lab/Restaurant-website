@@ -74,12 +74,14 @@ ${i.description ? `<p>${esc(loc(i.description, lang))}</p>` : ''}${i.vegetarian 
   }).join('')}</ul></section>`).join('');
 }
 
+const sil = (key) => (site.silhouettes || {})[key] ? ` style="--sil:url('${esc(site.silhouettes[key])}')" data-sil` : '';
+
 function gallery(lang) {
   const r = site.renderings || [];
   if (!r.length) return '';
   const t = T[lang];
   return `<section class="wrap gallery"><h2>${esc(t.gallery.title)}</h2><div class="gal">${r.map((src) =>
-    `<figure><img src="${esc(src)}" alt="${esc(t.gallery.alt)}" loading="lazy"><figcaption>${esc(t.hero.visual)}</figcaption></figure>`).join('')}</div></section>`;
+    `<figure><img src="${esc(src)}" alt="${esc(t.gallery.alt)}" loading="lazy"><figcaption>${esc(t.hero.visual)}${site.renderingCredit ? ' · ' + esc(site.renderingCredit) : ''}</figcaption></figure>`).join('')}</div></section>`;
 }
 
 function mapBlock(lang) {
@@ -94,7 +96,7 @@ function mapBlock(lang) {
 function homeBody(lang) {
   const t = T[lang];
   const opening = site.showOpeningNotice ? `<p class="opening">${esc(t.hero.opening.replace('{date}', fmtDate(site.openingDate, lang)))}</p>` : '';
-  const hero = `<div class="hero-img placeholder" aria-hidden="true">${site.heroImage ? `<img class="silhouette" src="${esc(site.heroImage)}" alt="" fetchpriority="high">` : ''}</div>${site.heroImage && site.heroIsVisualisation ? `<span class="vis-badge">${esc(t.hero.visual)}</span>` : ''}`;
+  const hero = `<div class="hero-img placeholder" aria-hidden="true">${site.heroImage ? `<img class="silhouette" src="${esc(site.heroImage)}" alt="" fetchpriority="high">` : ''}</div>${site.heroImage && site.heroIsVisualisation ? `<span class="vis-badge">${esc(t.hero.visual)}${site.renderingCredit ? ' · ' + esc(site.renderingCredit) : ''}</span>` : ''}`;
   return `<section class="hero">${hero}<div class="hero-text">
 <h1><span class="logo-word">${esc(site.name)}</span><span class="claim">${esc(site.claim)}</span></h1>
 <p class="where">${esc(site.address.locality)} · ${esc(site.address.municipality)} · Mallorca</p>${opening}
@@ -102,8 +104,8 @@ function homeBody(lang) {
 <section class="wrap"><h2>${esc(t.concept.title)}</h2><p class="lead">${esc(t.concept.text)}</p></section>
 ${gallery(lang)}
 <section class="wrap band"><h2>${esc(t.preview.title)}</h2>${menuItems(lang, true)}<p><a class="btn ghost" href="${urlOf(lang, 'menu')}">${esc(t.preview.cta)}</a></p></section>
-<section class="wrap" id="takeaway"><h2>${esc(t.takeaway.title)}</h2><p>${esc(t.takeaway.text)}</p><p><strong>${esc(t.takeaway.note)}</strong></p>${waButtons(lang)}</section>
-<section class="wrap grid2"><div><h2>${esc(t.hours.title)}</h2>${hoursTable(lang)}</div><div><h2>${esc(t.contact.title)}</h2>${contactBlock(lang)}<p><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.nav.reserve)}</a></p></div></section>
+<section class="wrap" id="takeaway"${sil('takeaway')}><h2>${esc(t.takeaway.title)}</h2><p>${esc(t.takeaway.text)}</p><p><strong>${esc(t.takeaway.note)}</strong></p>${waButtons(lang)}</section>
+<section class="wrap grid2"${sil('contact')}><div><h2>${esc(t.hours.title)}</h2>${hoursTable(lang)}</div><div><h2>${esc(t.contact.title)}</h2>${contactBlock(lang)}<p><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.nav.reserve)}</a></p></div></section>
 <section class="wrap">${mapBlock(lang)}</section>
 <section class="wrap faq"><h2>${esc(t.faq.title)}</h2>${t.faq.items.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>`;
 }
@@ -204,7 +206,7 @@ ${site.preview ? `<div class="preview-banner" role="note">${esc(t.previewBanner)
 <main id="main">
 ${BODIES[page](lang)}
 </main>
-<footer class="site-footer"><div class="wrap grid3">
+<footer class="site-footer"${sil('footer')}><div class="wrap grid3">
 <div><p class="logo">${esc(site.name)}</p><p>${esc(site.claim)}</p><p>${esc(site.address.locality)} (${esc(site.address.localityAlt)}), ${esc(site.address.municipality)}, Mallorca</p></div>
 <div><h2>${esc(t.hours.title)}</h2>${hoursTable(lang)}</div>
 <div>${contactBlock(lang)}${social ? `<p class="social" aria-label="${esc(t.footer.follow)}">${social}</p>` : ''}
