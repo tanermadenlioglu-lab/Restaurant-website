@@ -35,7 +35,9 @@
           ],
           "vegetarian": true,
           "featured": true,
-          "image": null
+          "image": "/assets/menu/tzatziki.webp",
+          "imageCredit": "Foto: Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons",
+          "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tzatziki_meze_or_appetizer,_also_used_as_a_sauce.jpg"
         },
         {
           "name": {
@@ -239,7 +241,9 @@
           ],
           "vegetarian": false,
           "featured": true,
-          "image": null
+          "image": "/assets/menu/gyros-pita.webp",
+          "imageCredit": "Foto: Alpha · CC BY-SA 2.0 · Wikimedia Commons",
+          "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Lamb_giros_-_Medallion_Souvlaki_and_Cakes.jpg"
         },
         {
           "name": {
@@ -261,7 +265,9 @@
           ],
           "vegetarian": false,
           "featured": true,
-          "image": null
+          "image": "/assets/menu/gyros-plate.webp",
+          "imageCredit": "Foto: Tamorlan · CC BY 3.0 · Wikimedia Commons",
+          "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Plate_with_Gyros_Vegetables.jpg"
         },
         {
           "name": {
@@ -408,7 +414,9 @@
           ],
           "vegetarian": true,
           "featured": true,
-          "image": null
+          "image": "/assets/menu/baklava.webp",
+          "imageCredit": "Foto: Challiyan · CC BY-SA 4.0 · Wikimedia Commons",
+          "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Baklava_2.jpg"
         },
         {
           "name": {

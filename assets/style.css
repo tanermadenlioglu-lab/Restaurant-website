@@ -125,3 +125,6 @@ address { font-style: normal; }
 .site-footer[data-sil]::before { opacity: .16; mix-blend-mode: luminosity; filter: grayscale(.4); }
 #takeaway[data-sil], .grid2[data-sil] { max-width: none; padding-left: max(1.25rem, calc((100% - 69.5rem) / 2)); padding-right: max(1.25rem, calc((100% - 69.5rem) / 2)); }
 .hero-img .silhouette { opacity: .34; }
+.dish-img { position: relative; }
+.dish-img figcaption { position: absolute; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,.5); font-size: .65rem; padding: .15rem .4rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dish-img figcaption a { color: #fff; text-decoration: none; }
