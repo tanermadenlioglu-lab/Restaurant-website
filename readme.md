@@ -39,7 +39,7 @@ A Git-based CMS with preview (e.g. Decap CMS or TinaCMS) can be connected to `co
 ## Open approvals before go-live
 - [ ] Final domain → `baseUrl` in `site.json`. Connect the Namecheap domain to hosting only after approval, check HTTPS, **leave the mail DNS records unchanged**.
 - [ ] Logo and architect rendering (PDF) → colours, `heroImage` (+ `heroIsVisualisation: true` until real photos exist)
-- [ ] Approved menu with prices & allergens (+ optional PDF)
+- [ ] Replace the PLACEHOLDER sample menu (`placeholder: true`, 19 dishes, provisional prices, no photos) with the approved menu, prices & allergens (+ optional PDF)
 - [ ] Official RESToo booking link / widget
 - [ ] WhatsApp number
 - [ ] Instagram & Facebook URLs for KALIMERA (do not reuse old Henry's profiles unchecked)

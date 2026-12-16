@@ -64,10 +64,13 @@ function menuItems(lang, onlyFeatured) {
   const t = T[lang];
   const cats = menu.categories.map((c) => ({ ...c, items: c.items.filter((i) => !onlyFeatured || i.featured) })).filter((c) => c.items.length);
   if (!cats.length) return `<p class="pending">${esc(t.menuPending)}</p>`;
-  return cats.map((c) => `<section class="menu-cat"><h${onlyFeatured ? 3 : 2}>${esc(loc(c.title, lang))}</h${onlyFeatured ? 3 : 2}><ul class="dishes">${c.items.map((i) => {
+  return (menu.placeholder ? `<p class="sample-note">${esc(t.sampleMenu)}</p>` : '') + cats.map((c) => `<section class="menu-cat"><h${onlyFeatured ? 3 : 2}>${esc(loc(c.title, lang))}</h${onlyFeatured ? 3 : 2}><ul class="dishes">${c.items.map((i) => {
     const al = (i.allergens || []).map((n) => t.allergens[n - 1]).filter(Boolean);
-    return `<li><div class="dish-head"><span class="dish">${esc(loc(i.name, lang))}</span>${i.price ? `<span class="price">${esc(Number(i.price).toFixed(2).replace('.', lang === 'en' ? '.' : ','))} €</span>` : ''}</div>
-${i.description ? `<p>${esc(loc(i.description, lang))}</p>` : ''}${i.vegetarian ? `<span class="tag">${esc(t.vegetarian)}</span>` : ''}${!onlyFeatured && al.length ? `<p class="allergens">${esc(t.allergensTitle)}: ${esc(al.join(', '))}</p>` : ''}</li>`;
+    const img = i.image
+      ? `<img src="${esc(i.image)}" alt="${esc(loc(i.name, lang))}" loading="lazy" width="600" height="400">`
+      : `<div class="ph" aria-hidden="true"><svg viewBox="0 0 100 100" width="64" height="64"><circle cx="50" cy="50" r="40" fill="#f7f1e9"/><circle cx="50" cy="50" r="28" fill="none" stroke="#b8957a" stroke-width="2"/><path d="M14 22v20M10 22v12a4 4 0 0 0 8 0V22M86 22c-6 4-6 16 0 20v34" stroke="#f7f1e9" stroke-width="3" fill="none"/></svg><span>${esc(t.photoSoon)}</span></div>`;
+    return `<li><figure class="dish-img">${img}</figure><div class="dish-body"><div class="dish-head"><span class="dish">${esc(loc(i.name, lang))}</span>${i.price ? `<span class="price">${esc(Number(i.price).toFixed(2).replace('.', lang === 'en' ? '.' : ','))} €</span>` : ''}</div>
+${i.description ? `<p>${esc(loc(i.description, lang))}</p>` : ''}${i.vegetarian ? `<span class="tag">${esc(t.vegetarian)}</span>` : ''}${!onlyFeatured && al.length ? `<p class="allergens">${esc(t.allergensTitle)}: ${esc(al.join(', '))}</p>` : ''}</div></li>`;
   }).join('')}</ul></section>`).join('');
 }
 

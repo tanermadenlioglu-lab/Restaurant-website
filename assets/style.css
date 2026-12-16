@@ -95,3 +95,12 @@ address { font-style: normal; }
   .hide-mobile { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Menu cards with photo slot */
+.dishes { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+.dishes li { border: 0; padding: 0; background: #fff; border-radius: .8rem; overflow: hidden; box-shadow: 0 2px 10px rgba(42,36,32,.08); }
+.dish-img { margin: 0; aspect-ratio: 3 / 2; }
+.dish-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dish-img .ph { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .4rem; background: linear-gradient(150deg, #3b5a47, #1e3227); color: var(--latte); font-size: .85rem; }
+.dish-body { padding: 1rem 1.1rem 1.2rem; }
+.sample-note { background: #fff4e5; border-left: 4px solid var(--cappuccino); padding: .6rem 1rem; }
