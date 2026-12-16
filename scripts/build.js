@@ -223,6 +223,7 @@ ${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${base}${u
 </urlset>
 `;
 write('sitemap.xml', sitemap);
+if (site.preview) write('_headers', '/*\n  X-Robots-Tag: noindex, nofollow\n');
 write('robots.txt', site.preview ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
 write('404.html', layout('en', 'home').replace(/<main id="main">[\s\S]*<\/main>/, '<main id="main"><section class="wrap"><h1>404</h1><p><a href="/">KALIMERA</a></p></section></main>'));
 console.log(`Built ${urls.length + 1} pages into dist/ (preview=${site.preview})`);
