@@ -1,0 +1,5 @@
+{
+  "_comment": "Approved menu only. No invented dishes or prices. While 'categories' is empty, menu pages show the 'menuPending' text. Example category: {\"id\":\"mezedes\",\"title\":{\"en\":\"Mezedes\",\"de\":\"Mezedes\",...},\"items\":[{\"name\":{\"en\":\"...\"},\"description\":{\"en\":\"...\"},\"price\":\"9.50\",\"allergens\":[1,7],\"vegetarian\":true,\"featured\":true}]}. Allergen numbers follow EU Regulation 1169/2011 (1-14), see i18n 'allergens'. Missing translations fall back to English.",
+  "currency": "EUR",
+  "categories": []
+}

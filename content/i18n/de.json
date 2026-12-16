@@ -1,0 +1,41 @@
+{
+  "lang": "de", "locale": "de_DE", "langName": "Deutsch",
+  "slugs": { "home": "", "menu": "speisekarte", "contact": "kontakt", "imprint": "impressum", "privacy": "datenschutz" },
+  "skip": "Zum Inhalt springen",
+  "langLabel": "Sprache",
+  "nav": { "home": "Start", "menu": "Speisekarte", "contact": "Kontakt & Zeiten", "reserve": "Tisch reservieren" },
+  "seo": {
+    "home": { "title": "KALIMERA Santa Ponsa – Griechisches & mediterranes Restaurant", "description": "KALIMERA in Santa Ponsa (Calvià, Mallorca): Greek Soul & Mediterranean Kitchen, frisch zubereitet. Vor Ort genießen oder mitnehmen. Eröffnung am 7. März 2027 – jetzt Tisch reservieren." },
+    "menu": { "title": "Speisekarte – KALIMERA Griechisches Restaurant Santa Ponsa", "description": "Die Speisekarte des KALIMERA in Santa Ponsa, Mallorca: griechische und mediterrane Gerichte, Preise und Allergenangaben." },
+    "contact": { "title": "Kontakt, Öffnungszeiten & Anfahrt – KALIMERA Santa Ponsa", "description": "Öffnungszeiten, Adresse, Anfahrt, Reservierung und Takeaway-Anfragen für das KALIMERA, griechisches Restaurant in Santa Ponsa, Mallorca." },
+    "imprint": { "title": "Impressum – KALIMERA", "description": "Impressum des KALIMERA, Santa Ponsa." },
+    "privacy": { "title": "Datenschutz – KALIMERA", "description": "Datenschutzerklärung der KALIMERA-Website." }
+  },
+  "hero": { "opening": "Eröffnung am {date}", "reserve": "Tisch reservieren", "viewMenu": "Speisekarte ansehen", "visual": "Visualisierung" },
+  "concept": { "title": "Küche & Konzept", "text": "Griechische Seele, mediterrane Küche: Im KALIMERA in Santa Ponsa kochen wir mit frischen Zutaten und bereiten jedes Gericht frisch zu. Genießen Sie es bei uns am Tisch oder nehmen Sie es mit." },
+  "preview": { "title": "Aus unserer Küche", "cta": "Zur vollständigen Speisekarte" },
+  "menuPending": "Unsere Speisekarte wird gerade fertiggestellt und vor der Eröffnung hier veröffentlicht.",
+  "takeaway": { "title": "Takeaway", "text": "Alle Gerichte werden frisch zubereitet – zum Genießen vor Ort oder zum Mitnehmen. Schicken Sie uns Ihre Takeaway-Anfrage per WhatsApp, wir antworten mit Bestätigung und Abholzeit.", "note": "Wir bieten keine Lieferung an." },
+  "hours": { "title": "Öffnungszeiten", "intro": "Täglich geöffnet (Ortszeit Mallorca).", "days": ["Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag","Sonntag"], "from": "ab {time} Uhr", "special": "Sonderöffnungszeiten" },
+  "contact": { "title": "Kontakt & Anfahrt", "address": "Adresse", "phone": "Telefon", "email": "E-Mail", "route": "Route planen", "tbd": "wird in Kürze veröffentlicht", "reserveTitle": "Tisch reservieren", "reserveText": "Reservieren Sie Ihren Tisch online – in einer Minute erledigt." },
+  "wa": { "table": "Tisch per WhatsApp anfragen", "takeaway": "Takeaway per WhatsApp anfragen", "tableMsg": "Hallo KALIMERA, ich möchte einen Tisch anfragen. Datum: … Uhrzeit: … Personen: … Name: …", "takeawayMsg": "Hallo KALIMERA, ich möchte Takeaway bestellen. Gerichte: … Abholzeit: … Name: …", "disclaimer": "WhatsApp-Anfragen sind erst nach Antwort des Restaurants bestätigt. Keine Lieferung." },
+  "faq": { "title": "Gut zu wissen", "items": [
+    { "q": "Wo liegt das KALIMERA?", "a": "In Santa Ponsa (Santa Ponça), Gemeinde Calvià, im Südwesten Mallorcas." },
+    { "q": "Welche Küche gibt es?", "a": "Griechische und mediterrane Küche, frisch zubereitet." },
+    { "q": "Wann eröffnet das Restaurant?", "a": "Am 7. März 2027." },
+    { "q": "Kann ich einen Tisch reservieren?", "a": "Ja – online über unser Buchungssystem oder als Anfrage per WhatsApp (bestätigt nach unserer Antwort)." },
+    { "q": "Gibt es Takeaway oder Lieferung?", "a": "Alle Gerichte gibt es auch zum Mitnehmen. Eine Lieferung bieten wir nicht an." }
+  ] },
+  "footer": { "imprint": "Impressum", "privacy": "Datenschutz", "follow": "Folgen Sie uns" },
+  "legal": {
+    "imprintTitle": "Impressum",
+    "imprintText": "Die Betreiberangaben (Firma, Anschrift, Steuernummer) werden derzeit bestätigt und vor dem Launch hier veröffentlicht.",
+    "privacyTitle": "Datenschutzerklärung",
+    "privacyText": "Diese Website verwendet keine Cookies und kein Tracking und lädt keine externen Schriften. Ihre Sprachwahl wird nur in Ihrem Browser (localStorage) gespeichert. Externe Dienste – das Buchungssystem RESToo, WhatsApp, Google Maps, Instagram und Facebook – werden erst kontaktiert, wenn Sie den jeweiligen Link anklicken; dann gelten deren Datenschutzbestimmungen. Die vollständige Datenschutzerklärung mit Angaben zum Verantwortlichen wird vor dem Launch hier veröffentlicht."
+  },
+  "allergensTitle": "Allergene",
+  "allergens": ["Gluten","Krebstiere","Eier","Fisch","Erdnüsse","Soja","Milch","Schalenfrüchte","Sellerie","Senf","Sesam","Sulfite","Lupinen","Weichtiere"],
+  "vegetarian": "vegetarisch",
+  "pdf": "Speisekarte herunterladen (PDF)",
+  "previewBanner": "Vorschau – enthält Platzhalter, nicht zur Veröffentlichung"
+}

@@ -1,0 +1,32 @@
+{
+  "_comment": "Central data. Every value null or marked in 'open' is NOT yet confirmed and will be hidden or replaced by a fallback. Change values here, then run: node scripts/build.js",
+  "name": "KALIMERA",
+  "claim": "Greek Soul & Mediterranean Kitchen",
+  "baseUrl": "https://www.example.com",
+  "preview": true,
+  "openingDate": "2027-03-07",
+  "showOpeningNotice": true,
+  "address": {
+    "street": null,
+    "postalCode": null,
+    "locality": "Santa Ponsa",
+    "localityAlt": "Santa Ponça",
+    "municipality": "Calvià",
+    "region": "Mallorca, Illes Balears",
+    "country": "ES"
+  },
+  "geo": null,
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Santa+Ponsa+Calvi%C3%A0+Mallorca",
+  "phone": null,
+  "email": null,
+  "whatsapp": null,
+  "restooUrl": null,
+  "instagram": null,
+  "facebook": null,
+  "operator": {
+    "legalName": null,
+    "taxId": null,
+    "address": null
+  },
+  "menuPdf": null
+}
