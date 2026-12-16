@@ -38,6 +38,7 @@ A Git-based CMS with preview (e.g. Decap CMS or TinaCMS) can be connected to `co
 
 ## Open approvals before go-live
 - [ ] Final domain → `baseUrl` in `site.json`. Connect the Namecheap domain to hosting only after approval, check HTTPS, **leave the mail DNS records unchanged**.
+- [x] Renderings by Moysig Design: usage on the website approved (per owner, 2026-12-16); credit "Visualisierung · Moysig Design" stays visible
 - [ ] Logo and architect rendering (PDF) → colours, `heroImage` (+ `heroIsVisualisation: true` until real photos exist)
 - [ ] Replace the PLACEHOLDER sample menu (`placeholder: true`, 19 dishes, provisional prices, no photos) with the approved menu, prices & allergens (+ optional PDF)
 - [x] RESToo booking link (https://sirhenry.myrestoo.net/ – still the Henry's account; update if a KALIMERA account is created)
