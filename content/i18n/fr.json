@@ -1,0 +1,161 @@
+{
+  "lang": "fr",
+  "locale": "fr_FR",
+  "langName": "Français",
+  "slugs": {
+    "home": "",
+    "menu": "carte",
+    "contact": "contact",
+    "imprint": "mentions-legales",
+    "privacy": "confidentialite"
+  },
+  "skip": "Aller au contenu",
+  "langLabel": "Langue",
+  "nav": {
+    "home": "Accueil",
+    "menu": "Carte",
+    "contact": "Contact & horaires",
+    "reserve": "Réserver une table"
+  },
+  "seo": {
+    "home": {
+      "title": "KALIMERA Santa Ponsa – Restaurant grec et méditerranéen",
+      "description": "KALIMERA à Santa Ponsa (Calvià, Majorque) : âme grecque et cuisine méditerranéenne, préparée minute. Sur place ou à emporter. Ouverture le 7 mars 2027 – réservez votre table."
+    },
+    "menu": {
+      "title": "Carte – KALIMERA restaurant grec Santa Ponsa",
+      "description": "La carte de KALIMERA à Santa Ponsa, Majorque : plats grecs et méditerranéens, prix et allergènes."
+    },
+    "contact": {
+      "title": "Contact, horaires et accès – KALIMERA Santa Ponsa",
+      "description": "Horaires, adresse, itinéraire, réservations et demandes à emporter pour KALIMERA, restaurant grec à Santa Ponsa, Majorque."
+    },
+    "imprint": {
+      "title": "Mentions légales – KALIMERA",
+      "description": "Mentions légales de KALIMERA, Santa Ponsa."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité – KALIMERA",
+      "description": "Politique de confidentialité du site KALIMERA."
+    }
+  },
+  "hero": {
+    "opening": "Ouverture le {date}",
+    "reserve": "Réserver une table",
+    "viewMenu": "Voir la carte",
+    "visual": "Visualisation"
+  },
+  "concept": {
+    "title": "Cuisine & concept",
+    "text": "Âme grecque, cuisine méditerranéenne : chez KALIMERA à Santa Ponsa, nous cuisinons avec des produits frais et préparons chaque plat minute. À savourer à table chez nous ou à emporter."
+  },
+  "preview": {
+    "title": "Extrait de notre carte",
+    "cta": "Voir toute la carte"
+  },
+  "menuPending": "Notre carte est en cours de finalisation et sera publiée ici avant l'ouverture.",
+  "takeaway": {
+    "title": "À emporter",
+    "text": "Tous nos plats sont préparés minute – à déguster sur place ou à emporter. Envoyez-nous votre demande à emporter par WhatsApp : nous vous répondrons avec une confirmation et l'heure de retrait.",
+    "note": "Nous ne proposons pas de livraison."
+  },
+  "hours": {
+    "title": "Horaires",
+    "intro": "Ouvert tous les jours (heure locale de Majorque).",
+    "days": [
+      "Lundi",
+      "Mardi",
+      "Mercredi",
+      "Jeudi",
+      "Vendredi",
+      "Samedi",
+      "Dimanche"
+    ],
+    "from": "à partir de {time}",
+    "special": "Horaires exceptionnels"
+  },
+  "contact": {
+    "title": "Contact & accès",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "route": "Itinéraire",
+    "tbd": "bientôt communiqué",
+    "reserveTitle": "Réserver une table",
+    "reserveText": "Réservez votre table en ligne en une minute."
+  },
+  "wa": {
+    "table": "Demander une table par WhatsApp",
+    "takeaway": "Commander à emporter par WhatsApp",
+    "tableMsg": "Bonjour KALIMERA, je souhaite demander une table. Date : … Heure : … Personnes : … Nom : …",
+    "takeawayMsg": "Bonjour KALIMERA, je souhaite commander à emporter. Plats : … Heure de retrait : … Nom : …",
+    "disclaimer": "Les demandes WhatsApp ne sont confirmées qu'après la réponse du restaurant. Pas de livraison."
+  },
+  "faq": {
+    "title": "Bon à savoir",
+    "items": [
+      {
+        "q": "Où se trouve KALIMERA ?",
+        "a": "À Santa Ponsa (Santa Ponça), commune de Calvià, dans le sud-ouest de Majorque."
+      },
+      {
+        "q": "Quelle cuisine proposez-vous ?",
+        "a": "Une cuisine grecque et méditerranéenne, préparée minute."
+      },
+      {
+        "q": "Quand ouvrez-vous ?",
+        "a": "Nous ouvrons le 7 mars 2027."
+      },
+      {
+        "q": "Puis-je réserver une table ?",
+        "a": "Oui – en ligne via notre système de réservation, ou par demande WhatsApp (confirmée après notre réponse)."
+      },
+      {
+        "q": "Proposez-vous la vente à emporter ou la livraison ?",
+        "a": "Tous les plats sont disponibles à emporter. Nous ne livrons pas."
+      }
+    ]
+  },
+  "footer": {
+    "imprint": "Mentions légales",
+    "privacy": "Confidentialité",
+    "follow": "Suivez-nous"
+  },
+  "legal": {
+    "imprintTitle": "Mentions légales",
+    "imprintText": "Les informations sur l'exploitant (raison sociale, adresse, numéro fiscal) sont en cours de confirmation et seront publiées ici avant le lancement.",
+    "privacyTitle": "Politique de confidentialité",
+    "privacyText": "Ce site n'utilise ni cookies ni suivi et ne charge aucune police externe. Votre choix de langue est uniquement enregistré dans votre navigateur (localStorage). Les services externes – le système de réservation RESToo, WhatsApp, Google Maps, Instagram et Facebook – ne sont contactés que lorsque vous cliquez sur le lien correspondant ; leurs propres politiques de confidentialité s'appliquent alors. La politique complète, avec les coordonnées du responsable, sera publiée ici avant le lancement.",
+    "imprintBrand": "{name} est exploité par la société mentionnée ci-dessus."
+  },
+  "allergensTitle": "Allergènes",
+  "allergens": [
+    "Gluten",
+    "Crustacés",
+    "Œufs",
+    "Poisson",
+    "Arachides",
+    "Soja",
+    "Lait",
+    "Fruits à coque",
+    "Céleri",
+    "Moutarde",
+    "Sésame",
+    "Sulfites",
+    "Lupin",
+    "Mollusques"
+  ],
+  "vegetarian": "végétarien",
+  "pdf": "Télécharger la carte (PDF)",
+  "previewBanner": "Aperçu – contient des espaces réservés, ne pas publier",
+  "sampleMenu": "Carte d’exemple – plats et prix provisoires.",
+  "photoSoon": "Photo à venir",
+  "gallery": {
+    "title": "Impressions",
+    "alt": "Visualisation architecturale de KALIMERA"
+  },
+  "map": {
+    "consent": "Afficher la carte ? Google Maps sera chargé ; la politique de confidentialité de Google s’applique.",
+    "load": "Afficher la carte"
+  }
+}

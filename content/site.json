@@ -1,0 +1,52 @@
+{
+  "_comment": "Central data. Every value null or marked in 'open' is NOT yet confirmed and will be hidden or replaced by a fallback. Change values here, then run: node scripts/build.js",
+  "name": "KALIMERA",
+  "claim": "Greek Soul & Mediterranean Kitchen",
+  "baseUrl": "https://kalimera.restaurant",
+  "preview": true,
+  "openingDate": "2027-03-07",
+  "showOpeningNotice": true,
+  "address": {
+    "street": "Puig de Massanella, Local 4-6",
+    "postalCode": "07180",
+    "locality": "Santa Ponsa",
+    "localityAlt": "Santa Ponça",
+    "municipality": "Calvià",
+    "region": "Mallorca, Illes Balears",
+    "country": "ES"
+  },
+  "geo": null,
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Puig+de+Massanella+4%2C+07180+Santa+Ponsa%2C+Calvi%C3%A0%2C+Mallorca",
+  "phone": "+34 606 553 525",
+  "email": "kalimera-restaurant@gmail.com",
+  "whatsapp": "+34606553525",
+  "restooUrl": "https://sirhenry.myrestoo.net/",
+  "instagram": "https://www.instagram.com/henrys.foodclub/",
+  "facebook": "https://www.facebook.com/share/151eD29ZbZP/",
+  "operator": {
+    "legalName": "HENRYS BISTRO S.L.U.",
+    "taxId": "CIF: B-42907840",
+    "address": "Puig de Massanella 1, Loc. 4-6, 07180 Santa Ponsa (Calvià), Mallorca",
+    "phone": "+34 971 69 19 34"
+  },
+  "menuPdf": null,
+  "heroImage": "/assets/renderings/aussen-1600.webp",
+  "heroIsVisualisation": true,
+  "renderings": [
+    "/assets/renderings/terrasse-1-800.webp",
+    "/assets/renderings/bar-800.webp",
+    "/assets/renderings/innen-2-800.webp",
+    "/assets/renderings/terrasse-2-800.webp",
+    "/assets/renderings/innen-1-800.webp",
+    "/assets/renderings/innen-3-800.webp"
+  ],
+  "renderingCredit": "Moysig Design",
+  "silhouettes": {
+    "takeaway": "/assets/renderings/bar-1600.webp",
+    "footer": "/assets/renderings/terrasse-2-1600.webp",
+    "contact": "/assets/renderings/innen-2-1600.webp"
+  },
+  "aliasDomains": [
+    "santaponsa.restaurant"
+  ]
+}

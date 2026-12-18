@@ -1,0 +1,161 @@
+{
+  "lang": "it",
+  "locale": "it_IT",
+  "langName": "Italiano",
+  "slugs": {
+    "home": "",
+    "menu": "menu",
+    "contact": "contatti",
+    "imprint": "note-legali",
+    "privacy": "privacy"
+  },
+  "skip": "Vai al contenuto",
+  "langLabel": "Lingua",
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "contact": "Contatti e orari",
+    "reserve": "Prenota un tavolo"
+  },
+  "seo": {
+    "home": {
+      "title": "KALIMERA Santa Ponsa – Ristorante greco e mediterraneo",
+      "description": "KALIMERA a Santa Ponsa (Calvià, Maiorca): anima greca e cucina mediterranea, preparata al momento. Da gustare qui o da asporto. Apertura il 7 marzo 2027 – prenota un tavolo."
+    },
+    "menu": {
+      "title": "Menu – KALIMERA ristorante greco Santa Ponsa",
+      "description": "Il menu di KALIMERA a Santa Ponsa, Maiorca: piatti greci e mediterranei, prezzi e allergeni."
+    },
+    "contact": {
+      "title": "Contatti, orari e indicazioni – KALIMERA Santa Ponsa",
+      "description": "Orari, indirizzo, indicazioni, prenotazioni e richieste da asporto per KALIMERA, ristorante greco a Santa Ponsa, Maiorca."
+    },
+    "imprint": {
+      "title": "Note legali – KALIMERA",
+      "description": "Note legali di KALIMERA, Santa Ponsa."
+    },
+    "privacy": {
+      "title": "Informativa sulla privacy – KALIMERA",
+      "description": "Informativa sulla privacy del sito KALIMERA."
+    }
+  },
+  "hero": {
+    "opening": "Apertura il {date}",
+    "reserve": "Prenota un tavolo",
+    "viewMenu": "Vedi il menu",
+    "visual": "Visualizzazione"
+  },
+  "concept": {
+    "title": "Cucina e concept",
+    "text": "Anima greca, cucina mediterranea: da KALIMERA a Santa Ponsa cuciniamo con ingredienti freschi e prepariamo ogni piatto al momento. Da gustare al tavolo da noi o da portare via."
+  },
+  "preview": {
+    "title": "Dal nostro menu",
+    "cta": "Vedi il menu completo"
+  },
+  "menuPending": "Il nostro menu è in fase di definizione e sarà pubblicato qui prima dell'apertura.",
+  "takeaway": {
+    "title": "Asporto",
+    "text": "Tutti i piatti sono preparati al momento – da gustare qui o da asporto. Inviaci la tua richiesta da asporto via WhatsApp: ti risponderemo con la conferma e l'orario di ritiro.",
+    "note": "Non effettuiamo consegne a domicilio."
+  },
+  "hours": {
+    "title": "Orari di apertura",
+    "intro": "Aperto tutti i giorni (ora locale di Maiorca).",
+    "days": [
+      "Lunedì",
+      "Martedì",
+      "Mercoledì",
+      "Giovedì",
+      "Venerdì",
+      "Sabato",
+      "Domenica"
+    ],
+    "from": "dalle {time}",
+    "special": "Orari speciali"
+  },
+  "contact": {
+    "title": "Contatti e indicazioni",
+    "address": "Indirizzo",
+    "phone": "Telefono",
+    "email": "E-mail",
+    "route": "Indicazioni stradali",
+    "tbd": "sarà pubblicato a breve",
+    "reserveTitle": "Prenota un tavolo",
+    "reserveText": "Prenota il tuo tavolo online in un minuto."
+  },
+  "wa": {
+    "table": "Richiedi un tavolo via WhatsApp",
+    "takeaway": "Richiedi l'asporto via WhatsApp",
+    "tableMsg": "Ciao KALIMERA, vorrei richiedere un tavolo. Data: … Ora: … Persone: … Nome: …",
+    "takeawayMsg": "Ciao KALIMERA, vorrei ordinare da asporto. Piatti: … Orario di ritiro: … Nome: …",
+    "disclaimer": "Le richieste via WhatsApp sono confermate solo dopo la risposta del ristorante. Nessuna consegna."
+  },
+  "faq": {
+    "title": "Buono a sapersi",
+    "items": [
+      {
+        "q": "Dove si trova KALIMERA?",
+        "a": "A Santa Ponsa (Santa Ponça), comune di Calvià, nel sud-ovest di Maiorca."
+      },
+      {
+        "q": "Che tipo di cucina offrite?",
+        "a": "Cucina greca e mediterranea, preparata al momento."
+      },
+      {
+        "q": "Quando aprite?",
+        "a": "Apriamo il 7 marzo 2027."
+      },
+      {
+        "q": "Posso prenotare un tavolo?",
+        "a": "Sì – online tramite il nostro sistema di prenotazione o con una richiesta via WhatsApp (confermata dopo la nostra risposta)."
+      },
+      {
+        "q": "Fate asporto o consegne?",
+        "a": "Tutti i piatti sono disponibili da asporto. Non effettuiamo consegne."
+      }
+    ]
+  },
+  "footer": {
+    "imprint": "Note legali",
+    "privacy": "Privacy",
+    "follow": "Seguici"
+  },
+  "legal": {
+    "imprintTitle": "Note legali",
+    "imprintText": "I dati del gestore (ragione sociale, sede, codice fiscale) sono in fase di conferma e saranno pubblicati qui prima del lancio.",
+    "privacyTitle": "Informativa sulla privacy",
+    "privacyText": "Questo sito non utilizza cookie né tracciamento e non carica font esterni. La lingua scelta viene salvata solo nel tuo browser (localStorage). I servizi esterni – il sistema di prenotazione RESToo, WhatsApp, Google Maps, Instagram e Facebook – vengono contattati solo quando clicchi sul relativo link; in tal caso si applicano le loro informative. L'informativa completa, con i dati del titolare, sarà pubblicata qui prima del lancio.",
+    "imprintBrand": "{name} è gestito dalla società sopra indicata."
+  },
+  "allergensTitle": "Allergeni",
+  "allergens": [
+    "Glutine",
+    "Crostacei",
+    "Uova",
+    "Pesce",
+    "Arachidi",
+    "Soia",
+    "Latte",
+    "Frutta a guscio",
+    "Sedano",
+    "Senape",
+    "Sesamo",
+    "Solfiti",
+    "Lupini",
+    "Molluschi"
+  ],
+  "vegetarian": "vegetariano",
+  "pdf": "Scarica il menu (PDF)",
+  "previewBanner": "Anteprima – contiene segnaposto, non pubblicare",
+  "sampleMenu": "Menu di esempio – piatti e prezzi provvisori.",
+  "photoSoon": "Foto in arrivo",
+  "gallery": {
+    "title": "Impressioni",
+    "alt": "Visualizzazione architettonica di KALIMERA"
+  },
+  "map": {
+    "consent": "Mostrare la mappa? Verrà caricato Google Maps; si applica l’informativa privacy di Google.",
+    "load": "Mostra mappa"
+  }
+}

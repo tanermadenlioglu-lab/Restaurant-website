@@ -1,0 +1,13 @@
+{
+  "_comment": "Local time Europe/Madrid. 'closes': null = not yet confirmed (shown as 'from 17:00', omitted from structured data). 'special' = holidays/exceptions: {\"date\":\"2027-04-18\",\"opens\":null,\"closes\":null,\"note\":{\"en\":\"Closed\"}}",
+  "regular": [
+    { "day": "Monday", "opens": "17:00", "closes": null },
+    { "day": "Tuesday", "opens": "17:00", "closes": null },
+    { "day": "Wednesday", "opens": "17:00", "closes": null },
+    { "day": "Thursday", "opens": "12:30", "closes": "22:30" },
+    { "day": "Friday", "opens": "12:30", "closes": "22:30" },
+    { "day": "Saturday", "opens": "12:30", "closes": "22:30" },
+    { "day": "Sunday", "opens": "12:30", "closes": "22:30" }
+  ],
+  "special": []
+}
