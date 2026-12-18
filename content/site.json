@@ -45,5 +45,8 @@
     "takeaway": "/assets/renderings/bar-1600.webp",
     "footer": "/assets/renderings/terrasse-2-1600.webp",
     "contact": "/assets/renderings/innen-2-1600.webp"
-  }
+  },
+  "aliasDomains": [
+    "kalimera.restaurant"
+  ]
 }
