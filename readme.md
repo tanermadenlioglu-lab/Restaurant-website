@@ -37,7 +37,7 @@ A Git-based CMS with preview (e.g. Decap CMS or TinaCMS) can be connected to `co
 - Canonical per page, reciprocal hreflang + `x-default` (English), `sitemap.xml` with alternates.
 
 ## Open approvals before go-live
-- [x] Domain santaponsa.restaurant set as `baseUrl` (DNS connection pending)
+- [x] Main domain kalimera.restaurant (`baseUrl`); santaponsa.restaurant 301-redirects to it (DNS connection pending)
 - [ ] Connect domain → in `site.json`. Connect the Namecheap domain to hosting only after approval, check HTTPS, **leave the mail DNS records unchanged**.
 - [x] Renderings by Moysig Design: usage on the website approved (per owner, 2026-12-16); credit "Visualisierung · Moysig Design" stays visible
 - [ ] Logo and architect rendering (PDF) → colours, `heroImage` (+ `heroIsVisualisation: true` until real photos exist)

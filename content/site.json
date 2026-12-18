@@ -2,7 +2,7 @@
   "_comment": "Central data. Every value null or marked in 'open' is NOT yet confirmed and will be hidden or replaced by a fallback. Change values here, then run: node scripts/build.js",
   "name": "KALIMERA",
   "claim": "Greek Soul & Mediterranean Kitchen",
-  "baseUrl": "https://santaponsa.restaurant",
+  "baseUrl": "https://kalimera.restaurant",
   "preview": true,
   "openingDate": "2027-03-07",
   "showOpeningNotice": true,
@@ -47,6 +47,6 @@
     "contact": "/assets/renderings/innen-2-1600.webp"
   },
   "aliasDomains": [
-    "kalimera.restaurant"
+    "santaponsa.restaurant"
   ]
 }
