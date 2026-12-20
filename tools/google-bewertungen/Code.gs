@@ -60,8 +60,8 @@ function standorteAnzeigen() {
     locs.forEach(l => {
       let info = '';
       try {
-        const revs = alleBewertungen_(acc.name + '/' + l.name);
         const grenze = Date.now() - CONFIG.NUR_LETZTE_TAGE * 24 * 60 * 60 * 1000;
+        const revs = alleBewertungen_(acc.name + '/' + l.name, grenze);
         const offen = revs.filter(r => !r.reviewReply && new Date(r.createTime).getTime() >= grenze).length;
         info = ' – ' + offen + ' offen (letzte ' + CONFIG.NUR_LETZTE_TAGE + ' Tage)';
       } catch (e) { info = ' – Fehler: ' + e.message; }
@@ -103,9 +103,21 @@ function bewertungenHolen() {
   let added = 0;
   const grenze = Date.now() - CONFIG.NUR_LETZTE_TAGE * 24 * 60 * 60 * 1000;
 
+  const start = Date.now();
+  const fehler = [];
+
   for (const location of alleStandorte_()) {
-    for (const review of alleBewertungen_(location.path)) {
-      if (added >= CONFIG.MAX_NEW_PER_RUN) break;
+    if (added >= CONFIG.MAX_NEW_PER_RUN || Date.now() - start > 4 * 60 * 1000) break;
+    let reviews = [];
+    try {
+      reviews = alleBewertungen_(location.path, grenze);
+    } catch (e) {
+      fehler.push(location.title + ': ' + e.message);
+      console.log('Fehler bei ' + location.title + ': ' + e.message);
+      continue; // andere Restaurants trotzdem bearbeiten
+    }
+    for (const review of reviews) {
+      if (added >= CONFIG.MAX_NEW_PER_RUN || Date.now() - start > 4 * 60 * 1000) break;
       if (review.reviewReply || known.has(review.name)) continue;
       if (new Date(review.createTime).getTime() < grenze) continue; // zu alt
 
@@ -128,7 +140,8 @@ function bewertungenHolen() {
     }
   }
   const neu = wartendeNeuSchreiben_(sheet);
-  toast_((added || neu) ? (added + neu) + ' Antwort(en) erstellt und freigegeben.' : 'Keine neuen Bewertungen.');
+  toast_(((added || neu) ? (added + neu) + ' Antwort(en) erstellt und freigegeben.' : 'Keine neuen Bewertungen.') +
+    (fehler.length ? ' Fehler: ' + fehler.join(' | ') : ''));
   if (added || neu) antwortenSenden(); // automatisch freigegebene sofort veröffentlichen
 }
 
@@ -170,8 +183,19 @@ function alleStandorte_() {
   return result;
 }
 
-function alleBewertungen_(locationPath) {
-  return gbpGetAll_('https://mybusiness.googleapis.com/v4/' + locationPath + '/reviews?pageSize=50', 'reviews');
+/** Neueste Bewertungen zuerst; hört auf zu blättern, sobald sie älter als die Grenze sind. */
+function alleBewertungen_(locationPath, grenze) {
+  const url = 'https://mybusiness.googleapis.com/v4/' + locationPath + '/reviews?pageSize=50&orderBy=updateTime%20desc';
+  let items = [], token = '';
+  do {
+    const data = gbpFetch_(url + (token ? '&pageToken=' + token : ''));
+    const page = data.reviews || [];
+    items = items.concat(page);
+    token = data.nextPageToken || '';
+    const letzte = page[page.length - 1];
+    if (grenze && letzte && new Date(letzte.updateTime || letzte.createTime).getTime() < grenze) break;
+  } while (token);
+  return items;
 }
 
 /* ---------- Antworten senden ---------- */
