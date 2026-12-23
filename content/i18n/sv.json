@@ -1,0 +1,161 @@
+{
+  "lang": "sv",
+  "locale": "sv_SE",
+  "langName": "Svenska",
+  "slugs": {
+    "home": "",
+    "menu": "meny",
+    "contact": "kontakt",
+    "imprint": "juridisk-information",
+    "privacy": "integritet"
+  },
+  "skip": "Hoppa till innehållet",
+  "langLabel": "Språk",
+  "nav": {
+    "home": "Start",
+    "menu": "Meny",
+    "contact": "Kontakt & öppettider",
+    "reserve": "Boka bord"
+  },
+  "seo": {
+    "home": {
+      "title": "KALIMERA Santa Ponsa – grekisk & medelhavsrestaurang",
+      "description": "KALIMERA i Santa Ponsa (Calvià, Mallorca): grekisk själ och medelhavskök, nylagat. Ät här eller ta med. Öppnar 7 mars 2027 – boka bord."
+    },
+    "menu": {
+      "title": "Meny – KALIMERA grekisk restaurang Santa Ponsa",
+      "description": "Menyn på KALIMERA i Santa Ponsa, Mallorca: grekiska och medelhavsrätter, priser och allergeninformation."
+    },
+    "contact": {
+      "title": "Kontakt, öppettider & vägbeskrivning – KALIMERA Santa Ponsa",
+      "description": "Öppettider, adress, vägbeskrivning, bordsbokning och avhämtning för KALIMERA, grekisk restaurang i Santa Ponsa, Mallorca."
+    },
+    "imprint": {
+      "title": "Juridisk information – KALIMERA",
+      "description": "Juridisk information om KALIMERA, Santa Ponsa."
+    },
+    "privacy": {
+      "title": "Integritetspolicy – KALIMERA",
+      "description": "Integritetspolicy för KALIMERA:s webbplats."
+    }
+  },
+  "hero": {
+    "opening": "Öppnar {date}",
+    "reserve": "Boka bord",
+    "viewMenu": "Se menyn",
+    "visual": "Visualisering"
+  },
+  "concept": {
+    "title": "Kök & koncept",
+    "text": "Grekisk själ, medelhavskök: på KALIMERA i Santa Ponsa lagar vi mat av färska råvaror och tillagar varje rätt när du beställer. Njut av den hos oss eller ta den med dig."
+  },
+  "preview": {
+    "title": "Från vår meny",
+    "cta": "Se hela menyn"
+  },
+  "menuPending": "Vår meny färdigställs just nu och publiceras här innan vi öppnar.",
+  "takeaway": {
+    "title": "Avhämtning",
+    "text": "Alla rätter lagas färska – att äta här eller ta med. Skicka din avhämtningsförfrågan via WhatsApp så svarar vi med bekräftelse och upphämtningstid.",
+    "note": "Vi erbjuder inte hemleverans."
+  },
+  "hours": {
+    "title": "Öppettider",
+    "intro": "Öppet alla dagar (lokal tid, Mallorca).",
+    "days": [
+      "Måndag",
+      "Tisdag",
+      "Onsdag",
+      "Torsdag",
+      "Fredag",
+      "Lördag",
+      "Söndag"
+    ],
+    "from": "från {time}",
+    "special": "Avvikande öppettider"
+  },
+  "contact": {
+    "title": "Kontakt & vägbeskrivning",
+    "address": "Adress",
+    "phone": "Telefon",
+    "email": "E-post",
+    "route": "Vägbeskrivning",
+    "tbd": "publiceras inom kort",
+    "reserveTitle": "Boka bord",
+    "reserveText": "Boka ditt bord online på en minut."
+  },
+  "wa": {
+    "table": "Förfråga bord via WhatsApp",
+    "takeaway": "Förfråga avhämtning via WhatsApp",
+    "tableMsg": "Hej KALIMERA, jag vill förfråga ett bord. Datum: … Tid: … Antal gäster: … Namn: …",
+    "takeawayMsg": "Hej KALIMERA, jag vill beställa avhämtning. Rätter: … Upphämtningstid: … Namn: …",
+    "disclaimer": "WhatsApp-förfrågningar är bekräftade först när restaurangen har svarat. Ingen leverans."
+  },
+  "faq": {
+    "title": "Bra att veta",
+    "items": [
+      {
+        "q": "Var ligger KALIMERA?",
+        "a": "I Santa Ponsa (Santa Ponça), Calvià kommun, på sydvästra Mallorca."
+      },
+      {
+        "q": "Vilken sorts mat serverar ni?",
+        "a": "Grekiskt och medelhavskök, nylagat."
+      },
+      {
+        "q": "När öppnar ni?",
+        "a": "Vi öppnar den 7 mars 2027."
+      },
+      {
+        "q": "Kan jag boka bord?",
+        "a": "Ja – online via vårt bokningssystem eller som förfrågan via WhatsApp (bekräftad när vi har svarat)."
+      },
+      {
+        "q": "Kan jag ta med mat? Levererar ni?",
+        "a": "Alla rätter finns att ta med. Vi levererar inte."
+      }
+    ]
+  },
+  "footer": {
+    "imprint": "Juridisk information",
+    "privacy": "Integritet",
+    "follow": "Följ oss"
+  },
+  "legal": {
+    "imprintTitle": "Juridisk information",
+    "imprintText": "Uppgifter om verksamhetsutövaren (företagsnamn, adress, skattenummer) håller på att bekräftas och publiceras här före lanseringen.",
+    "privacyTitle": "Integritetspolicy",
+    "privacyText": "Den här webbplatsen använder inga cookies eller spårning och laddar inga externa typsnitt. Ditt språkval sparas endast i din webbläsare (localStorage). Externa tjänster – bokningssystemet RESToo, WhatsApp, Google Maps, Instagram och Facebook – kontaktas först när du klickar på respektive länk; då gäller deras egna integritetspolicyer. Den fullständiga integritetspolicyn med uppgifter om personuppgiftsansvarig publiceras här före lanseringen.",
+    "imprintBrand": "{name} drivs av företaget ovan."
+  },
+  "allergensTitle": "Allergener",
+  "allergens": [
+    "Gluten",
+    "Kräftdjur",
+    "Ägg",
+    "Fisk",
+    "Jordnötter",
+    "Soja",
+    "Mjölk",
+    "Nötter",
+    "Selleri",
+    "Senap",
+    "Sesamfrön",
+    "Sulfiter",
+    "Lupin",
+    "Blötdjur"
+  ],
+  "vegetarian": "vegetarisk",
+  "pdf": "Ladda ner menyn (PDF)",
+  "previewBanner": "Förhandsvisning – innehåller platshållare, ej för publicering",
+  "sampleMenu": "Exempelmeny – rätter och priser är preliminära.",
+  "photoSoon": "Foto kommer snart",
+  "gallery": {
+    "title": "Intryck",
+    "alt": "Arkitektvisualisering av KALIMERA"
+  },
+  "map": {
+    "consent": "Visa kartan? Google Maps laddas då och Googles integritetspolicy gäller.",
+    "load": "Visa karta"
+  }
+}

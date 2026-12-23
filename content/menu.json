@@ -1,0 +1,493 @@
+{
+  "_comment": "PLACEHOLDER menu: sample dishes and provisional prices, must be replaced by the approved menu before launch. Set 'placeholder': false only for the approved menu. Fields: name, description (per language, fallback en), price, allergens (EU 1-14), vegetarian, featured (home preview), image (optional path, e.g. /assets/menu/gyros.jpg).",
+  "placeholder": true,
+  "currency": "EUR",
+  "categories": [
+    {
+      "id": "mezedes",
+      "title": {
+        "en": "Mezedes",
+        "de": "Mezedes",
+        "es": "Mezedes",
+        "fr": "Mezedes",
+        "sv": "Mezedes",
+        "it": "Mezedes",
+        "el": "Μεζέδες"
+      },
+      "items": [
+        {
+          "name": {
+            "en": "Tzatziki"
+          },
+          "description": {
+            "en": "Strained yoghurt, cucumber, garlic, olive oil, pita",
+            "de": "Abgetropfter Joghurt, Gurke, Knoblauch, Olivenöl, Pita",
+            "es": "Yogur colado, pepino, ajo, aceite de oliva, pita",
+            "fr": "Yaourt égoutté, concombre, ail, huile d’olive, pita",
+            "sv": "Silad yoghurt, gurka, vitlök, olivolja, pita",
+            "it": "Yogurt colato, cetriolo, aglio, olio d’oliva, pita",
+            "el": "Στραγγιστό γιαούρτι, αγγούρι, σκόρδο, ελαιόλαδο, πίτα"
+          },
+          "price": "6.50",
+          "allergens": [
+            1,
+            7
+          ],
+          "vegetarian": true,
+          "featured": true,
+          "image": "/assets/menu/tzatziki.webp",
+          "imageCredit": "Foto: Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons",
+          "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tzatziki_meze_or_appetizer,_also_used_as_a_sauce.jpg"
+        },
+        {
+          "name": {
+            "en": "Melitzanosalata"
+          },
+          "description": {
+            "en": "Smoky aubergine dip with garlic and lemon, pita",
+            "de": "Rauchiger Auberginen-Dip mit Knoblauch und Zitrone, Pita",
+            "es": "Crema ahumada de berenjena con ajo y limón, pita",
+            "fr": "Caviar d’aubergine fumé, ail et citron, pita",
+            "sv": "Rökig auberginedipp med vitlök och citron, pita",
+            "it": "Crema affumicata di melanzane con aglio e limone, pita",
+            "el": "Καπνιστή μελιτζανοσαλάτα με σκόρδο και λεμόνι, πίτα"
+          },
+          "price": "7.00",
+          "allergens": [
+            1
+          ],
+          "vegetarian": true,
+          "featured": false,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Saganaki"
+          },
+          "description": {
+            "en": "Pan-fried kefalograviera cheese, lemon",
+            "de": "Gebratener Kefalograviera-Käse, Zitrone",
+            "es": "Queso kefalograviera a la sartén, limón",
+            "fr": "Fromage kefalograviera poêlé, citron",
+            "sv": "Stekt kefalograviera-ost, citron",
+            "it": "Formaggio kefalograviera in padella, limone",
+            "el": "Τηγανητή κεφαλογραβιέρα, λεμόνι"
+          },
+          "price": "9.50",
+          "allergens": [
+            1,
+            3,
+            7
+          ],
+          "vegetarian": true,
+          "featured": true,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Dolmadakia"
+          },
+          "description": {
+            "en": "Vine leaves stuffed with rice and herbs, yoghurt",
+            "de": "Weinblätter mit Reis und Kräutern gefüllt, Joghurt",
+            "es": "Hojas de parra rellenas de arroz y hierbas, yogur",
+            "fr": "Feuilles de vigne farcies au riz et aux herbes, yaourt",
+            "sv": "Vinblad fyllda med ris och örter, yoghurt",
+            "it": "Foglie di vite ripiene di riso ed erbe, yogurt",
+            "el": "Ντολμαδάκια με ρύζι και μυρωδικά, γιαούρτι"
+          },
+          "price": "8.00",
+          "allergens": [
+            7
+          ],
+          "vegetarian": true,
+          "featured": true,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Spanakopita"
+          },
+          "description": {
+            "en": "Filo pie with spinach and feta",
+            "de": "Filoteigtasche mit Spinat und Feta",
+            "es": "Hojaldre filo con espinacas y feta",
+            "fr": "Feuilleté filo aux épinards et à la feta",
+            "sv": "Filopaj med spenat och fetaost",
+            "it": "Sfoglia filo con spinaci e feta",
+            "el": "Σπανακόπιτα με φέτα"
+          },
+          "price": "8.50",
+          "allergens": [
+            1,
+            3,
+            7
+          ],
+          "vegetarian": true,
+          "featured": false,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Keftedes"
+          },
+          "description": {
+            "en": "Herb meatballs, tomato sauce",
+            "de": "Kräuter-Fleischbällchen, Tomatensauce",
+            "es": "Albóndigas a las hierbas, salsa de tomate",
+            "fr": "Boulettes aux herbes, sauce tomate",
+            "sv": "Örtköttbullar, tomatsås",
+            "it": "Polpette alle erbe, salsa di pomodoro",
+            "el": "Κεφτέδες με μυρωδικά, σάλτσα ντομάτας"
+          },
+          "price": "10.50",
+          "allergens": [
+            1,
+            3
+          ],
+          "vegetarian": false,
+          "featured": false,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Kalamarakia"
+          },
+          "description": {
+            "en": "Fried squid, lemon, garlic dip",
+            "de": "Frittierte Calamari, Zitrone, Knoblauch-Dip",
+            "es": "Calamares fritos, limón, salsa de ajo",
+            "fr": "Calamars frits, citron, sauce à l’ail",
+            "sv": "Friterad bläckfisk, citron, vitlöksdipp",
+            "it": "Calamari fritti, limone, salsa all’aglio",
+            "el": "Τηγανητά καλαμαράκια, λεμόνι, σκορδαλιά"
+          },
+          "price": "13.50",
+          "allergens": [
+            1,
+            3,
+            14
+          ],
+          "vegetarian": false,
+          "featured": false,
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "title": {
+        "en": "Salads",
+        "de": "Salate",
+        "es": "Ensaladas",
+        "fr": "Salades",
+        "sv": "Sallader",
+        "it": "Insalate",
+        "el": "Σαλάτες"
+      },
+      "items": [
+        {
+          "name": {
+            "en": "Horiatiki"
+          },
+          "description": {
+            "en": "Greek salad: tomato, cucumber, onion, olives, feta, oregano",
+            "de": "Griechischer Salat: Tomate, Gurke, Zwiebel, Oliven, Feta, Oregano",
+            "es": "Ensalada griega: tomate, pepino, cebolla, aceitunas, feta, orégano",
+            "fr": "Salade grecque : tomate, concombre, oignon, olives, feta, origan",
+            "sv": "Grekisk sallad: tomat, gurka, lök, oliver, fetaost, oregano",
+            "it": "Insalata greca: pomodoro, cetriolo, cipolla, olive, feta, origano",
+            "el": "Χωριάτικη: ντομάτα, αγγούρι, κρεμμύδι, ελιές, φέτα, ρίγανη"
+          },
+          "price": "11.50",
+          "allergens": [
+            7
+          ],
+          "vegetarian": true,
+          "featured": true,
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "title": {
+        "en": "Gyros, grill & oven",
+        "de": "Gyros, Grill & Ofen",
+        "es": "Gyros, parrilla y horno",
+        "fr": "Gyros, grill & four",
+        "sv": "Gyros, grill & ugn",
+        "it": "Gyros, griglia e forno",
+        "el": "Γύρος, σχάρα & φούρνος"
+      },
+      "items": [
+        {
+          "name": {
+            "en": "Gyros Pita"
+          },
+          "description": {
+            "en": "Pork gyros in pita, tomato, onion, tzatziki, fries",
+            "de": "Schweine-Gyros im Pita, Tomate, Zwiebel, Tzatziki, Pommes",
+            "es": "Gyros de cerdo en pita, tomate, cebolla, tzatziki, patatas",
+            "fr": "Gyros de porc en pita, tomate, oignon, tzatziki, frites",
+            "sv": "Fläskgyros i pita, tomat, lök, tzatziki, pommes",
+            "it": "Gyros di maiale nella pita, pomodoro, cipolla, tzatziki, patatine",
+            "el": "Γύρος χοιρινός σε πίτα, ντομάτα, κρεμμύδι, τζατζίκι, πατάτες"
+          },
+          "price": "12.50",
+          "allergens": [
+            1,
+            7
+          ],
+          "vegetarian": false,
+          "featured": true,
+          "image": "/assets/menu/gyros-pita.webp",
+          "imageCredit": "Foto: Alpha · CC BY-SA 2.0 · Wikimedia Commons",
+          "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Lamb_giros_-_Medallion_Souvlaki_and_Cakes.jpg"
+        },
+        {
+          "name": {
+            "en": "Gyros Plate"
+          },
+          "description": {
+            "en": "Pork gyros, pita, tzatziki, salad, fries",
+            "de": "Schweine-Gyros, Pita, Tzatziki, Salat, Pommes",
+            "es": "Gyros de cerdo, pita, tzatziki, ensalada, patatas",
+            "fr": "Gyros de porc, pita, tzatziki, salade, frites",
+            "sv": "Fläskgyros, pita, tzatziki, sallad, pommes",
+            "it": "Gyros di maiale, pita, tzatziki, insalata, patatine",
+            "el": "Μερίδα γύρος, πίτα, τζατζίκι, σαλάτα, πατάτες"
+          },
+          "price": "16.50",
+          "allergens": [
+            1,
+            7
+          ],
+          "vegetarian": false,
+          "featured": true,
+          "image": "/assets/menu/gyros-plate.webp",
+          "imageCredit": "Foto: Tamorlan · CC BY 3.0 · Wikimedia Commons",
+          "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Plate_with_Gyros_Vegetables.jpg"
+        },
+        {
+          "name": {
+            "en": "Souvlaki"
+          },
+          "description": {
+            "en": "Two chicken skewers, pita, tzatziki, salad, fries",
+            "de": "Zwei Hähnchenspieße, Pita, Tzatziki, Salat, Pommes",
+            "es": "Dos brochetas de pollo, pita, tzatziki, ensalada, patatas",
+            "fr": "Deux brochettes de poulet, pita, tzatziki, salade, frites",
+            "sv": "Två kycklingspett, pita, tzatziki, sallad, pommes",
+            "it": "Due spiedini di pollo, pita, tzatziki, insalata, patatine",
+            "el": "Δύο καλαμάκια κοτόπουλο, πίτα, τζατζίκι, σαλάτα, πατάτες"
+          },
+          "price": "17.50",
+          "allergens": [
+            1,
+            7
+          ],
+          "vegetarian": false,
+          "featured": false,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Bifteki"
+          },
+          "description": {
+            "en": "Grilled minced-meat patty filled with feta, rice, salad",
+            "de": "Gegrilltes Hacksteak mit Feta gefüllt, Reis, Salat",
+            "es": "Hamburguesa griega rellena de feta, arroz, ensalada",
+            "fr": "Steak haché grillé farci à la feta, riz, salade",
+            "sv": "Grillad färsbiff fylld med fetaost, ris, sallad",
+            "it": "Polpettone alla griglia ripieno di feta, riso, insalata",
+            "el": "Μπιφτέκι γεμιστό με φέτα, ρύζι, σαλάτα"
+          },
+          "price": "16.50",
+          "allergens": [
+            1,
+            3,
+            7
+          ],
+          "vegetarian": false,
+          "featured": false,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Moussaka"
+          },
+          "description": {
+            "en": "Oven-baked aubergine, potato, minced meat, béchamel",
+            "de": "Überbackene Aubergine, Kartoffel, Hackfleisch, Béchamel",
+            "es": "Berenjena, patata, carne picada y bechamel al horno",
+            "fr": "Aubergine, pomme de terre, viande hachée, béchamel au four",
+            "sv": "Ugnsbakad aubergine, potatis, köttfärs, béchamel",
+            "it": "Melanzane, patate, carne macinata e besciamella al forno",
+            "el": "Μουσακάς με μελιτζάνα, πατάτα, κιμά, μπεσαμέλ"
+          },
+          "price": "17.90",
+          "allergens": [
+            1,
+            3,
+            7
+          ],
+          "vegetarian": false,
+          "featured": true,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Pastitsio"
+          },
+          "description": {
+            "en": "Baked pasta with minced meat and béchamel",
+            "de": "Überbackene Nudeln mit Hackfleisch und Béchamel",
+            "es": "Pasta al horno con carne picada y bechamel",
+            "fr": "Gratin de pâtes à la viande hachée et béchamel",
+            "sv": "Ugnsbakad pasta med köttfärs och béchamel",
+            "it": "Pasta al forno con carne macinata e besciamella",
+            "el": "Παστίτσιο με κιμά και μπεσαμέλ"
+          },
+          "price": "16.90",
+          "allergens": [
+            1,
+            3,
+            7
+          ],
+          "vegetarian": false,
+          "featured": false,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Kleftiko"
+          },
+          "description": {
+            "en": "Slow-cooked lamb with potatoes, lemon and oregano",
+            "de": "Langsam geschmortes Lamm mit Kartoffeln, Zitrone und Oregano",
+            "es": "Cordero cocinado lentamente con patatas, limón y orégano",
+            "fr": "Agneau confit aux pommes de terre, citron et origan",
+            "sv": "Långkokt lamm med potatis, citron och oregano",
+            "it": "Agnello cotto lentamente con patate, limone e origano",
+            "el": "Κλέφτικο αρνί με πατάτες, λεμόνι και ρίγανη"
+          },
+          "price": "24.50",
+          "allergens": [],
+          "vegetarian": false,
+          "featured": true,
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": {
+        "en": "Desserts",
+        "de": "Desserts",
+        "es": "Postres",
+        "fr": "Desserts",
+        "sv": "Desserter",
+        "it": "Dolci",
+        "el": "Επιδόρπια"
+      },
+      "items": [
+        {
+          "name": {
+            "en": "Baklava"
+          },
+          "description": {
+            "en": "Filo, walnuts, pistachios, honey syrup",
+            "de": "Filoteig, Walnüsse, Pistazien, Honigsirup",
+            "es": "Filo, nueces, pistachos, almíbar de miel",
+            "fr": "Filo, noix, pistaches, sirop de miel",
+            "sv": "Filodeg, valnötter, pistage, honungssirap",
+            "it": "Pasta fillo, noci, pistacchi, sciroppo al miele",
+            "el": "Φύλλο, καρύδια, φιστίκια, σιρόπι μελιού"
+          },
+          "price": "6.50",
+          "allergens": [
+            1,
+            7,
+            8
+          ],
+          "vegetarian": true,
+          "featured": true,
+          "image": "/assets/menu/baklava.webp",
+          "imageCredit": "Foto: Challiyan · CC BY-SA 4.0 · Wikimedia Commons",
+          "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Baklava_2.jpg"
+        },
+        {
+          "name": {
+            "en": "Kataifi"
+          },
+          "description": {
+            "en": "Shredded filo with nuts and syrup",
+            "de": "Engelshaar-Teig mit Nüssen und Sirup",
+            "es": "Masa kataifi con frutos secos y almíbar",
+            "fr": "Pâte kataïf aux noix et sirop",
+            "sv": "Kataifideg med nötter och sirap",
+            "it": "Pasta kataifi con frutta secca e sciroppo",
+            "el": "Κανταΐφι με ξηρούς καρπούς και σιρόπι"
+          },
+          "price": "7.00",
+          "allergens": [
+            1,
+            7,
+            8
+          ],
+          "vegetarian": true,
+          "featured": false,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Yiaourti me meli"
+          },
+          "description": {
+            "en": "Greek yoghurt, thyme honey, walnuts",
+            "de": "Griechischer Joghurt, Thymianhonig, Walnüsse",
+            "es": "Yogur griego, miel de tomillo, nueces",
+            "fr": "Yaourt grec, miel de thym, noix",
+            "sv": "Grekisk yoghurt, timjanhonung, valnötter",
+            "it": "Yogurt greco, miele di timo, noci",
+            "el": "Γιαούρτι με θυμαρίσιο μέλι και καρύδια"
+          },
+          "price": "6.00",
+          "allergens": [
+            7,
+            8
+          ],
+          "vegetarian": true,
+          "featured": false,
+          "image": null
+        },
+        {
+          "name": {
+            "en": "Loukoumades"
+          },
+          "description": {
+            "en": "Honey doughnuts, cinnamon, walnuts",
+            "de": "Honig-Krapfen, Zimt, Walnüsse",
+            "es": "Buñuelos con miel, canela, nueces",
+            "fr": "Beignets au miel, cannelle, noix",
+            "sv": "Honungsmunkar, kanel, valnötter",
+            "it": "Frittelle al miele, cannella, noci",
+            "el": "Λουκουμάδες με μέλι, κανέλα, καρύδια"
+          },
+          "price": "7.50",
+          "allergens": [
+            1,
+            3,
+            7,
+            8
+          ],
+          "vegetarian": true,
+          "featured": false,
+          "image": null
+        }
+      ]
+    }
+  ]
+}
