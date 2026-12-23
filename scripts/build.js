@@ -245,6 +245,19 @@ ${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${base}${u
 write('sitemap.xml', sitemap);
 if (site.preview) write('_headers', '/*\n  X-Robots-Tag: noindex, nofollow\n');
 if (site.aliasDomains && site.aliasDomains.length) write('_redirects', site.aliasDomains.flatMap((d) => [`https://${d}/* ${base}/:splat 301!`, `https://www.${d}/* ${base}/:splat 301!`]).join('\n') + '\n');
+// Apache (Namecheap cPanel): HTTPS, alias-domain redirects, preview noindex, 404 page
+const host = base.replace(/^https?:\/\//, '');
+write('.htaccess', [
+  'RewriteEngine On',
+  'RewriteCond %{HTTPS} off',
+  `RewriteRule ^ ${base}%{REQUEST_URI} [L,R=301]`,
+  ...(site.aliasDomains || []).flatMap((d) => [`RewriteCond %{HTTP_HOST} ^(www\\.)?${d.replace(/\./g, '\\.')}$ [NC]`, `RewriteRule ^ ${base}%{REQUEST_URI} [L,R=301]`]),
+  `RewriteCond %{HTTP_HOST} ^www\\.${host.replace(/\./g, '\\.')}$ [NC]`,
+  `RewriteRule ^ ${base}%{REQUEST_URI} [L,R=301]`,
+  'ErrorDocument 404 /404.html',
+  'AddType image/webp .webp',
+  ...(site.preview ? ['<IfModule mod_headers.c>', '  Header set X-Robots-Tag "noindex, nofollow"', '</IfModule>'] : []),
+].join('\n') + '\n');
 write('robots.txt', site.preview ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
 write('404.html', layout('en', 'home').replace(/<main id="main">[\s\S]*<\/main>/, '<main id="main"><section class="wrap"><h1>404</h1><p><a href="/">KALIMERA</a></p></section></main>'));
 console.log(`Built ${urls.length + 1} pages into dist/ (preview=${site.preview})`);
