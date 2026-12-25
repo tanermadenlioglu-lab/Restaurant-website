@@ -16,11 +16,21 @@
       "imageVis": true,
       "nav": {
         "en": "Experiences",
-        "de": "Erlebnisse"
+        "de": "Erlebnisse",
+        "es": "Experiencias",
+        "fr": "Expériences",
+        "sv": "Upplevelser",
+        "it": "Esperienze",
+        "el": "Εμπειρίες"
       },
       "title": {
         "en": "Experiences at KALIMERA",
-        "de": "Erlebnisse im KALIMERA"
+        "de": "Erlebnisse im KALIMERA",
+        "es": "Experiencias en KALIMERA",
+        "fr": "Expériences chez KALIMERA",
+        "sv": "Upplevelser på KALIMERA",
+        "it": "Esperienze da KALIMERA",
+        "el": "Εμπειρίες στο KALIMERA"
       },
       "seo": {
         "en": {
@@ -30,11 +40,36 @@
         "de": {
           "title": "Erlebnisse – Grill, Gerichte zum Teilen, Terrasse & Events | KALIMERA Santa Ponsa",
           "description": "Grill und Fisch, griechische Gerichte zum Teilen, Terrasse unter mallorquinischem Himmel, romantische Dinner und Gruppen-Events im KALIMERA in Santa Ponsa."
+        },
+        "es": {
+          "title": "Experiencias – parrilla, platos para compartir, terraza y eventos | KALIMERA Santa Ponsa",
+          "description": "Parrilla y pescado, platos griegos para compartir, terraza bajo el cielo mallorquín, cenas románticas y eventos de grupo en KALIMERA, Santa Ponsa."
+        },
+        "fr": {
+          "title": "Expériences – grill, plats à partager, terrasse & événements | KALIMERA Santa Ponsa",
+          "description": "Grillades et poisson, plats grecs à partager, terrasse sous le ciel de Majorque, dîners romantiques et événements de groupe chez KALIMERA à Santa Ponsa."
+        },
+        "sv": {
+          "title": "Upplevelser – grill, rätter att dela, terrass & event | KALIMERA Santa Ponsa",
+          "description": "Grill och fisk, grekiska rätter att dela, terrass under Mallorcas himmel, romantiska middagar och gruppevent på KALIMERA i Santa Ponsa."
+        },
+        "it": {
+          "title": "Esperienze – griglia, piatti da condividere, terrazza ed eventi | KALIMERA Santa Ponsa",
+          "description": "Griglia e pesce, piatti greci da condividere, una terrazza sotto il cielo di Maiorca, cene romantiche ed eventi di gruppo da KALIMERA a Santa Ponsa."
+        },
+        "el": {
+          "title": "Εμπειρίες – ψητά, πιάτα για μοίρασμα, βεράντα & εκδηλώσεις | KALIMERA Santa Ponsa",
+          "description": "Ψητά και ψάρι, ελληνικά πιάτα για μοίρασμα, βεράντα κάτω από τον ουρανό της Μαγιόρκας, ρομαντικά δείπνα και ομαδικές εκδηλώσεις στο KALIMERA στη Santa Ponsa."
         }
       },
       "lead": {
         "en": "A meal at KALIMERA is more than food on a plate. Choose your moment: sizzling grill and fresh fish, a table full of mezedes to share, a warm evening on our terrace or a celebration with friends.",
-        "de": "Ein Essen im KALIMERA ist mehr als ein Teller auf dem Tisch. Wählen Sie Ihren Moment: Grill und frischer Fisch, ein Tisch voller Mezedes zum Teilen, ein lauer Abend auf unserer Terrasse oder ein Fest mit Freunden."
+        "de": "Ein Essen im KALIMERA ist mehr als ein Teller auf dem Tisch. Wählen Sie Ihren Moment: Grill und frischer Fisch, ein Tisch voller Mezedes zum Teilen, ein lauer Abend auf unserer Terrasse oder ein Fest mit Freunden.",
+        "es": "Comer en KALIMERA es más que un plato en la mesa. Elija su momento: parrilla y pescado fresco, una mesa llena de mezedes para compartir, una noche templada en nuestra terraza o una celebración con amigos.",
+        "fr": "Un repas chez KALIMERA, c'est plus qu'une assiette sur la table. Choisissez votre moment : grillades et poisson frais, une table pleine de mezedes à partager, une douce soirée sur notre terrasse ou une fête entre amis.",
+        "sv": "En måltid på KALIMERA är mer än mat på en tallrik. Välj ditt ögonblick: grill och färsk fisk, ett bord fullt av mezedes att dela, en ljum kväll på vår terrass eller en fest med vänner.",
+        "it": "Un pasto da KALIMERA è più di un piatto in tavola. Scegli il tuo momento: griglia e pesce fresco, una tavola piena di mezedes da condividere, una serata mite sulla nostra terrazza o una festa con gli amici.",
+        "el": "Ένα γεύμα στο KALIMERA είναι κάτι περισσότερο από ένα πιάτο στο τραπέζι. Διαλέξτε τη στιγμή σας: ψητά και φρέσκο ψάρι, ένα τραπέζι γεμάτο μεζέδες, ένα ζεστό βράδυ στη βεράντα μας ή μια γιορτή με φίλους."
       }
     },
     {
@@ -52,11 +87,21 @@
       "image": "/assets/menu/souvlaki-grill.webp",
       "title": {
         "en": "Grill & fish",
-        "de": "Grill & Fisch"
+        "de": "Grill & Fisch",
+        "es": "Parrilla y pescado",
+        "fr": "Grill & poisson",
+        "sv": "Grill & fisk",
+        "it": "Griglia e pesce",
+        "el": "Ψητά & ψάρι"
       },
       "card": {
         "en": "Souvlaki, bifteki, gyros and fish – straight from the grill.",
-        "de": "Souvlaki, Bifteki, Gyros und Fisch – direkt vom Grill."
+        "de": "Souvlaki, Bifteki, Gyros und Fisch – direkt vom Grill.",
+        "es": "Souvlaki, bifteki, gyros y pescado, directos de la parrilla.",
+        "fr": "Souvlaki, bifteki, gyros et poisson, tout droit du grill.",
+        "sv": "Souvlaki, bifteki, gyros och fisk – direkt från grillen.",
+        "it": "Souvlaki, bifteki, gyros e pesce, direttamente dalla griglia.",
+        "el": "Σουβλάκι, μπιφτέκι, γύρος και ψάρι – κατευθείαν από τη σχάρα."
       },
       "seo": {
         "en": {
@@ -66,41 +111,96 @@
         "de": {
           "title": "Griechischer Grill & Fisch in Santa Ponsa | KALIMERA",
           "description": "Souvlaki, Gyros, Bifteki, Lamm und frischer Fisch vom Grill – griechische Grillklassiker im KALIMERA in Santa Ponsa, Mallorca."
+        },
+        "es": {
+          "title": "Parrilla griega y pescado en Santa Ponsa | KALIMERA",
+          "description": "Souvlaki, gyros, bifteki, cordero y pescado fresco a la parrilla: clásicos griegos en KALIMERA, Santa Ponsa, Mallorca."
+        },
+        "fr": {
+          "title": "Grill grec & poisson à Santa Ponsa | KALIMERA",
+          "description": "Souvlaki, gyros, bifteki, agneau et poisson frais grillés : les classiques grecs du grill chez KALIMERA à Santa Ponsa, Majorque."
+        },
+        "sv": {
+          "title": "Grekisk grill & fisk i Santa Ponsa | KALIMERA",
+          "description": "Souvlaki, gyros, bifteki, lamm och färsk fisk från grillen – grekiska grillklassiker på KALIMERA i Santa Ponsa, Mallorca."
+        },
+        "it": {
+          "title": "Griglia greca e pesce a Santa Ponsa | KALIMERA",
+          "description": "Souvlaki, gyros, bifteki, agnello e pesce fresco alla griglia: i classici greci da KALIMERA a Santa Ponsa, Maiorca."
+        },
+        "el": {
+          "title": "Ελληνική ψησταριά & ψάρι στη Santa Ponsa | KALIMERA",
+          "description": "Σουβλάκι, γύρος, μπιφτέκι, αρνί και φρέσκο ψάρι στη σχάρα – κλασικά ελληνικά ψητά στο KALIMERA στη Santa Ponsa, Μαγιόρκα."
         }
       },
       "lead": {
         "en": "The grill is the heart of every Greek taverna – and of our kitchen. Meat and fish are seasoned simply with olive oil, lemon and oregano and cooked to order, so that the flavour of the product comes first.",
-        "de": "Der Grill ist das Herz jeder griechischen Taverne – und unserer Küche. Fleisch und Fisch würzen wir schlicht mit Olivenöl, Zitrone und Oregano und grillen alles frisch auf Bestellung, damit der Geschmack des Produkts im Mittelpunkt steht."
+        "de": "Der Grill ist das Herz jeder griechischen Taverne – und unserer Küche. Fleisch und Fisch würzen wir schlicht mit Olivenöl, Zitrone und Oregano und grillen alles frisch auf Bestellung, damit der Geschmack des Produkts im Mittelpunkt steht.",
+        "es": "La parrilla es el corazón de toda taberna griega, y de nuestra cocina. Sazonamos carne y pescado sencillamente con aceite de oliva, limón y orégano y lo preparamos al momento, para que el sabor del producto sea el protagonista.",
+        "fr": "Le grill est le cœur de toute taverne grecque, et de notre cuisine. Nous assaisonnons viande et poisson simplement avec de l'huile d'olive, du citron et de l'origan, et les grillons à la minute pour que le goût du produit reste au premier plan.",
+        "sv": "Grillen är hjärtat i varje grekisk taverna – och i vårt kök. Kött och fisk kryddar vi enkelt med olivolja, citron och oregano och grillar allt på beställning, så att råvarans smak står i centrum.",
+        "it": "La griglia è il cuore di ogni taverna greca, e della nostra cucina. Condiamo carne e pesce semplicemente con olio d'oliva, limone e origano e li cuociamo al momento, perché il sapore del prodotto venga prima di tutto.",
+        "el": "Η σχάρα είναι η καρδιά κάθε ελληνικής ταβέρνας – και της κουζίνας μας. Αρτύζουμε κρέας και ψάρι απλά, με ελαιόλαδο, λεμόνι και ρίγανη, και τα ψήνουμε τη στιγμή της παραγγελίας, ώστε να πρωταγωνιστεί η γεύση του προϊόντος."
       },
       "sections": [
         {
           "h": {
             "en": "Grill classics",
-            "de": "Grillklassiker"
+            "de": "Grillklassiker",
+            "es": "Clásicos de la parrilla",
+            "fr": "Les classiques du grill",
+            "sv": "Grillklassiker",
+            "it": "I classici della griglia",
+            "el": "Κλασικά ψητά"
           },
           "p": {
             "en": "Souvlaki skewers, juicy bifteki filled with feta, gyros fresh from the spit and slow-cooked lamb kleftiko. Served the Greek way with pita, tzatziki, salad and fries or rice.",
-            "de": "Souvlaki-Spieße, saftiges Bifteki mit Feta-Füllung, Gyros frisch vom Spieß und langsam geschmortes Lamm-Kleftiko. Serviert auf griechische Art mit Pita, Tzatziki, Salat und Pommes oder Reis."
+            "de": "Souvlaki-Spieße, saftiges Bifteki mit Feta-Füllung, Gyros frisch vom Spieß und langsam geschmortes Lamm-Kleftiko. Serviert auf griechische Art mit Pita, Tzatziki, Salat und Pommes oder Reis.",
+            "es": "Brochetas de souvlaki, jugoso bifteki relleno de feta, gyros recién cortado y cordero kleftiko cocinado a fuego lento. Servido a la griega con pita, tzatziki, ensalada y patatas fritas o arroz.",
+            "fr": "Brochettes de souvlaki, bifteki juteux farci à la feta, gyros fraîchement découpé et agneau kleftiko mijoté lentement. Servis à la grecque avec pita, tzatziki, salade et frites ou riz.",
+            "sv": "Souvlakispett, saftig bifteki fylld med fetaost, nyskuren gyros och långsamt tillagat lamm kleftiko. Serveras på grekiskt vis med pita, tzatziki, sallad och pommes frites eller ris.",
+            "it": "Spiedini di souvlaki, succoso bifteki ripieno di feta, gyros appena tagliato e agnello kleftiko cotto lentamente. Serviti alla greca con pita, tzatziki, insalata e patatine o riso.",
+            "el": "Σουβλάκια, ζουμερό μπιφτέκι γεμιστό με φέτα, γύρος φρεσκοκομμένος και αρνί κλέφτικο σιγοψημένο. Σερβίρονται ελληνικά, με πίτα, τζατζίκι, σαλάτα και πατάτες ή ρύζι."
           }
         },
         {
           "h": {
             "en": "Fish & seafood",
-            "de": "Fisch & Meeresfrüchte"
+            "de": "Fisch & Meeresfrüchte",
+            "es": "Pescado y marisco",
+            "fr": "Poisson & fruits de mer",
+            "sv": "Fisk & skaldjur",
+            "it": "Pesce e frutti di mare",
+            "el": "Ψάρι & θαλασσινά"
           },
           "p": {
             "en": "Mallorca and Greece share the same sea. Depending on season and availability we grill fresh fish and serve crispy kalamarakia – simple, with lemon and good olive oil.",
-            "de": "Mallorca und Griechenland teilen dasselbe Meer. Je nach Saison und Angebot grillen wir frischen Fisch und servieren knusprige Kalamarakia – schlicht, mit Zitrone und gutem Olivenöl."
+            "de": "Mallorca und Griechenland teilen dasselbe Meer. Je nach Saison und Angebot grillen wir frischen Fisch und servieren knusprige Kalamarakia – schlicht, mit Zitrone und gutem Olivenöl.",
+            "es": "Mallorca y Grecia comparten el mismo mar. Según la temporada y la disponibilidad, hacemos pescado fresco a la parrilla y servimos kalamarakia crujientes: sencillo, con limón y buen aceite de oliva.",
+            "fr": "Majorque et la Grèce partagent la même mer. Selon la saison et l'arrivage, nous grillons du poisson frais et servons des kalamarakia croustillants : tout simplement, avec du citron et une bonne huile d'olive.",
+            "sv": "Mallorca och Grekland delar samma hav. Beroende på säsong och tillgång grillar vi färsk fisk och serverar krispiga kalamarakia – enkelt, med citron och god olivolja.",
+            "it": "Maiorca e la Grecia condividono lo stesso mare. A seconda della stagione e della disponibilità grigliamo pesce fresco e serviamo kalamarakia croccanti: semplici, con limone e buon olio d'oliva.",
+            "el": "Η Μαγιόρκα και η Ελλάδα μοιράζονται την ίδια θάλασσα. Ανάλογα με την εποχή και τη διαθεσιμότητα ψήνουμε φρέσκο ψάρι και σερβίρουμε τραγανά καλαμαράκια – απλά, με λεμόνι και καλό ελαιόλαδο."
           }
         },
         {
           "h": {
             "en": "The perfect match",
-            "de": "Dazu passt"
+            "de": "Dazu passt",
+            "es": "El acompañamiento perfecto",
+            "fr": "L'accord parfait",
+            "sv": "Det passar till",
+            "it": "L'abbinamento perfetto",
+            "el": "Ταιριάζει υπέροχα"
           },
           "p": {
             "en": "Start with a few mezedes to share, add a Greek salad and a glass of Greek or Mediterranean wine – and finish with baklava.",
-            "de": "Starten Sie mit ein paar Mezedes zum Teilen, dazu ein griechischer Salat und ein Glas griechischer oder mediterraner Wein – und zum Abschluss Baklava."
+            "de": "Starten Sie mit ein paar Mezedes zum Teilen, dazu ein griechischer Salat und ein Glas griechischer oder mediterraner Wein – und zum Abschluss Baklava.",
+            "es": "Empiece con unos mezedes para compartir, añada una ensalada griega y una copa de vino griego o mediterráneo, y termine con baklava.",
+            "fr": "Commencez par quelques mezedes à partager, ajoutez une salade grecque et un verre de vin grec ou méditerranéen, et terminez par un baklava.",
+            "sv": "Börja med några mezedes att dela, lägg till en grekisk sallad och ett glas grekiskt eller medelhavsvin – och avsluta med baklava.",
+            "it": "Inizia con qualche mezedes da condividere, aggiungi un'insalata greca e un bicchiere di vino greco o mediterraneo, e chiudi con la baklava.",
+            "el": "Ξεκινήστε με μερικούς μεζέδες για μοίρασμα, προσθέστε μια χωριάτικη σαλάτα και ένα ποτήρι ελληνικό ή μεσογειακό κρασί – και κλείστε με μπακλαβά."
           }
         }
       ],
@@ -108,31 +208,61 @@
         {
           "q": {
             "en": "Do you serve fresh fish every day?",
-            "de": "Gibt es jeden Tag frischen Fisch?"
+            "de": "Gibt es jeden Tag frischen Fisch?",
+            "es": "¿Hay pescado fresco todos los días?",
+            "fr": "Y a-t-il du poisson frais tous les jours ?",
+            "sv": "Finns det färsk fisk varje dag?",
+            "it": "C'è pesce fresco ogni giorno?",
+            "el": "Υπάρχει φρέσκο ψάρι κάθε μέρα;"
           },
           "a": {
             "en": "Our fish selection depends on season and availability. Just ask our team about today's fish.",
-            "de": "Unser Fischangebot richtet sich nach Saison und Verfügbarkeit. Fragen Sie unser Team einfach nach dem Fisch des Tages."
+            "de": "Unser Fischangebot richtet sich nach Saison und Verfügbarkeit. Fragen Sie unser Team einfach nach dem Fisch des Tages.",
+            "es": "Nuestra oferta de pescado depende de la temporada y la disponibilidad. Pregunte a nuestro equipo por el pescado del día.",
+            "fr": "Notre offre de poisson dépend de la saison et de l'arrivage. Demandez simplement à notre équipe le poisson du jour.",
+            "sv": "Vårt fiskutbud beror på säsong och tillgång. Fråga bara vår personal om dagens fisk.",
+            "it": "La nostra offerta di pesce dipende dalla stagione e dalla disponibilità. Chiedi al nostro staff il pesce del giorno.",
+            "el": "Η προσφορά μας σε ψάρι εξαρτάται από την εποχή και τη διαθεσιμότητα. Ρωτήστε την ομάδα μας για το ψάρι της ημέρας."
           }
         },
         {
           "q": {
             "en": "Are there vegetarian options?",
-            "de": "Gibt es auch vegetarische Gerichte?"
+            "de": "Gibt es auch vegetarische Gerichte?",
+            "es": "¿Hay opciones vegetarianas?",
+            "fr": "Y a-t-il des options végétariennes ?",
+            "sv": "Finns det vegetariska alternativ?",
+            "it": "Ci sono opzioni vegetariane?",
+            "el": "Υπάρχουν χορτοφαγικές επιλογές;"
           },
           "a": {
             "en": "Yes. Many of our mezedes, salads and desserts are vegetarian, for example tzatziki, saganaki, spanakopita and horiatiki.",
-            "de": "Ja. Viele unserer Mezedes, Salate und Desserts sind vegetarisch, zum Beispiel Tzatziki, Saganaki, Spanakopita und Horiatiki."
+            "de": "Ja. Viele unserer Mezedes, Salate und Desserts sind vegetarisch, zum Beispiel Tzatziki, Saganaki, Spanakopita und Horiatiki.",
+            "es": "Sí. Muchos de nuestros mezedes, ensaladas y postres son vegetarianos, por ejemplo tzatziki, saganaki, spanakopita y horiatiki.",
+            "fr": "Oui. Beaucoup de nos mezedes, salades et desserts sont végétariens, par exemple tzatziki, saganaki, spanakopita et horiatiki.",
+            "sv": "Ja. Många av våra mezedes, sallader och desserter är vegetariska, till exempel tzatziki, saganaki, spanakopita och horiatiki.",
+            "it": "Sì. Molti dei nostri mezedes, insalate e dolci sono vegetariani, per esempio tzatziki, saganaki, spanakopita e horiatiki.",
+            "el": "Ναι. Πολλοί από τους μεζέδες, τις σαλάτες και τα επιδόρπιά μας είναι χορτοφαγικά, για παράδειγμα τζατζίκι, σαγανάκι, σπανακόπιτα και χωριάτικη."
           }
         },
         {
           "q": {
             "en": "Can I take grill dishes away?",
-            "de": "Kann ich Grillgerichte mitnehmen?"
+            "de": "Kann ich Grillgerichte mitnehmen?",
+            "es": "¿Puedo llevarme platos de la parrilla?",
+            "fr": "Puis-je emporter des grillades ?",
+            "sv": "Kan jag ta med grillrätter?",
+            "it": "Posso portare via i piatti alla griglia?",
+            "el": "Μπορώ να πάρω ψητά πακέτο;"
           },
           "a": {
             "en": "Yes, all dishes are available to take away. Send us your request via WhatsApp – we do not deliver.",
-            "de": "Ja, alle Gerichte gibt es auch zum Mitnehmen. Schicken Sie uns Ihre Anfrage per WhatsApp – eine Lieferung bieten wir nicht an."
+            "de": "Ja, alle Gerichte gibt es auch zum Mitnehmen. Schicken Sie uns Ihre Anfrage per WhatsApp – eine Lieferung bieten wir nicht an.",
+            "es": "Sí, todos los platos están disponibles para llevar. Envíenos su pedido por WhatsApp; no hacemos reparto.",
+            "fr": "Oui, tous les plats sont disponibles à emporter. Envoyez-nous votre demande par WhatsApp ; nous ne livrons pas.",
+            "sv": "Ja, alla rätter finns att ta med. Skicka din förfrågan via WhatsApp – vi levererar inte.",
+            "it": "Sì, tutti i piatti sono disponibili da asporto. Inviaci la tua richiesta via WhatsApp; non effettuiamo consegne.",
+            "el": "Ναι, όλα τα πιάτα διατίθενται για take away. Στείλτε μας το αίτημά σας μέσω WhatsApp – δεν κάνουμε delivery."
           }
         }
       ]
@@ -154,11 +284,21 @@
       "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tzatziki_meze_or_appetizer,_also_used_as_a_sauce.jpg",
       "title": {
         "en": "Greek & Mediterranean dishes to share",
-        "de": "Griechische & mediterrane Gerichte zum Teilen"
+        "de": "Griechische & mediterrane Gerichte zum Teilen",
+        "es": "Platos griegos y mediterráneos para compartir",
+        "fr": "Plats grecs et méditerranéens à partager",
+        "sv": "Grekiska & medelhavsrätter att dela",
+        "it": "Piatti greci e mediterranei da condividere",
+        "el": "Ελληνικά & μεσογειακά πιάτα για μοίρασμα"
       },
       "card": {
         "en": "Mezedes in the middle of the table – everyone tastes everything.",
-        "de": "Mezedes in der Tischmitte – jeder probiert von allem."
+        "de": "Mezedes in der Tischmitte – jeder probiert von allem.",
+        "es": "Mezedes en el centro de la mesa: todos prueban de todo.",
+        "fr": "Des mezedes au milieu de la table : chacun goûte à tout.",
+        "sv": "Mezedes mitt på bordet – alla smakar på allt.",
+        "it": "Mezedes al centro della tavola: tutti assaggiano tutto.",
+        "el": "Μεζέδες στη μέση του τραπεζιού – όλοι δοκιμάζουν απ' όλα."
       },
       "seo": {
         "en": {
@@ -168,41 +308,96 @@
         "de": {
           "title": "Mezedes – griechische Gerichte zum Teilen in Santa Ponsa | KALIMERA",
           "description": "Tzatziki, Saganaki, Dolmadakia, Spanakopita und mehr: griechische und mediterrane Gerichte zum Teilen im KALIMERA in Santa Ponsa, Mallorca."
+        },
+        "es": {
+          "title": "Mezedes – platos griegos para compartir en Santa Ponsa | KALIMERA",
+          "description": "Tzatziki, saganaki, dolmadakia, spanakopita y más: platos griegos y mediterráneos para compartir en KALIMERA, Santa Ponsa, Mallorca."
+        },
+        "fr": {
+          "title": "Mezedes – plats grecs à partager à Santa Ponsa | KALIMERA",
+          "description": "Tzatziki, saganaki, dolmadakia, spanakopita et plus encore : plats grecs et méditerranéens à partager chez KALIMERA à Santa Ponsa, Majorque."
+        },
+        "sv": {
+          "title": "Mezedes – grekiska rätter att dela i Santa Ponsa | KALIMERA",
+          "description": "Tzatziki, saganaki, dolmadakia, spanakopita med mera: grekiska och medelhavsrätter att dela på KALIMERA i Santa Ponsa, Mallorca."
+        },
+        "it": {
+          "title": "Mezedes – piatti greci da condividere a Santa Ponsa | KALIMERA",
+          "description": "Tzatziki, saganaki, dolmadakia, spanakopita e altro: piatti greci e mediterranei da condividere da KALIMERA a Santa Ponsa, Maiorca."
+        },
+        "el": {
+          "title": "Μεζέδες – ελληνικά πιάτα για μοίρασμα στη Santa Ponsa | KALIMERA",
+          "description": "Τζατζίκι, σαγανάκι, ντολμαδάκια, σπανακόπιτα και άλλα: ελληνικά και μεσογειακά πιάτα για μοίρασμα στο KALIMERA στη Santa Ponsa, Μαγιόρκα."
         }
       },
       "lead": {
         "en": "In Greece you rarely eat alone from your own plate. Small dishes – mezedes – are placed in the middle of the table, everyone shares and the evening takes its time. That is exactly how we like to eat at KALIMERA.",
-        "de": "In Griechenland isst man selten allein vom eigenen Teller. Kleine Gerichte – Mezedes – kommen in die Tischmitte, alle greifen zu, und der Abend nimmt sich Zeit. Genau so essen wir am liebsten im KALIMERA."
+        "de": "In Griechenland isst man selten allein vom eigenen Teller. Kleine Gerichte – Mezedes – kommen in die Tischmitte, alle greifen zu, und der Abend nimmt sich Zeit. Genau so essen wir am liebsten im KALIMERA.",
+        "es": "En Grecia rara vez se come solo del propio plato. Los pequeños platos, los mezedes, se ponen en el centro de la mesa, todos comparten y la velada se toma su tiempo. Así es como más nos gusta comer en KALIMERA.",
+        "fr": "En Grèce, on mange rarement seul dans son assiette. Les petits plats, les mezedes, sont posés au milieu de la table, chacun se sert et la soirée prend son temps. C'est exactement ainsi que nous aimons manger chez KALIMERA.",
+        "sv": "I Grekland äter man sällan ensam från sin egen tallrik. Smårätter – mezedes – ställs mitt på bordet, alla delar och kvällen får ta sin tid. Det är precis så vi helst äter på KALIMERA.",
+        "it": "In Grecia raramente si mangia da soli dal proprio piatto. I piccoli piatti, i mezedes, si mettono al centro della tavola, tutti condividono e la serata si prende il suo tempo. È proprio così che amiamo mangiare da KALIMERA.",
+        "el": "Στην Ελλάδα σπάνια τρώει κανείς μόνος από το δικό του πιάτο. Τα μικρά πιάτα – οι μεζέδες – μπαίνουν στη μέση του τραπεζιού, όλοι μοιράζονται και η βραδιά παίρνει τον χρόνο της. Έτσι ακριβώς μας αρέσει να τρώμε στο KALIMERA."
       },
       "sections": [
         {
           "h": {
             "en": "What is Greek-Mediterranean cuisine?",
-            "de": "Was ist griechisch-mediterrane Küche?"
+            "de": "Was ist griechisch-mediterrane Küche?",
+            "es": "¿Qué es la cocina griega y mediterránea?",
+            "fr": "Qu'est-ce que la cuisine gréco-méditerranéenne ?",
+            "sv": "Vad är grekiskt medelhavskök?",
+            "it": "Che cos'è la cucina greco-mediterranea?",
+            "el": "Τι είναι η ελληνική-μεσογειακή κουζίνα;"
           },
           "p": {
             "en": "Fresh vegetables, olive oil, herbs such as oregano, mint and dill, yoghurt, feta, grilled meat and fish from the sea. Few ingredients, cooked with care – light, aromatic and made to be shared.",
-            "de": "Frisches Gemüse, Olivenöl, Kräuter wie Oregano, Minze und Dill, Joghurt, Feta, Gegrilltes und Fisch aus dem Meer. Wenige Zutaten, sorgfältig zubereitet – leicht, aromatisch und zum Teilen gemacht."
+            "de": "Frisches Gemüse, Olivenöl, Kräuter wie Oregano, Minze und Dill, Joghurt, Feta, Gegrilltes und Fisch aus dem Meer. Wenige Zutaten, sorgfältig zubereitet – leicht, aromatisch und zum Teilen gemacht.",
+            "es": "Verduras frescas, aceite de oliva, hierbas como orégano, menta y eneldo, yogur, feta, carne a la parrilla y pescado del mar. Pocos ingredientes, cocinados con cariño: ligera, aromática y hecha para compartir.",
+            "fr": "Des légumes frais, de l'huile d'olive, des herbes comme l'origan, la menthe et l'aneth, du yaourt, de la feta, des grillades et du poisson de la mer. Peu d'ingrédients, cuisinés avec soin : légère, parfumée et faite pour être partagée.",
+            "sv": "Färska grönsaker, olivolja, örter som oregano, mynta och dill, yoghurt, fetaost, grillat kött och fisk från havet. Få råvaror, tillagade med omsorg – lätt, aromatiskt och gjort för att delas.",
+            "it": "Verdure fresche, olio d'oliva, erbe come origano, menta e aneto, yogurt, feta, carne alla griglia e pesce di mare. Pochi ingredienti, cucinati con cura: leggera, aromatica e fatta per essere condivisa.",
+            "el": "Φρέσκα λαχανικά, ελαιόλαδο, βότανα όπως ρίγανη, δυόσμος και άνηθος, γιαούρτι, φέτα, ψητό κρέας και ψάρι από τη θάλασσα. Λίγα υλικά, μαγειρεμένα με φροντίδα – ελαφριά, αρωματική και φτιαγμένη για μοίρασμα."
           }
         },
         {
           "h": {
             "en": "Perfect for sharing",
-            "de": "Unbedingt zum Teilen"
+            "de": "Unbedingt zum Teilen",
+            "es": "Ideales para compartir",
+            "fr": "Parfaits à partager",
+            "sv": "Perfekt att dela",
+            "it": "Perfetti da condividere",
+            "el": "Ιδανικά για μοίρασμα"
           },
           "p": {
             "en": "Tzatziki and melitzanosalata with warm pita, golden saganaki, dolmadakia, spanakopita, keftedes and crispy kalamarakia. Order three or four for two people – and add more as the evening goes on.",
-            "de": "Tzatziki und Melitzanosalata mit warmer Pita, goldenes Saganaki, Dolmadakia, Spanakopita, Keftedes und knusprige Kalamarakia. Für zwei Personen bestellen Sie drei oder vier – und im Laufe des Abends gern noch mehr."
+            "de": "Tzatziki und Melitzanosalata mit warmer Pita, goldenes Saganaki, Dolmadakia, Spanakopita, Keftedes und knusprige Kalamarakia. Für zwei Personen bestellen Sie drei oder vier – und im Laufe des Abends gern noch mehr.",
+            "es": "Tzatziki y melitzanosalata con pita caliente, saganaki dorado, dolmadakia, spanakopita, keftedes y kalamarakia crujientes. Para dos personas pida tres o cuatro, y añada más a lo largo de la velada.",
+            "fr": "Tzatziki et melitzanosalata avec pita chaude, saganaki doré, dolmadakia, spanakopita, keftedes et kalamarakia croustillants. Pour deux personnes, commandez-en trois ou quatre, et ajoutez-en au fil de la soirée.",
+            "sv": "Tzatziki och melitzanosalata med varm pita, gyllene saganaki, dolmadakia, spanakopita, keftedes och krispiga kalamarakia. För två personer beställer ni tre eller fyra – och gärna fler under kvällen.",
+            "it": "Tzatziki e melitzanosalata con pita calda, saganaki dorato, dolmadakia, spanakopita, keftedes e kalamarakia croccanti. Per due persone ordinane tre o quattro, e aggiungine altri nel corso della serata.",
+            "el": "Τζατζίκι και μελιτζανοσαλάτα με ζεστή πίτα, χρυσαφένιο σαγανάκι, ντολμαδάκια, σπανακόπιτα, κεφτέδες και τραγανά καλαμαράκια. Για δύο άτομα παραγγείλτε τρία ή τέσσερα – και συνεχίστε όσο προχωρά η βραδιά."
           }
         },
         {
           "h": {
             "en": "With a glass of wine",
-            "de": "Mit einem Glas Wein"
+            "de": "Mit einem Glas Wein",
+            "es": "Con una copa de vino",
+            "fr": "Avec un verre de vin",
+            "sv": "Med ett glas vin",
+            "it": "Con un bicchiere di vino",
+            "el": "Με ένα ποτήρι κρασί"
           },
           "p": {
             "en": "Mezedes and wine belong together. Ask our team for a recommendation from our Greek and Mediterranean wines.",
-            "de": "Mezedes und Wein gehören zusammen. Fragen Sie unser Team nach einer Empfehlung aus unseren griechischen und mediterranen Weinen."
+            "de": "Mezedes und Wein gehören zusammen. Fragen Sie unser Team nach einer Empfehlung aus unseren griechischen und mediterranen Weinen.",
+            "es": "Mezedes y vino van de la mano. Pida a nuestro equipo una recomendación de nuestros vinos griegos y mediterráneos.",
+            "fr": "Mezedes et vin vont de pair. Demandez à notre équipe une recommandation parmi nos vins grecs et méditerranéens.",
+            "sv": "Mezedes och vin hör ihop. Be vår personal om en rekommendation bland våra grekiska och medelhavsviner.",
+            "it": "Mezedes e vino vanno insieme. Chiedi al nostro staff un consiglio tra i nostri vini greci e mediterranei.",
+            "el": "Μεζέδες και κρασί πάνε μαζί. Ζητήστε από την ομάδα μας μια πρόταση από τα ελληνικά και μεσογειακά μας κρασιά."
           }
         }
       ],
@@ -210,31 +405,61 @@
         {
           "q": {
             "en": "How many mezedes should we order?",
-            "de": "Wie viele Mezedes sollten wir bestellen?"
+            "de": "Wie viele Mezedes sollten wir bestellen?",
+            "es": "¿Cuántos mezedes deberíamos pedir?",
+            "fr": "Combien de mezedes faut-il commander ?",
+            "sv": "Hur många mezedes ska vi beställa?",
+            "it": "Quanti mezedes dovremmo ordinare?",
+            "el": "Πόσους μεζέδες να παραγγείλουμε;"
           },
           "a": {
             "en": "As a rule of thumb: two dishes per person as a starter, or three to four per person as a full meal.",
-            "de": "Als Faustregel: zwei Gerichte pro Person als Vorspeise oder drei bis vier pro Person als ganze Mahlzeit."
+            "de": "Als Faustregel: zwei Gerichte pro Person als Vorspeise oder drei bis vier pro Person als ganze Mahlzeit.",
+            "es": "Como referencia: dos platos por persona como entrante, o tres o cuatro por persona como comida completa.",
+            "fr": "En règle générale : deux plats par personne en entrée, ou trois à quatre par personne pour un repas complet.",
+            "sv": "Som tumregel: två rätter per person som förrätt, eller tre till fyra per person som hel måltid.",
+            "it": "Come regola: due piatti a persona come antipasto, oppure tre o quattro a persona come pasto completo.",
+            "el": "Ως γενικός κανόνας: δύο πιάτα ανά άτομο ως ορεκτικό ή τρία με τέσσερα ανά άτομο για πλήρες γεύμα."
           }
         },
         {
           "q": {
             "en": "Are the sharing dishes vegetarian?",
-            "de": "Sind die Gerichte zum Teilen vegetarisch?"
+            "de": "Sind die Gerichte zum Teilen vegetarisch?",
+            "es": "¿Los platos para compartir son vegetarianos?",
+            "fr": "Les plats à partager sont-ils végétariens ?",
+            "sv": "Är rätterna att dela vegetariska?",
+            "it": "I piatti da condividere sono vegetariani?",
+            "el": "Είναι τα πιάτα για μοίρασμα χορτοφαγικά;"
           },
           "a": {
             "en": "Many of them are, for example tzatziki, melitzanosalata, saganaki, dolmadakia and spanakopita. Allergen information is on our menu.",
-            "de": "Viele davon, zum Beispiel Tzatziki, Melitzanosalata, Saganaki, Dolmadakia und Spanakopita. Allergenangaben finden Sie in unserer Speisekarte."
+            "de": "Viele davon, zum Beispiel Tzatziki, Melitzanosalata, Saganaki, Dolmadakia und Spanakopita. Allergenangaben finden Sie in unserer Speisekarte.",
+            "es": "Muchos sí, por ejemplo tzatziki, melitzanosalata, saganaki, dolmadakia y spanakopita. La información sobre alérgenos está en nuestra carta.",
+            "fr": "Beaucoup le sont, par exemple tzatziki, melitzanosalata, saganaki, dolmadakia et spanakopita. Les allergènes sont indiqués sur notre carte.",
+            "sv": "Många av dem, till exempel tzatziki, melitzanosalata, saganaki, dolmadakia och spanakopita. Allergeninformation finns i vår meny.",
+            "it": "Molti sì, per esempio tzatziki, melitzanosalata, saganaki, dolmadakia e spanakopita. Le informazioni sugli allergeni sono nel nostro menu.",
+            "el": "Πολλά από αυτά, για παράδειγμα τζατζίκι, μελιτζανοσαλάτα, σαγανάκι, ντολμαδάκια και σπανακόπιτα. Πληροφορίες για αλλεργιογόνα θα βρείτε στον κατάλογό μας."
           }
         },
         {
           "q": {
             "en": "Is sharing also possible for groups?",
-            "de": "Geht das Teilen auch für Gruppen?"
+            "de": "Geht das Teilen auch für Gruppen?",
+            "es": "¿También se puede compartir en grupo?",
+            "fr": "Le partage est-il aussi possible pour les groupes ?",
+            "sv": "Går det att dela även i grupp?",
+            "it": "Si può condividere anche in gruppo?",
+            "el": "Γίνεται μοίρασμα και για παρέες;"
           },
           "a": {
             "en": "Absolutely – for groups we gladly put together a mezedes selection. Contact us in advance.",
-            "de": "Sehr gern – für Gruppen stellen wir Ihnen gern eine Mezedes-Auswahl zusammen. Sprechen Sie uns vorher an."
+            "de": "Sehr gern – für Gruppen stellen wir Ihnen gern eine Mezedes-Auswahl zusammen. Sprechen Sie uns vorher an.",
+            "es": "Por supuesto: para grupos preparamos con gusto una selección de mezedes. Contáctenos con antelación.",
+            "fr": "Bien sûr : pour les groupes, nous composons volontiers une sélection de mezedes. Contactez-nous à l'avance.",
+            "sv": "Absolut – för grupper sätter vi gärna ihop ett urval av mezedes. Kontakta oss i förväg.",
+            "it": "Certamente: per i gruppi prepariamo volentieri una selezione di mezedes. Contattaci in anticipo.",
+            "el": "Φυσικά – για παρέες ετοιμάζουμε με χαρά μια επιλογή μεζέδων. Επικοινωνήστε μαζί μας εκ των προτέρων."
           }
         }
       ]
@@ -255,11 +480,21 @@
       "imageVis": true,
       "title": {
         "en": "Our terrace",
-        "de": "Unsere Terrasse"
+        "de": "Unsere Terrasse",
+        "es": "Nuestra terraza",
+        "fr": "Notre terrasse",
+        "sv": "Vår terrass",
+        "it": "La nostra terrazza",
+        "el": "Η βεράντα μας"
       },
       "card": {
         "en": "Olive trees, warm light and the Mallorcan evening.",
-        "de": "Olivenbäume, warmes Licht und der mallorquinische Abend."
+        "de": "Olivenbäume, warmes Licht und der mallorquinische Abend.",
+        "es": "Olivos, luz cálida y la noche mallorquina.",
+        "fr": "Oliviers, lumière chaude et soirée majorquine.",
+        "sv": "Olivträd, varmt ljus och mallorkinska kvällar.",
+        "it": "Ulivi, luce calda e la sera maiorchina.",
+        "el": "Ελιές, ζεστό φως και το βράδυ της Μαγιόρκας."
       },
       "seo": {
         "en": {
@@ -269,31 +504,76 @@
         "de": {
           "title": "Restaurant mit Terrasse in Santa Ponsa | KALIMERA",
           "description": "Essen auf der Terrasse des KALIMERA in Santa Ponsa: Olivenbäume, warmes Licht und griechisch-mediterrane Küche unter mallorquinischem Himmel."
+        },
+        "es": {
+          "title": "Restaurante con terraza en Santa Ponsa | KALIMERA",
+          "description": "Cene en la terraza de KALIMERA en Santa Ponsa: olivos, luces cálidas y cocina griega y mediterránea bajo el cielo de Mallorca."
+        },
+        "fr": {
+          "title": "Restaurant avec terrasse à Santa Ponsa | KALIMERA",
+          "description": "Dînez sur la terrasse de KALIMERA à Santa Ponsa : oliviers, lumières chaudes et cuisine gréco-méditerranéenne sous le ciel de Majorque."
+        },
+        "sv": {
+          "title": "Restaurang med terrass i Santa Ponsa | KALIMERA",
+          "description": "Ät på KALIMERAs terrass i Santa Ponsa: olivträd, varma ljus och grekiskt medelhavskök under Mallorcas himmel."
+        },
+        "it": {
+          "title": "Ristorante con terrazza a Santa Ponsa | KALIMERA",
+          "description": "Cena sulla terrazza di KALIMERA a Santa Ponsa: ulivi, luci calde e cucina greco-mediterranea sotto il cielo di Maiorca."
+        },
+        "el": {
+          "title": "Εστιατόριο με βεράντα στη Santa Ponsa | KALIMERA",
+          "description": "Φάτε στη βεράντα του KALIMERA στη Santa Ponsa: ελιές, ζεστά φώτα και ελληνική-μεσογειακή κουζίνα κάτω από τον ουρανό της Μαγιόρκας."
         }
       },
       "lead": {
         "en": "Mallorcan evenings are made for eating outdoors. Our terrace with olive trees, a shaded canopy and warm string lights is the place for long lunches and relaxed dinners.",
-        "de": "Mallorquinische Abende sind gemacht für das Essen im Freien. Unsere Terrasse mit Olivenbäumen, Sonnensegel und warmen Lichterketten ist der Ort für lange Mittagessen und entspannte Abende."
+        "de": "Mallorquinische Abende sind gemacht für das Essen im Freien. Unsere Terrasse mit Olivenbäumen, Sonnensegel und warmen Lichterketten ist der Ort für lange Mittagessen und entspannte Abende.",
+        "es": "Las noches mallorquinas están hechas para comer al aire libre. Nuestra terraza con olivos, toldo y guirnaldas de luz cálida es el lugar para largas comidas y cenas relajadas.",
+        "fr": "Les soirées majorquines sont faites pour manger dehors. Notre terrasse avec oliviers, voile d'ombrage et guirlandes lumineuses est le lieu idéal pour de longs déjeuners et des dîners détendus.",
+        "sv": "Mallorkinska kvällar är gjorda för att äta utomhus. Vår terrass med olivträd, solsegel och varma ljusslingor är platsen för långa luncher och avslappnade middagar.",
+        "it": "Le sere maiorchine sono fatte per mangiare all'aperto. La nostra terrazza con ulivi, tenda ombreggiante e catene di luci calde è il posto per lunghi pranzi e cene rilassate.",
+        "el": "Τα βράδια της Μαγιόρκας είναι φτιαγμένα για φαγητό στο ύπαιθρο. Η βεράντα μας με ελιές, σκίαστρο και ζεστά φωτάκια είναι το μέρος για μεγάλα μεσημεριανά και χαλαρά δείπνα."
       },
       "sections": [
         {
           "h": {
             "en": "Outdoors all year",
-            "de": "Draußen sitzen – fast das ganze Jahr"
+            "de": "Draußen sitzen – fast das ganze Jahr",
+            "es": "Al aire libre casi todo el año",
+            "fr": "Dehors presque toute l'année",
+            "sv": "Utomhus nästan hela året",
+            "it": "All'aperto quasi tutto l'anno",
+            "el": "Έξω σχεδόν όλο τον χρόνο"
           },
           "p": {
             "en": "Thanks to the mild climate of the south-west of Mallorca, the terrace is the favourite place of many guests from spring to autumn.",
-            "de": "Dank des milden Klimas im Südwesten Mallorcas ist die Terrasse von Frühling bis Herbst der Lieblingsplatz vieler Gäste."
+            "de": "Dank des milden Klimas im Südwesten Mallorcas ist die Terrasse von Frühling bis Herbst der Lieblingsplatz vieler Gäste.",
+            "es": "Gracias al clima suave del suroeste de Mallorca, la terraza es el lugar favorito de muchos clientes desde la primavera hasta el otoño.",
+            "fr": "Grâce au climat doux du sud-ouest de Majorque, la terrasse est la place préférée de nombreux clients du printemps à l'automne.",
+            "sv": "Tack vare det milda klimatet på sydvästra Mallorca är terrassen många gästers favoritplats från vår till höst.",
+            "it": "Grazie al clima mite del sud-ovest di Maiorca, la terrazza è il posto preferito di molti ospiti dalla primavera all'autunno.",
+            "el": "Χάρη στο ήπιο κλίμα της νοτιοδυτικής Μαγιόρκας, η βεράντα είναι το αγαπημένο σημείο πολλών επισκεπτών από την άνοιξη ως το φθινόπωρο."
           }
         },
         {
           "h": {
             "en": "Reserve your terrace table",
-            "de": "Terrassenplatz reservieren"
+            "de": "Terrassenplatz reservieren",
+            "es": "Reserve su mesa en la terraza",
+            "fr": "Réservez votre table en terrasse",
+            "sv": "Boka bord på terrassen",
+            "it": "Prenota il tuo tavolo in terrazza",
+            "el": "Κρατήστε τραπέζι στη βεράντα"
           },
           "p": {
             "en": "Terrace tables are popular, especially in the evening. Reserve online and note your wish for a terrace table – we do our best to make it happen.",
-            "de": "Terrassenplätze sind beliebt, besonders am Abend. Reservieren Sie online und vermerken Sie Ihren Wunsch nach einem Platz auf der Terrasse – wir tun unser Bestes."
+            "de": "Terrassenplätze sind beliebt, besonders am Abend. Reservieren Sie online und vermerken Sie Ihren Wunsch nach einem Platz auf der Terrasse – wir tun unser Bestes.",
+            "es": "Las mesas de la terraza son muy solicitadas, sobre todo por la noche. Reserve online e indique que desea una mesa en la terraza: haremos lo posible.",
+            "fr": "Les tables en terrasse sont très demandées, surtout le soir. Réservez en ligne et indiquez votre souhait d'une table en terrasse : nous ferons de notre mieux.",
+            "sv": "Terrassborden är populära, särskilt på kvällen. Boka online och ange att du önskar ett bord på terrassen – vi gör vårt bästa.",
+            "it": "I tavoli in terrazza sono molto richiesti, soprattutto la sera. Prenota online e indica che desideri un tavolo in terrazza: faremo del nostro meglio.",
+            "el": "Τα τραπέζια της βεράντας είναι περιζήτητα, ειδικά το βράδυ. Κάντε κράτηση online και σημειώστε ότι θέλετε τραπέζι στη βεράντα – θα κάνουμε ό,τι μπορούμε."
           }
         }
       ],
@@ -301,27 +581,52 @@
         {
           "q": {
             "en": "Can I reserve a table on the terrace?",
-            "de": "Kann ich einen Tisch auf der Terrasse reservieren?"
+            "de": "Kann ich einen Tisch auf der Terrasse reservieren?",
+            "es": "¿Puedo reservar una mesa en la terraza?",
+            "fr": "Puis-je réserver une table en terrasse ?",
+            "sv": "Kan jag boka ett bord på terrassen?",
+            "it": "Posso prenotare un tavolo in terrazza?",
+            "el": "Μπορώ να κλείσω τραπέζι στη βεράντα;"
           },
           "a": {
             "en": "Please note your wish when reserving. We cannot guarantee a terrace table, but we will do our best.",
-            "de": "Bitte vermerken Sie Ihren Wunsch bei der Reservierung. Garantieren können wir einen Terrassenplatz nicht, wir tun aber unser Bestes."
+            "de": "Bitte vermerken Sie Ihren Wunsch bei der Reservierung. Garantieren können wir einen Terrassenplatz nicht, wir tun aber unser Bestes.",
+            "es": "Indique su preferencia al reservar. No podemos garantizar una mesa en la terraza, pero haremos lo posible.",
+            "fr": "Indiquez votre souhait lors de la réservation. Nous ne pouvons pas garantir une table en terrasse, mais nous ferons de notre mieux.",
+            "sv": "Ange ditt önskemål när du bokar. Vi kan inte garantera ett terrassbord, men vi gör vårt bästa.",
+            "it": "Indica la tua preferenza al momento della prenotazione. Non possiamo garantire un tavolo in terrazza, ma faremo del nostro meglio.",
+            "el": "Σημειώστε την επιθυμία σας κατά την κράτηση. Δεν μπορούμε να εγγυηθούμε τραπέζι στη βεράντα, αλλά θα κάνουμε ό,τι μπορούμε."
           }
         },
         {
           "q": {
             "en": "What happens if the weather turns bad?",
-            "de": "Was passiert bei schlechtem Wetter?"
+            "de": "Was passiert bei schlechtem Wetter?",
+            "es": "¿Qué pasa si hace mal tiempo?",
+            "fr": "Que se passe-t-il en cas de mauvais temps ?",
+            "sv": "Vad händer om vädret blir dåligt?",
+            "it": "Cosa succede in caso di maltempo?",
+            "el": "Τι γίνεται αν χαλάσει ο καιρός;"
           },
           "a": {
             "en": "If the weather changes, we will find you a place inside whenever possible.",
-            "de": "Wenn das Wetter umschlägt, finden wir nach Möglichkeit einen Platz für Sie im Innenbereich."
+            "de": "Wenn das Wetter umschlägt, finden wir nach Möglichkeit einen Platz für Sie im Innenbereich.",
+            "es": "Si cambia el tiempo, le buscaremos un sitio en el interior siempre que sea posible.",
+            "fr": "Si le temps change, nous vous trouverons dans la mesure du possible une place à l'intérieur.",
+            "sv": "Om vädret slår om hittar vi om möjligt en plats inomhus åt dig.",
+            "it": "Se il tempo cambia, ti troveremo per quanto possibile un posto all'interno.",
+            "el": "Αν αλλάξει ο καιρός, θα σας βρούμε θέση στον εσωτερικό χώρο όποτε είναι δυνατόν."
           }
         }
       ],
       "note": {
         "en": "Images: architectural visualisations – real photos will follow after the opening.",
-        "de": "Bilder: Architektur-Visualisierungen – echte Fotos folgen nach der Eröffnung."
+        "de": "Bilder: Architektur-Visualisierungen – echte Fotos folgen nach der Eröffnung.",
+        "es": "Imágenes: visualizaciones arquitectónicas; las fotos reales llegarán tras la apertura.",
+        "fr": "Images : visualisations architecturales ; de vraies photos suivront après l'ouverture.",
+        "sv": "Bilder: arkitektoniska visualiseringar – riktiga foton kommer efter öppningen.",
+        "it": "Immagini: visualizzazioni architettoniche; le foto reali arriveranno dopo l'apertura.",
+        "el": "Εικόνες: αρχιτεκτονικές απεικονίσεις – πραγματικές φωτογραφίες θα ακολουθήσουν μετά τα εγκαίνια."
       }
     },
     {
@@ -340,11 +645,21 @@
       "imageVis": true,
       "title": {
         "en": "Romantic dinner",
-        "de": "Romantisches Dinner"
+        "de": "Romantisches Dinner",
+        "es": "Cena romántica",
+        "fr": "Dîner romantique",
+        "sv": "Romantisk middag",
+        "it": "Cena romantica",
+        "el": "Ρομαντικό δείπνο"
       },
       "card": {
         "en": "Candlelight, good wine and dishes to share for two.",
-        "de": "Kerzenlicht, guter Wein und Gerichte für zwei."
+        "de": "Kerzenlicht, guter Wein und Gerichte für zwei.",
+        "es": "Luz de velas, buen vino y platos para dos.",
+        "fr": "Chandelles, bon vin et plats à partager à deux.",
+        "sv": "Levande ljus, gott vin och rätter för två.",
+        "it": "Lume di candela, buon vino e piatti per due.",
+        "el": "Κεριά, καλό κρασί και πιάτα για δύο."
       },
       "seo": {
         "en": {
@@ -354,31 +669,76 @@
         "de": {
           "title": "Romantisches Dinner in Santa Ponsa | KALIMERA",
           "description": "Ein romantisches Abendessen zu zweit in Santa Ponsa: warmes Licht, griechisch-mediterrane Gerichte zum Teilen und ein gutes Glas Wein im KALIMERA."
+        },
+        "es": {
+          "title": "Cena romántica en Santa Ponsa | KALIMERA",
+          "description": "Una cena romántica para dos en Santa Ponsa: luz cálida, platos griegos y mediterráneos para compartir y una buena copa de vino en KALIMERA."
+        },
+        "fr": {
+          "title": "Dîner romantique à Santa Ponsa | KALIMERA",
+          "description": "Un dîner romantique à deux à Santa Ponsa : lumière chaude, plats gréco-méditerranéens à partager et un bon verre de vin chez KALIMERA."
+        },
+        "sv": {
+          "title": "Romantisk middag i Santa Ponsa | KALIMERA",
+          "description": "En romantisk middag för två i Santa Ponsa: varmt ljus, grekiska medelhavsrätter att dela och ett gott glas vin på KALIMERA."
+        },
+        "it": {
+          "title": "Cena romantica a Santa Ponsa | KALIMERA",
+          "description": "Una cena romantica per due a Santa Ponsa: luce calda, piatti greco-mediterranei da condividere e un buon bicchiere di vino da KALIMERA."
+        },
+        "el": {
+          "title": "Ρομαντικό δείπνο στη Santa Ponsa | KALIMERA",
+          "description": "Ένα ρομαντικό δείπνο για δύο στη Santa Ponsa: ζεστό φως, ελληνικά-μεσογειακά πιάτα για μοίρασμα και ένα καλό ποτήρι κρασί στο KALIMERA."
         }
       },
       "lead": {
         "en": "An anniversary, a proposal or simply an evening for the two of you: warm light, a quiet table and dishes you share with each other.",
-        "de": "Ein Jahrestag, ein Antrag oder einfach ein Abend nur für Sie beide: warmes Licht, ein ruhiger Tisch und Gerichte, die man miteinander teilt."
+        "de": "Ein Jahrestag, ein Antrag oder einfach ein Abend nur für Sie beide: warmes Licht, ein ruhiger Tisch und Gerichte, die man miteinander teilt.",
+        "es": "Un aniversario, una pedida de mano o simplemente una noche para los dos: luz cálida, una mesa tranquila y platos que se comparten.",
+        "fr": "Un anniversaire, une demande en mariage ou simplement une soirée à deux : une lumière chaude, une table au calme et des plats que l'on partage.",
+        "sv": "En årsdag, ett frieri eller bara en kväll för er två: varmt ljus, ett lugnt bord och rätter som ni delar med varandra.",
+        "it": "Un anniversario, una proposta di matrimonio o semplicemente una serata per voi due: luce calda, un tavolo tranquillo e piatti da condividere.",
+        "el": "Μια επέτειος, μια πρόταση γάμου ή απλώς ένα βράδυ για τους δυο σας: ζεστό φως, ένα ήσυχο τραπέζι και πιάτα που μοιράζεστε."
       },
       "sections": [
         {
           "h": {
             "en": "Our suggestion for two",
-            "de": "Unser Vorschlag für zwei"
+            "de": "Unser Vorschlag für zwei",
+            "es": "Nuestra propuesta para dos",
+            "fr": "Notre suggestion pour deux",
+            "sv": "Vårt förslag för två",
+            "it": "Il nostro suggerimento per due",
+            "el": "Η πρότασή μας για δύο"
           },
           "p": {
             "en": "Start with two or three mezedes and a glass of wine, continue with grilled fish or lamb kleftiko and end with baklava or loukoumades.",
-            "de": "Beginnen Sie mit zwei oder drei Mezedes und einem Glas Wein, danach gegrillter Fisch oder Lamm-Kleftiko, und zum Schluss Baklava oder Loukoumades."
+            "de": "Beginnen Sie mit zwei oder drei Mezedes und einem Glas Wein, danach gegrillter Fisch oder Lamm-Kleftiko, und zum Schluss Baklava oder Loukoumades.",
+            "es": "Empiecen con dos o tres mezedes y una copa de vino, sigan con pescado a la parrilla o cordero kleftiko y terminen con baklava o loukoumades.",
+            "fr": "Commencez par deux ou trois mezedes et un verre de vin, poursuivez avec un poisson grillé ou un agneau kleftiko et terminez par un baklava ou des loukoumades.",
+            "sv": "Börja med två eller tre mezedes och ett glas vin, fortsätt med grillad fisk eller lamm kleftiko och avsluta med baklava eller loukoumades.",
+            "it": "Iniziate con due o tre mezedes e un bicchiere di vino, continuate con pesce alla griglia o agnello kleftiko e chiudete con baklava o loukoumades.",
+            "el": "Ξεκινήστε με δύο ή τρεις μεζέδες και ένα ποτήρι κρασί, συνεχίστε με ψητό ψάρι ή αρνί κλέφτικο και κλείστε με μπακλαβά ή λουκουμάδες."
           }
         },
         {
           "h": {
             "en": "Tell us about your occasion",
-            "de": "Verraten Sie uns den Anlass"
+            "de": "Verraten Sie uns den Anlass",
+            "es": "Cuéntenos la ocasión",
+            "fr": "Parlez-nous de l'occasion",
+            "sv": "Berätta om tillfället",
+            "it": "Raccontaci l'occasione",
+            "el": "Πείτε μας την περίσταση"
           },
           "p": {
             "en": "Note your occasion when reserving or send us a WhatsApp message – we will try to give you a particularly nice table.",
-            "de": "Vermerken Sie den Anlass bei der Reservierung oder schreiben Sie uns per WhatsApp – wir versuchen, Ihnen einen besonders schönen Tisch zu geben."
+            "de": "Vermerken Sie den Anlass bei der Reservierung oder schreiben Sie uns per WhatsApp – wir versuchen, Ihnen einen besonders schönen Tisch zu geben.",
+            "es": "Indique la ocasión al reservar o escríbanos por WhatsApp: intentaremos darle una mesa especialmente bonita.",
+            "fr": "Indiquez l'occasion lors de la réservation ou écrivez-nous sur WhatsApp : nous essaierons de vous donner une table particulièrement belle.",
+            "sv": "Ange tillfället när du bokar eller skriv till oss på WhatsApp – vi försöker ge er ett särskilt fint bord.",
+            "it": "Indica l'occasione al momento della prenotazione o scrivici su WhatsApp: cercheremo di darti un tavolo particolarmente bello.",
+            "el": "Σημειώστε την περίσταση κατά την κράτηση ή γράψτε μας στο WhatsApp – θα προσπαθήσουμε να σας δώσουμε ένα ιδιαίτερα όμορφο τραπέζι."
           }
         }
       ],
@@ -386,21 +746,41 @@
         {
           "q": {
             "en": "Can you prepare something special for an anniversary or proposal?",
-            "de": "Können Sie für einen Jahrestag oder Antrag etwas vorbereiten?"
+            "de": "Können Sie für einen Jahrestag oder Antrag etwas vorbereiten?",
+            "es": "¿Pueden preparar algo especial para un aniversario o una pedida?",
+            "fr": "Pouvez-vous préparer quelque chose de spécial pour un anniversaire ou une demande en mariage ?",
+            "sv": "Kan ni förbereda något speciellt för en årsdag eller ett frieri?",
+            "it": "Potete preparare qualcosa di speciale per un anniversario o una proposta?",
+            "el": "Μπορείτε να ετοιμάσετε κάτι ξεχωριστό για επέτειο ή πρόταση γάμου;"
           },
           "a": {
             "en": "Contact us in advance by WhatsApp or email and we will see together what is possible.",
-            "de": "Sprechen Sie uns vorher per WhatsApp oder E-Mail an – gemeinsam schauen wir, was möglich ist."
+            "de": "Sprechen Sie uns vorher per WhatsApp oder E-Mail an – gemeinsam schauen wir, was möglich ist.",
+            "es": "Contáctenos antes por WhatsApp o correo electrónico y veremos juntos qué es posible.",
+            "fr": "Contactez-nous à l'avance par WhatsApp ou e-mail, et nous verrons ensemble ce qui est possible.",
+            "sv": "Kontakta oss i förväg via WhatsApp eller e-post så ser vi tillsammans vad som är möjligt.",
+            "it": "Contattaci in anticipo via WhatsApp o e-mail e vedremo insieme cosa è possibile.",
+            "el": "Επικοινωνήστε μαζί μας εκ των προτέρων μέσω WhatsApp ή email και θα δούμε μαζί τι είναι δυνατό."
           }
         },
         {
           "q": {
             "en": "When is the best time for a quiet dinner?",
-            "de": "Wann ist es am ruhigsten?"
+            "de": "Wann ist es am ruhigsten?",
+            "es": "¿Cuándo es más tranquilo?",
+            "fr": "Quel est le moment le plus calme ?",
+            "sv": "När är det lugnast?",
+            "it": "Quando è più tranquillo?",
+            "el": "Πότε έχει περισσότερη ησυχία;"
           },
           "a": {
             "en": "Early evenings are usually quieter. Reserve in advance, especially at weekends.",
-            "de": "Am frühen Abend ist es meist ruhiger. Reservieren Sie besonders am Wochenende rechtzeitig."
+            "de": "Am frühen Abend ist es meist ruhiger. Reservieren Sie besonders am Wochenende rechtzeitig.",
+            "es": "A primera hora de la noche suele haber más tranquilidad. Reserve con antelación, sobre todo los fines de semana.",
+            "fr": "En début de soirée, c'est généralement plus calme. Réservez à l'avance, surtout le week-end.",
+            "sv": "Tidigt på kvällen är det oftast lugnare. Boka i förväg, särskilt på helger.",
+            "it": "Di solito all'inizio della serata è più tranquillo. Prenota in anticipo, soprattutto nel fine settimana.",
+            "el": "Νωρίς το βράδυ συνήθως έχει περισσότερη ησυχία. Κάντε κράτηση έγκαιρα, ειδικά τα Σαββατοκύριακα."
           }
         }
       ]
@@ -421,11 +801,21 @@
       "imageVis": true,
       "title": {
         "en": "Events & groups",
-        "de": "Events & Gruppen"
+        "de": "Events & Gruppen",
+        "es": "Eventos y grupos",
+        "fr": "Événements & groupes",
+        "sv": "Event & grupper",
+        "it": "Eventi e gruppi",
+        "el": "Εκδηλώσεις & παρέες"
       },
       "card": {
         "en": "Birthdays, team dinners and celebrations with friends.",
-        "de": "Geburtstage, Firmenessen und Feiern mit Freunden."
+        "de": "Geburtstage, Firmenessen und Feiern mit Freunden.",
+        "es": "Cumpleaños, cenas de empresa y celebraciones con amigos.",
+        "fr": "Anniversaires, repas d'entreprise et fêtes entre amis.",
+        "sv": "Födelsedagar, företagsmiddagar och fester med vänner.",
+        "it": "Compleanni, cene aziendali e feste con gli amici.",
+        "el": "Γενέθλια, εταιρικά δείπνα και γιορτές με φίλους."
       },
       "seo": {
         "en": {
@@ -435,31 +825,76 @@
         "de": {
           "title": "Gruppenessen & Events in Santa Ponsa | KALIMERA",
           "description": "Geburtstage, Firmenessen und Feiern: Das KALIMERA in Santa Ponsa empfängt Gruppen mit griechisch-mediterranen Gerichten zum Teilen."
+        },
+        "es": {
+          "title": "Comidas de grupo y eventos en Santa Ponsa | KALIMERA",
+          "description": "Cumpleaños, cenas de empresa y celebraciones: KALIMERA en Santa Ponsa recibe grupos con platos griegos y mediterráneos para compartir."
+        },
+        "fr": {
+          "title": "Repas de groupe & événements à Santa Ponsa | KALIMERA",
+          "description": "Anniversaires, repas d'entreprise et fêtes : KALIMERA à Santa Ponsa accueille les groupes avec des plats gréco-méditerranéens à partager."
+        },
+        "sv": {
+          "title": "Gruppmiddagar & event i Santa Ponsa | KALIMERA",
+          "description": "Födelsedagar, företagsmiddagar och fester: KALIMERA i Santa Ponsa välkomnar grupper med grekiska medelhavsrätter att dela."
+        },
+        "it": {
+          "title": "Cene di gruppo ed eventi a Santa Ponsa | KALIMERA",
+          "description": "Compleanni, cene aziendali e feste: KALIMERA a Santa Ponsa accoglie i gruppi con piatti greco-mediterranei da condividere."
+        },
+        "el": {
+          "title": "Ομαδικά γεύματα & εκδηλώσεις στη Santa Ponsa | KALIMERA",
+          "description": "Γενέθλια, εταιρικά δείπνα και γιορτές: το KALIMERA στη Santa Ponsa υποδέχεται παρέες με ελληνικά-μεσογειακά πιάτα για μοίρασμα."
         }
       },
       "lead": {
         "en": "Greek cuisine is made for big tables. Whether birthday, team dinner, family celebration or a holiday evening with friends – we look forward to your group.",
-        "de": "Die griechische Küche ist für große Tische gemacht. Ob Geburtstag, Firmenessen, Familienfeier oder Urlaubsabend mit Freunden – wir freuen uns auf Ihre Gruppe."
+        "de": "Die griechische Küche ist für große Tische gemacht. Ob Geburtstag, Firmenessen, Familienfeier oder Urlaubsabend mit Freunden – wir freuen uns auf Ihre Gruppe.",
+        "es": "La cocina griega está hecha para mesas grandes. Cumpleaños, cena de empresa, fiesta familiar o una noche de vacaciones con amigos: esperamos a su grupo con ilusión.",
+        "fr": "La cuisine grecque est faite pour les grandes tablées. Anniversaire, repas d'entreprise, fête de famille ou soirée de vacances entre amis : nous nous réjouissons d'accueillir votre groupe.",
+        "sv": "Det grekiska köket är gjort för stora bord. Födelsedag, företagsmiddag, familjefest eller en semesterkväll med vänner – vi ser fram emot din grupp.",
+        "it": "La cucina greca è fatta per le tavolate. Compleanno, cena aziendale, festa di famiglia o una serata di vacanza con gli amici: non vediamo l'ora di accogliere il tuo gruppo.",
+        "el": "Η ελληνική κουζίνα είναι φτιαγμένη για μεγάλα τραπέζια. Γενέθλια, εταιρικό δείπνο, οικογενειακή γιορτή ή ένα βράδυ διακοπών με φίλους – σας περιμένουμε με χαρά."
       },
       "sections": [
         {
           "h": {
             "en": "How it works",
-            "de": "So funktioniert's"
+            "de": "So funktioniert's",
+            "es": "Cómo funciona",
+            "fr": "Comment ça marche",
+            "sv": "Så fungerar det",
+            "it": "Come funziona",
+            "el": "Πώς λειτουργεί"
           },
           "p": {
             "en": "Send us your request by email or WhatsApp with date, time and number of guests. We will reply with availability and suggestions – for example a mezedes selection for the whole table.",
-            "de": "Schicken Sie uns Ihre Anfrage per E-Mail oder WhatsApp mit Datum, Uhrzeit und Personenzahl. Wir antworten mit Verfügbarkeit und Vorschlägen – zum Beispiel einer Mezedes-Auswahl für den ganzen Tisch."
+            "de": "Schicken Sie uns Ihre Anfrage per E-Mail oder WhatsApp mit Datum, Uhrzeit und Personenzahl. Wir antworten mit Verfügbarkeit und Vorschlägen – zum Beispiel einer Mezedes-Auswahl für den ganzen Tisch.",
+            "es": "Envíenos su solicitud por correo electrónico o WhatsApp con fecha, hora y número de personas. Le responderemos con disponibilidad y propuestas, por ejemplo una selección de mezedes para toda la mesa.",
+            "fr": "Envoyez-nous votre demande par e-mail ou WhatsApp avec la date, l'heure et le nombre de personnes. Nous vous répondrons avec nos disponibilités et des suggestions, par exemple une sélection de mezedes pour toute la table.",
+            "sv": "Skicka din förfrågan via e-post eller WhatsApp med datum, tid och antal personer. Vi svarar med tillgänglighet och förslag – till exempel ett urval mezedes för hela bordet.",
+            "it": "Inviaci la tua richiesta via e-mail o WhatsApp con data, ora e numero di persone. Ti risponderemo con disponibilità e proposte, per esempio una selezione di mezedes per tutto il tavolo.",
+            "el": "Στείλτε μας το αίτημά σας μέσω email ή WhatsApp με ημερομηνία, ώρα και αριθμό ατόμων. Θα σας απαντήσουμε με διαθεσιμότητα και προτάσεις – για παράδειγμα μια επιλογή μεζέδων για όλο το τραπέζι."
           }
         },
         {
           "h": {
             "en": "Lunch or dinner",
-            "de": "Mittag- oder Abendessen"
+            "de": "Mittag- oder Abendessen",
+            "es": "Comida o cena",
+            "fr": "Déjeuner ou dîner",
+            "sv": "Lunch eller middag",
+            "it": "Pranzo o cena",
+            "el": "Μεσημεριανό ή δείπνο"
           },
           "p": {
             "en": "Group lunches are possible from Thursday to Sunday, dinners every day. Your request is only confirmed once we have replied.",
-            "de": "Gruppen-Mittagessen sind von Donnerstag bis Sonntag möglich, Abendessen täglich. Ihre Anfrage ist erst nach unserer Antwort bestätigt."
+            "de": "Gruppen-Mittagessen sind von Donnerstag bis Sonntag möglich, Abendessen täglich. Ihre Anfrage ist erst nach unserer Antwort bestätigt.",
+            "es": "Las comidas de grupo son posibles de jueves a domingo; las cenas, todos los días. Su solicitud solo está confirmada tras nuestra respuesta.",
+            "fr": "Les déjeuners de groupe sont possibles du jeudi au dimanche, les dîners tous les jours. Votre demande n'est confirmée qu'après notre réponse.",
+            "sv": "Grupplunch är möjlig torsdag till söndag, middag varje dag. Din förfrågan är bekräftad först när vi har svarat.",
+            "it": "I pranzi di gruppo sono possibili dal giovedì alla domenica, le cene tutti i giorni. La tua richiesta è confermata solo dopo la nostra risposta.",
+            "el": "Ομαδικά μεσημεριανά είναι δυνατά από Πέμπτη έως Κυριακή, δείπνα καθημερινά. Το αίτημά σας επιβεβαιώνεται μόνο μετά την απάντησή μας."
           }
         }
       ],
@@ -467,21 +902,41 @@
         {
           "q": {
             "en": "From how many people is it a group?",
-            "de": "Ab wie vielen Personen gilt man als Gruppe?"
+            "de": "Ab wie vielen Personen gilt man als Gruppe?",
+            "es": "¿A partir de cuántas personas se considera grupo?",
+            "fr": "À partir de combien de personnes parle-t-on de groupe ?",
+            "sv": "Från hur många personer räknas det som grupp?",
+            "it": "Da quante persone si parla di gruppo?",
+            "el": "Από πόσα άτομα θεωρείται παρέα;"
           },
           "a": {
             "en": "For eight or more guests, please contact us directly by email or WhatsApp instead of booking online.",
-            "de": "Ab etwa acht Personen schreiben Sie uns bitte direkt per E-Mail oder WhatsApp, statt online zu buchen."
+            "de": "Ab etwa acht Personen schreiben Sie uns bitte direkt per E-Mail oder WhatsApp, statt online zu buchen.",
+            "es": "A partir de unas ocho personas, escríbanos directamente por correo electrónico o WhatsApp en lugar de reservar online.",
+            "fr": "À partir d'environ huit personnes, contactez-nous directement par e-mail ou WhatsApp plutôt que de réserver en ligne.",
+            "sv": "Från cirka åtta personer, kontakta oss direkt via e-post eller WhatsApp i stället för att boka online.",
+            "it": "Da circa otto persone in su, contattaci direttamente via e-mail o WhatsApp invece di prenotare online.",
+            "el": "Από περίπου οκτώ άτομα και πάνω, επικοινωνήστε απευθείας μαζί μας μέσω email ή WhatsApp αντί για online κράτηση."
           }
         },
         {
           "q": {
             "en": "Is there a group menu?",
-            "de": "Gibt es ein Gruppenmenü?"
+            "de": "Gibt es ein Gruppenmenü?",
+            "es": "¿Hay un menú para grupos?",
+            "fr": "Existe-t-il un menu de groupe ?",
+            "sv": "Finns det en gruppmeny?",
+            "it": "C'è un menu per gruppi?",
+            "el": "Υπάρχει μενού για παρέες;"
           },
           "a": {
             "en": "On request we put together a menu or a sharing selection for your group.",
-            "de": "Auf Anfrage stellen wir für Ihre Gruppe ein Menü oder eine Auswahl zum Teilen zusammen."
+            "de": "Auf Anfrage stellen wir für Ihre Gruppe ein Menü oder eine Auswahl zum Teilen zusammen.",
+            "es": "Bajo petición preparamos un menú o una selección para compartir para su grupo.",
+            "fr": "Sur demande, nous composons un menu ou une sélection à partager pour votre groupe.",
+            "sv": "På förfrågan sätter vi ihop en meny eller ett urval att dela för din grupp.",
+            "it": "Su richiesta prepariamo per il tuo gruppo un menu o una selezione da condividere.",
+            "el": "Κατόπιν αιτήματος ετοιμάζουμε μενού ή επιλογή για μοίρασμα για την παρέα σας."
           }
         }
       ]
@@ -502,11 +957,21 @@
       "imageVis": true,
       "title": {
         "en": "Lunch & dinner",
-        "de": "Mittag- & Abendessen"
+        "de": "Mittag- & Abendessen",
+        "es": "Comida y cena",
+        "fr": "Déjeuner & dîner",
+        "sv": "Lunch & middag",
+        "it": "Pranzo e cena",
+        "el": "Μεσημεριανό & δείπνο"
       },
       "card": {
         "en": "Lunch Thursday to Sunday, dinner every day.",
-        "de": "Mittags Donnerstag bis Sonntag, abends täglich."
+        "de": "Mittags Donnerstag bis Sonntag, abends täglich.",
+        "es": "Mediodía de jueves a domingo, noches todos los días.",
+        "fr": "Le midi du jeudi au dimanche, le soir tous les jours.",
+        "sv": "Lunch torsdag till söndag, middag varje dag.",
+        "it": "A pranzo dal giovedì alla domenica, a cena ogni giorno.",
+        "el": "Μεσημέρι Πέμπτη έως Κυριακή, βράδυ κάθε μέρα."
       },
       "seo": {
         "en": {
@@ -516,31 +981,76 @@
         "de": {
           "title": "Mittag- & Abendessen in Santa Ponsa | KALIMERA",
           "description": "Mittagessen Donnerstag bis Sonntag ab 12:30 Uhr, Abendessen täglich: griechisch-mediterrane Küche im KALIMERA in Santa Ponsa, Mallorca."
+        },
+        "es": {
+          "title": "Comida y cena en Santa Ponsa | KALIMERA",
+          "description": "Comidas de jueves a domingo desde las 12:30 y cenas todos los días: cocina griega y mediterránea en KALIMERA, Santa Ponsa, Mallorca."
+        },
+        "fr": {
+          "title": "Déjeuner & dîner à Santa Ponsa | KALIMERA",
+          "description": "Déjeuner du jeudi au dimanche dès 12h30 et dîner tous les jours : cuisine gréco-méditerranéenne chez KALIMERA à Santa Ponsa, Majorque."
+        },
+        "sv": {
+          "title": "Lunch & middag i Santa Ponsa | KALIMERA",
+          "description": "Lunch torsdag till söndag från 12:30 och middag varje dag: grekiskt medelhavskök på KALIMERA i Santa Ponsa, Mallorca."
+        },
+        "it": {
+          "title": "Pranzo e cena a Santa Ponsa | KALIMERA",
+          "description": "Pranzo dal giovedì alla domenica dalle 12:30 e cena tutti i giorni: cucina greco-mediterranea da KALIMERA a Santa Ponsa, Maiorca."
+        },
+        "el": {
+          "title": "Μεσημεριανό & δείπνο στη Santa Ponsa | KALIMERA",
+          "description": "Μεσημεριανό από Πέμπτη έως Κυριακή από τις 12:30 και δείπνο κάθε μέρα: ελληνική-μεσογειακή κουζίνα στο KALIMERA στη Santa Ponsa, Μαγιόρκα."
         }
       },
       "lead": {
         "en": "A light lunch after the beach or a long dinner into the night: KALIMERA is open daily – for lunch from Thursday to Sunday and in the evening every day.",
-        "de": "Ein leichtes Mittagessen nach dem Strand oder ein langes Abendessen bis in die Nacht: Das KALIMERA ist täglich geöffnet – mittags von Donnerstag bis Sonntag und abends jeden Tag."
+        "de": "Ein leichtes Mittagessen nach dem Strand oder ein langes Abendessen bis in die Nacht: Das KALIMERA ist täglich geöffnet – mittags von Donnerstag bis Sonntag und abends jeden Tag.",
+        "es": "Una comida ligera después de la playa o una larga cena hasta la noche: KALIMERA abre todos los días, al mediodía de jueves a domingo y por la noche a diario.",
+        "fr": "Un déjeuner léger après la plage ou un long dîner jusque tard dans la nuit : KALIMERA est ouvert tous les jours, le midi du jeudi au dimanche et le soir chaque jour.",
+        "sv": "En lätt lunch efter stranden eller en lång middag in i natten: KALIMERA har öppet varje dag – lunch torsdag till söndag och middag alla dagar.",
+        "it": "Un pranzo leggero dopo la spiaggia o una lunga cena fino a tarda sera: KALIMERA è aperto tutti i giorni, a pranzo dal giovedì alla domenica e la sera ogni giorno.",
+        "el": "Ένα ελαφρύ μεσημεριανό μετά την παραλία ή ένα μεγάλο δείπνο ως αργά: το KALIMERA είναι ανοιχτό καθημερινά – το μεσημέρι από Πέμπτη έως Κυριακή και το βράδυ κάθε μέρα."
       },
       "sections": [
         {
           "h": {
             "en": "Lunch",
-            "de": "Mittagessen"
+            "de": "Mittagessen",
+            "es": "Comida",
+            "fr": "Déjeuner",
+            "sv": "Lunch",
+            "it": "Pranzo",
+            "el": "Μεσημεριανό"
           },
           "p": {
             "en": "Thursday to Sunday from 12:30: a gyros pita, a Greek salad or a few mezedes – ideal after a morning on the beach of Santa Ponsa.",
-            "de": "Donnerstag bis Sonntag ab 12:30 Uhr: eine Gyros Pita, ein griechischer Salat oder ein paar Mezedes – ideal nach einem Vormittag am Strand von Santa Ponsa."
+            "de": "Donnerstag bis Sonntag ab 12:30 Uhr: eine Gyros Pita, ein griechischer Salat oder ein paar Mezedes – ideal nach einem Vormittag am Strand von Santa Ponsa.",
+            "es": "De jueves a domingo desde las 12:30: una pita de gyros, una ensalada griega o unos mezedes, ideal después de una mañana en la playa de Santa Ponsa.",
+            "fr": "Du jeudi au dimanche dès 12h30 : une pita gyros, une salade grecque ou quelques mezedes, idéal après une matinée sur la plage de Santa Ponsa.",
+            "sv": "Torsdag till söndag från 12:30: en gyrospita, en grekisk sallad eller några mezedes – perfekt efter en förmiddag på stranden i Santa Ponsa.",
+            "it": "Dal giovedì alla domenica dalle 12:30: una pita gyros, un'insalata greca o qualche mezedes, ideale dopo una mattinata sulla spiaggia di Santa Ponsa.",
+            "el": "Πέμπτη έως Κυριακή από τις 12:30: ένα πιτόγυρο, μια χωριάτικη σαλάτα ή μερικοί μεζέδες – ιδανικά μετά από ένα πρωινό στην παραλία της Santa Ponsa."
           }
         },
         {
           "h": {
             "en": "Dinner",
-            "de": "Abendessen"
+            "de": "Abendessen",
+            "es": "Cena",
+            "fr": "Dîner",
+            "sv": "Middag",
+            "it": "Cena",
+            "el": "Δείπνο"
           },
           "p": {
             "en": "Every evening: grill and fish, dishes from the oven such as moussaka and pastitsio, and dishes to share with a glass of wine.",
-            "de": "Jeden Abend: Grill und Fisch, Ofengerichte wie Moussaka und Pastitsio sowie Gerichte zum Teilen mit einem Glas Wein."
+            "de": "Jeden Abend: Grill und Fisch, Ofengerichte wie Moussaka und Pastitsio sowie Gerichte zum Teilen mit einem Glas Wein.",
+            "es": "Cada noche: parrilla y pescado, platos al horno como musaka y pastitsio, y platos para compartir con una copa de vino.",
+            "fr": "Chaque soir : grillades et poisson, plats au four comme la moussaka et le pastitsio, et plats à partager avec un verre de vin.",
+            "sv": "Varje kväll: grill och fisk, ugnsrätter som moussaka och pastitsio samt rätter att dela med ett glas vin.",
+            "it": "Ogni sera: griglia e pesce, piatti al forno come moussaka e pastitsio, e piatti da condividere con un bicchiere di vino.",
+            "el": "Κάθε βράδυ: ψητά και ψάρι, φαγητά φούρνου όπως μουσακάς και παστίτσιο, και πιάτα για μοίρασμα με ένα ποτήρι κρασί."
           }
         }
       ],
@@ -561,11 +1071,21 @@
       "imageVis": true,
       "nav": {
         "en": "Visit",
-        "de": "Besuch"
+        "de": "Besuch",
+        "es": "Visita",
+        "fr": "Visite",
+        "sv": "Besök",
+        "it": "Visita",
+        "el": "Επίσκεψη"
       },
       "title": {
         "en": "Visit Santa Ponsa",
-        "de": "Besuch in Santa Ponsa"
+        "de": "Besuch in Santa Ponsa",
+        "es": "Visite Santa Ponsa",
+        "fr": "Visiter Santa Ponsa",
+        "sv": "Besök Santa Ponsa",
+        "it": "Visitare Santa Ponsa",
+        "el": "Επισκεφθείτε τη Santa Ponsa"
       },
       "seo": {
         "en": {
@@ -575,11 +1095,36 @@
         "de": {
           "title": "Besuch in Santa Ponsa – Ausflüge, Anreise, Calvià | KALIMERA",
           "description": "Tipps für Ihren Besuch: Tagesausflug von Palma nach Santa Ponsa, Anreise mit Auto oder Bus, Strände, Cafés und die Gemeinde Calvià."
+        },
+        "es": {
+          "title": "Visitar Santa Ponsa – excursiones, cómo llegar, Calvià | KALIMERA",
+          "description": "Consejos para su visita: excursión de Palma a Santa Ponsa, cómo llegar en coche o autobús, playas, cafés y el municipio de Calvià."
+        },
+        "fr": {
+          "title": "Visiter Santa Ponsa – excursions, accès, Calvià | KALIMERA",
+          "description": "Conseils pour votre visite : excursion de Palma à Santa Ponsa, accès en voiture ou en bus, plages, cafés et la commune de Calvià."
+        },
+        "sv": {
+          "title": "Besök Santa Ponsa – utflykter, hitta hit, Calvià | KALIMERA",
+          "description": "Tips för ditt besök: dagsutflykt från Palma till Santa Ponsa, hitta hit med bil eller buss, stränder, kaféer och kommunen Calvià."
+        },
+        "it": {
+          "title": "Visitare Santa Ponsa – gite, come arrivare, Calvià | KALIMERA",
+          "description": "Consigli per la tua visita: gita da Palma a Santa Ponsa, come arrivare in auto o in autobus, spiagge, caffè e il comune di Calvià."
+        },
+        "el": {
+          "title": "Επίσκεψη στη Santa Ponsa – εκδρομές, πρόσβαση, Calvià | KALIMERA",
+          "description": "Συμβουλές για την επίσκεψή σας: ημερήσια εκδρομή από την Πάλμα στη Santa Ponsa, πρόσβαση με αυτοκίνητο ή λεωφορείο, παραλίες, καφέ και ο δήμος Calvià."
         }
       },
       "lead": {
         "en": "Santa Ponsa lies in the south-west of Mallorca, about 20 kilometres from Palma. Here you will find everything for a great day: how to get here, what to see and where to eat.",
-        "de": "Santa Ponsa liegt im Südwesten Mallorcas, etwa 20 Kilometer von Palma entfernt. Hier finden Sie alles für einen gelungenen Tag: Anreise, Sehenswertes und wo man gut isst."
+        "de": "Santa Ponsa liegt im Südwesten Mallorcas, etwa 20 Kilometer von Palma entfernt. Hier finden Sie alles für einen gelungenen Tag: Anreise, Sehenswertes und wo man gut isst.",
+        "es": "Santa Ponsa está en el suroeste de Mallorca, a unos 20 kilómetros de Palma. Aquí encontrará todo para un gran día: cómo llegar, qué ver y dónde comer.",
+        "fr": "Santa Ponsa se trouve dans le sud-ouest de Majorque, à environ 20 kilomètres de Palma. Vous trouverez ici tout pour une belle journée : comment venir, que voir et où manger.",
+        "sv": "Santa Ponsa ligger på sydvästra Mallorca, cirka 20 kilometer från Palma. Här hittar du allt för en lyckad dag: hur du tar dig hit, vad du ska se och var du äter gott.",
+        "it": "Santa Ponsa si trova nel sud-ovest di Maiorca, a circa 20 chilometri da Palma. Qui trovi tutto per una bella giornata: come arrivare, cosa vedere e dove mangiare.",
+        "el": "Η Santa Ponsa βρίσκεται στη νοτιοδυτική Μαγιόρκα, περίπου 20 χιλιόμετρα από την Πάλμα. Εδώ θα βρείτε ό,τι χρειάζεστε για μια υπέροχη μέρα: πώς θα έρθετε, τι να δείτε και πού να φάτε."
       }
     },
     {
@@ -598,11 +1143,21 @@
       "imageVis": true,
       "title": {
         "en": "Day trip from Palma to Santa Ponsa",
-        "de": "Tagesausflug ab Palma nach Santa Ponsa"
+        "de": "Tagesausflug ab Palma nach Santa Ponsa",
+        "es": "Excursión de Palma a Santa Ponsa",
+        "fr": "Excursion de Palma à Santa Ponsa",
+        "sv": "Dagsutflykt från Palma till Santa Ponsa",
+        "it": "Gita da Palma a Santa Ponsa",
+        "el": "Ημερήσια εκδρομή από την Πάλμα στη Santa Ponsa"
       },
       "card": {
         "en": "Beach, history and a Greek lunch – a day plan.",
-        "de": "Strand, Geschichte und griechisches Mittagessen – ein Tagesplan."
+        "de": "Strand, Geschichte und griechisches Mittagessen – ein Tagesplan.",
+        "es": "Playa, historia y comida griega: un plan para el día.",
+        "fr": "Plage, histoire et déjeuner grec : un programme pour la journée.",
+        "sv": "Strand, historia och grekisk lunch – ett dagsprogram.",
+        "it": "Spiaggia, storia e pranzo greco: un programma per la giornata.",
+        "el": "Παραλία, ιστορία και ελληνικό μεσημεριανό – ένα πρόγραμμα για τη μέρα."
       },
       "seo": {
         "en": {
@@ -612,41 +1167,96 @@
         "de": {
           "title": "Tagesausflug von Palma nach Santa Ponsa – Tipps & Plan | KALIMERA",
           "description": "So verbringen Sie einen Tag in Santa Ponsa ab Palma: Strand, Creu de la Conquesta, Hafen, Mittagessen und Sonnenuntergang – mit Anreisetipps."
+        },
+        "es": {
+          "title": "Excursión de Palma a Santa Ponsa – consejos y plan | KALIMERA",
+          "description": "Cómo pasar un día en Santa Ponsa desde Palma: playa, la Creu de la Conquesta, el puerto, comida y puesta de sol, con consejos de viaje."
+        },
+        "fr": {
+          "title": "Excursion de Palma à Santa Ponsa – conseils & programme | KALIMERA",
+          "description": "Passer une journée à Santa Ponsa depuis Palma : plage, Creu de la Conquesta, port, déjeuner et coucher de soleil, avec conseils pratiques."
+        },
+        "sv": {
+          "title": "Dagsutflykt från Palma till Santa Ponsa – tips & plan | KALIMERA",
+          "description": "Så tillbringar du en dag i Santa Ponsa från Palma: strand, Creu de la Conquesta, hamnen, lunch och solnedgång – med restips."
+        },
+        "it": {
+          "title": "Gita da Palma a Santa Ponsa – consigli e programma | KALIMERA",
+          "description": "Come trascorrere una giornata a Santa Ponsa partendo da Palma: spiaggia, Creu de la Conquesta, porto, pranzo e tramonto, con consigli di viaggio."
+        },
+        "el": {
+          "title": "Εκδρομή από την Πάλμα στη Santa Ponsa – συμβουλές & πρόγραμμα | KALIMERA",
+          "description": "Πώς να περάσετε μια μέρα στη Santa Ponsa ξεκινώντας από την Πάλμα: παραλία, Creu de la Conquesta, μαρίνα, μεσημεριανό και ηλιοβασίλεμα – με ταξιδιωτικές συμβουλές."
         }
       },
       "lead": {
         "en": "Santa Ponsa is close enough to Palma for a spontaneous trip and different enough to feel like a holiday within the holiday. Our suggestion for a relaxed day:",
-        "de": "Santa Ponsa liegt nah genug an Palma für einen spontanen Ausflug – und ist doch anders genug, um sich wie Urlaub im Urlaub anzufühlen. Unser Vorschlag für einen entspannten Tag:"
+        "de": "Santa Ponsa liegt nah genug an Palma für einen spontanen Ausflug – und ist doch anders genug, um sich wie Urlaub im Urlaub anzufühlen. Unser Vorschlag für einen entspannten Tag:",
+        "es": "Santa Ponsa está lo bastante cerca de Palma para una escapada espontánea y es lo bastante distinta como para sentirse de vacaciones dentro de las vacaciones. Nuestra propuesta para un día tranquilo:",
+        "fr": "Santa Ponsa est assez proche de Palma pour une escapade spontanée, et assez différente pour se sentir en vacances dans les vacances. Notre suggestion pour une journée détendue :",
+        "sv": "Santa Ponsa ligger tillräckligt nära Palma för en spontan utflykt och är tillräckligt annorlunda för att kännas som semester i semestern. Vårt förslag för en avslappnad dag:",
+        "it": "Santa Ponsa è abbastanza vicina a Palma per una gita spontanea e abbastanza diversa da sembrare una vacanza nella vacanza. Il nostro suggerimento per una giornata rilassata:",
+        "el": "Η Santa Ponsa είναι αρκετά κοντά στην Πάλμα για μια αυθόρμητη εκδρομή και αρκετά διαφορετική ώστε να νιώθετε διακοπές μέσα στις διακοπές. Η πρότασή μας για μια χαλαρή μέρα:"
       },
       "sections": [
         {
           "h": {
             "en": "Morning: the bay",
-            "de": "Vormittag: die Bucht"
+            "de": "Vormittag: die Bucht",
+            "es": "Mañana: la bahía",
+            "fr": "Matin : la baie",
+            "sv": "Förmiddag: bukten",
+            "it": "Mattina: la baia",
+            "el": "Πρωί: ο κόλπος"
           },
           "p": {
             "en": "Arrive by car (about 20 minutes on the Ma-1) or by bus and start on the wide sandy beach of Santa Ponsa with its calm, clear water.",
-            "de": "Anreise mit dem Auto (etwa 20 Minuten über die Ma-1) oder mit dem Bus, dann ab an den breiten Sandstrand von Santa Ponsa mit seinem ruhigen, klaren Wasser."
+            "de": "Anreise mit dem Auto (etwa 20 Minuten über die Ma-1) oder mit dem Bus, dann ab an den breiten Sandstrand von Santa Ponsa mit seinem ruhigen, klaren Wasser.",
+            "es": "Llegue en coche (unos 20 minutos por la Ma-1) o en autobús y empiece en la amplia playa de arena de Santa Ponsa, de aguas tranquilas y cristalinas.",
+            "fr": "Arrivez en voiture (environ 20 minutes par la Ma-1) ou en bus et commencez par la grande plage de sable de Santa Ponsa, aux eaux calmes et limpides.",
+            "sv": "Kom med bil (cirka 20 minuter på Ma-1) eller buss och börja på Santa Ponsas breda sandstrand med lugnt, klart vatten.",
+            "it": "Arriva in auto (circa 20 minuti sulla Ma-1) o in autobus e inizia dall'ampia spiaggia di sabbia di Santa Ponsa, con acqua calma e limpida.",
+            "el": "Ελάτε με αυτοκίνητο (περίπου 20 λεπτά από τον Ma-1) ή με λεωφορείο και ξεκινήστε από τη μεγάλη αμμουδιά της Santa Ponsa με τα ήρεμα, καθαρά νερά."
           }
         },
         {
           "h": {
             "en": "Midday: history and lunch",
-            "de": "Mittag: Geschichte und Mittagessen"
+            "de": "Mittag: Geschichte und Mittagessen",
+            "es": "Mediodía: historia y comida",
+            "fr": "Midi : histoire et déjeuner",
+            "sv": "Mitt på dagen: historia och lunch",
+            "it": "Mezzogiorno: storia e pranzo",
+            "el": "Μεσημέρι: ιστορία και φαγητό"
           },
           "p": {
             "en": "Walk to the Creu de la Conquesta, the stone cross that commemorates the landing of King James I in 1229 – the beginning of the Christian conquest of Mallorca. Then lunch at KALIMERA (Thursday to Sunday from 12:30).",
-            "de": "Spaziergang zur Creu de la Conquesta, dem Steinkreuz, das an die Landung König Jakobs I. im Jahr 1229 erinnert – den Beginn der christlichen Eroberung Mallorcas. Danach Mittagessen im KALIMERA (Donnerstag bis Sonntag ab 12:30 Uhr)."
+            "de": "Spaziergang zur Creu de la Conquesta, dem Steinkreuz, das an die Landung König Jakobs I. im Jahr 1229 erinnert – den Beginn der christlichen Eroberung Mallorcas. Danach Mittagessen im KALIMERA (Donnerstag bis Sonntag ab 12:30 Uhr).",
+            "es": "Pasee hasta la Creu de la Conquesta, la cruz de piedra que recuerda el desembarco del rey Jaime I en 1229, el inicio de la conquista cristiana de Mallorca. Después, comida en KALIMERA (de jueves a domingo desde las 12:30).",
+            "fr": "Promenez-vous jusqu'à la Creu de la Conquesta, la croix de pierre qui commémore le débarquement du roi Jacques Ier en 1229, début de la conquête chrétienne de Majorque. Puis déjeuner chez KALIMERA (du jeudi au dimanche dès 12h30).",
+            "sv": "Promenera till Creu de la Conquesta, stenkorset som minner om kung Jakob I:s landstigning 1229 – början på den kristna erövringen av Mallorca. Därefter lunch på KALIMERA (torsdag till söndag från 12:30).",
+            "it": "Passeggia fino alla Creu de la Conquesta, la croce di pietra che ricorda lo sbarco del re Giacomo I nel 1229, inizio della conquista cristiana di Maiorca. Poi pranzo da KALIMERA (dal giovedì alla domenica dalle 12:30).",
+            "el": "Περπατήστε ως τον Creu de la Conquesta, τον πέτρινο σταυρό που θυμίζει την απόβαση του βασιλιά Ιακώβου Α΄ το 1229 – την αρχή της χριστιανικής κατάκτησης της Μαγιόρκας. Μετά, μεσημεριανό στο KALIMERA (Πέμπτη έως Κυριακή από τις 12:30)."
           }
         },
         {
           "h": {
             "en": "Afternoon and evening",
-            "de": "Nachmittag und Abend"
+            "de": "Nachmittag und Abend",
+            "es": "Tarde y noche",
+            "fr": "Après-midi et soirée",
+            "sv": "Eftermiddag och kväll",
+            "it": "Pomeriggio e sera",
+            "el": "Απόγευμα και βράδυ"
           },
           "p": {
             "en": "Stroll around the marina, visit the archaeological park Puig de Na Morisca or relax at the beach. In the evening: dinner on our terrace before heading back to Palma.",
-            "de": "Bummel am Yachthafen, Besuch des archäologischen Parks Puig de Na Morisca oder einfach Strandzeit. Abends: Essen auf unserer Terrasse, bevor es zurück nach Palma geht."
+            "de": "Bummel am Yachthafen, Besuch des archäologischen Parks Puig de Na Morisca oder einfach Strandzeit. Abends: Essen auf unserer Terrasse, bevor es zurück nach Palma geht.",
+            "es": "Paseo por el puerto deportivo, visita al parque arqueológico Puig de Na Morisca o simplemente playa. Por la noche: cena en nuestra terraza antes de volver a Palma.",
+            "fr": "Balade au port de plaisance, visite du parc archéologique Puig de Na Morisca ou détente à la plage. Le soir : dîner sur notre terrasse avant de rentrer à Palma.",
+            "sv": "Promenera i småbåtshamnen, besök den arkeologiska parken Puig de Na Morisca eller koppla av på stranden. På kvällen: middag på vår terrass innan det bär tillbaka till Palma.",
+            "it": "Passeggiata al porto turistico, visita al parco archeologico Puig de Na Morisca o relax in spiaggia. La sera: cena sulla nostra terrazza prima di tornare a Palma.",
+            "el": "Βόλτα στη μαρίνα, επίσκεψη στο αρχαιολογικό πάρκο Puig de Na Morisca ή χαλάρωση στην παραλία. Το βράδυ: δείπνο στη βεράντα μας πριν επιστρέψετε στην Πάλμα."
           }
         }
       ],
@@ -654,21 +1264,41 @@
         {
           "q": {
             "en": "How long does it take from Palma to Santa Ponsa?",
-            "de": "Wie lange fährt man von Palma nach Santa Ponsa?"
+            "de": "Wie lange fährt man von Palma nach Santa Ponsa?",
+            "es": "¿Cuánto se tarda de Palma a Santa Ponsa?",
+            "fr": "Combien de temps faut-il de Palma à Santa Ponsa ?",
+            "sv": "Hur lång tid tar det från Palma till Santa Ponsa?",
+            "it": "Quanto ci vuole da Palma a Santa Ponsa?",
+            "el": "Πόση ώρα είναι από την Πάλμα ως τη Santa Ponsa;"
           },
           "a": {
             "en": "By car about 20 minutes via the Ma-1 motorway; by bus usually 30 to 45 minutes, depending on the line.",
-            "de": "Mit dem Auto etwa 20 Minuten über die Autobahn Ma-1, mit dem Bus meist 30 bis 45 Minuten, je nach Linie."
+            "de": "Mit dem Auto etwa 20 Minuten über die Autobahn Ma-1, mit dem Bus meist 30 bis 45 Minuten, je nach Linie.",
+            "es": "En coche unos 20 minutos por la autopista Ma-1; en autobús normalmente entre 30 y 45 minutos, según la línea.",
+            "fr": "Environ 20 minutes en voiture par l'autoroute Ma-1 ; en bus, généralement 30 à 45 minutes selon la ligne.",
+            "sv": "Med bil cirka 20 minuter via motorvägen Ma-1; med buss oftast 30 till 45 minuter beroende på linje.",
+            "it": "In auto circa 20 minuti sull'autostrada Ma-1; in autobus di solito 30–45 minuti, a seconda della linea.",
+            "el": "Με αυτοκίνητο περίπου 20 λεπτά από τον αυτοκινητόδρομο Ma-1· με λεωφορείο συνήθως 30 έως 45 λεπτά, ανάλογα με τη γραμμή."
           }
         },
         {
           "q": {
             "en": "Is Santa Ponsa worth a day trip?",
-            "de": "Lohnt sich ein Tagesausflug nach Santa Ponsa?"
+            "de": "Lohnt sich ein Tagesausflug nach Santa Ponsa?",
+            "es": "¿Merece la pena una excursión a Santa Ponsa?",
+            "fr": "Santa Ponsa vaut-elle une excursion ?",
+            "sv": "Är Santa Ponsa värt en dagsutflykt?",
+            "it": "Vale la pena fare una gita a Santa Ponsa?",
+            "el": "Αξίζει μια ημερήσια εκδρομή στη Santa Ponsa;"
           },
           "a": {
             "en": "Yes – beach, history, marina, nature and good food are all within walking distance.",
-            "de": "Ja – Strand, Geschichte, Hafen, Natur und gutes Essen liegen nah beieinander."
+            "de": "Ja – Strand, Geschichte, Hafen, Natur und gutes Essen liegen nah beieinander.",
+            "es": "Sí: playa, historia, puerto, naturaleza y buena comida, todo a poca distancia.",
+            "fr": "Oui : plage, histoire, port, nature et bonne cuisine, tout est à proximité.",
+            "sv": "Ja – strand, historia, hamn, natur och god mat ligger nära varandra.",
+            "it": "Sì: spiaggia, storia, porto, natura e buona cucina, tutto a breve distanza.",
+            "el": "Ναι – παραλία, ιστορία, μαρίνα, φύση και καλό φαγητό, όλα σε μικρή απόσταση."
           }
         }
       ]
@@ -689,11 +1319,21 @@
       "imageVis": true,
       "title": {
         "en": "Discover Santa Ponsa: beaches, cafés & where to eat",
-        "de": "Santa Ponsa entdecken: Strände, Cafés & wo man gut isst"
+        "de": "Santa Ponsa entdecken: Strände, Cafés & wo man gut isst",
+        "es": "Descubra Santa Ponsa: playas, cafés y dónde comer",
+        "fr": "Découvrir Santa Ponsa : plages, cafés & où manger",
+        "sv": "Upptäck Santa Ponsa: stränder, kaféer & var man äter gott",
+        "it": "Scoprire Santa Ponsa: spiagge, caffè e dove mangiare",
+        "el": "Ανακαλύψτε τη Santa Ponsa: παραλίες, καφέ & πού να φάτε"
       },
       "card": {
         "en": "Beaches, marina, cafés – and where to eat well.",
-        "de": "Strände, Hafen, Cafés – und wo man gut isst."
+        "de": "Strände, Hafen, Cafés – und wo man gut isst.",
+        "es": "Playas, puerto, cafés y dónde comer bien.",
+        "fr": "Plages, port, cafés, et où bien manger.",
+        "sv": "Stränder, hamn, kaféer – och var man äter gott.",
+        "it": "Spiagge, porto, caffè e dove mangiare bene.",
+        "el": "Παραλίες, μαρίνα, καφέ – και πού να φάτε καλά."
       },
       "seo": {
         "en": {
@@ -703,41 +1343,96 @@
         "de": {
           "title": "Santa Ponsa – Strände, Cafés & wo man gut isst | KALIMERA",
           "description": "Santa Ponsa (Santa Ponça) in Calvià, Mallorca: Strände, die Malgrats-Inseln, Golf, Yachthafen, Cafés und wo man griechisch isst."
+        },
+        "es": {
+          "title": "Guía de Santa Ponsa – playas, cafés y dónde comer | KALIMERA",
+          "description": "Santa Ponsa (Santa Ponça) en Calvià, Mallorca: playas, las islas Malgrats, golf, puerto, cafés y dónde comer comida griega."
+        },
+        "fr": {
+          "title": "Guide de Santa Ponsa – plages, cafés & où manger | KALIMERA",
+          "description": "Santa Ponsa (Santa Ponça) à Calvià, Majorque : plages, îles Malgrats, golf, port, cafés et où manger grec."
+        },
+        "sv": {
+          "title": "Guide till Santa Ponsa – stränder, kaféer & mat | KALIMERA",
+          "description": "Santa Ponsa (Santa Ponça) i Calvià, Mallorca: stränder, Malgrats-öarna, golf, hamn, kaféer och var man äter grekiskt."
+        },
+        "it": {
+          "title": "Guida di Santa Ponsa – spiagge, caffè e dove mangiare | KALIMERA",
+          "description": "Santa Ponsa (Santa Ponça) a Calvià, Maiorca: spiagge, isole Malgrats, golf, porto, caffè e dove mangiare greco."
+        },
+        "el": {
+          "title": "Οδηγός Santa Ponsa – παραλίες, καφέ & φαγητό | KALIMERA",
+          "description": "Santa Ponsa (Santa Ponça) στο Calvià, Μαγιόρκα: παραλίες, νησάκια Malgrats, γκολφ, μαρίνα, καφέ και πού να φάτε ελληνικά."
         }
       },
       "lead": {
         "en": "Santa Ponsa (Catalan: Santa Ponça) is one of the best-known places on Mallorca's south-west coast – with a wide bay, turquoise water, green hills and a lively promenade.",
-        "de": "Santa Ponsa (katalanisch: Santa Ponça) gehört zu den bekanntesten Orten an Mallorcas Südwestküste – mit weiter Bucht, türkisfarbenem Wasser, grünen Hügeln und lebhafter Promenade."
+        "de": "Santa Ponsa (katalanisch: Santa Ponça) gehört zu den bekanntesten Orten an Mallorcas Südwestküste – mit weiter Bucht, türkisfarbenem Wasser, grünen Hügeln und lebhafter Promenade.",
+        "es": "Santa Ponsa (en catalán: Santa Ponça) es uno de los lugares más conocidos de la costa suroeste de Mallorca, con una amplia bahía, agua turquesa, colinas verdes y un animado paseo.",
+        "fr": "Santa Ponsa (en catalan : Santa Ponça) est l'un des lieux les plus connus de la côte sud-ouest de Majorque, avec une large baie, une eau turquoise, des collines verdoyantes et une promenade animée.",
+        "sv": "Santa Ponsa (katalanska: Santa Ponça) är en av de mest kända orterna på Mallorcas sydvästkust – med en bred bukt, turkost vatten, gröna kullar och en livlig strandpromenad.",
+        "it": "Santa Ponsa (in catalano: Santa Ponça) è una delle località più conosciute della costa sud-occidentale di Maiorca, con un'ampia baia, acqua turchese, colline verdi e un vivace lungomare.",
+        "el": "Η Santa Ponsa (καταλανικά: Santa Ponça) είναι ένα από τα πιο γνωστά μέρη της νοτιοδυτικής ακτής της Μαγιόρκας – με μεγάλο κόλπο, τιρκουάζ νερά, πράσινους λόφους και ζωντανό παραλιακό δρόμο."
       },
       "sections": [
         {
           "h": {
             "en": "Beaches",
-            "de": "Strände"
+            "de": "Strände",
+            "es": "Playas",
+            "fr": "Plages",
+            "sv": "Stränder",
+            "it": "Spiagge",
+            "el": "Παραλίες"
           },
           "p": {
             "en": "The main beach of Santa Ponsa is one of the most beautiful on the island: fine sand, shallow water and ideal for families. Smaller coves nearby invite you to snorkel, and offshore lie the small Malgrats islands.",
-            "de": "Der Hauptstrand von Santa Ponsa gehört zu den schönsten der Insel: feiner Sand, flaches Wasser, ideal für Familien. Kleinere Buchten in der Nähe laden zum Schnorcheln ein, vor der Küste liegen die kleinen Malgrats-Inseln."
+            "de": "Der Hauptstrand von Santa Ponsa gehört zu den schönsten der Insel: feiner Sand, flaches Wasser, ideal für Familien. Kleinere Buchten in der Nähe laden zum Schnorcheln ein, vor der Küste liegen die kleinen Malgrats-Inseln.",
+            "es": "La playa principal de Santa Ponsa es una de las más bonitas de la isla: arena fina, agua poco profunda e ideal para familias. Pequeñas calas cercanas invitan a hacer snorkel, y frente a la costa se encuentran las pequeñas islas Malgrats.",
+            "fr": "La plage principale de Santa Ponsa est l'une des plus belles de l'île : sable fin, eau peu profonde, idéale pour les familles. De petites criques voisines invitent au snorkeling, et au large se trouvent les petites îles Malgrats.",
+            "sv": "Santa Ponsas huvudstrand är en av öns vackraste: fin sand, grunt vatten och perfekt för familjer. Mindre vikar i närheten lockar till snorkling, och utanför kusten ligger de små Malgrats-öarna.",
+            "it": "La spiaggia principale di Santa Ponsa è una delle più belle dell'isola: sabbia fine, acqua bassa e ideale per le famiglie. Piccole calette vicine invitano allo snorkeling e al largo si trovano le piccole isole Malgrats.",
+            "el": "Η κεντρική παραλία της Santa Ponsa είναι από τις ωραιότερες του νησιού: ψιλή άμμος, ρηχά νερά, ιδανική για οικογένειες. Μικρότεροι όρμοι κοντά προσκαλούν για snorkeling, ενώ ανοιχτά βρίσκονται τα νησάκια Malgrats."
           }
         },
         {
           "h": {
             "en": "Sights & activities",
-            "de": "Sehenswertes & Aktivitäten"
+            "de": "Sehenswertes & Aktivitäten",
+            "es": "Qué ver y hacer",
+            "fr": "À voir & à faire",
+            "sv": "Sevärdheter & aktiviteter",
+            "it": "Cosa vedere e fare",
+            "el": "Αξιοθέατα & δραστηριότητες"
           },
           "p": {
             "en": "The Creu de la Conquesta, the archaeological park Puig de Na Morisca, the marina, golf courses and hiking trails in the hills around the bay.",
-            "de": "Die Creu de la Conquesta, der archäologische Park Puig de Na Morisca, der Yachthafen, Golfplätze und Wanderwege in den Hügeln rund um die Bucht."
+            "de": "Die Creu de la Conquesta, der archäologische Park Puig de Na Morisca, der Yachthafen, Golfplätze und Wanderwege in den Hügeln rund um die Bucht.",
+            "es": "La Creu de la Conquesta, el parque arqueológico Puig de Na Morisca, el puerto deportivo, campos de golf y rutas de senderismo por las colinas que rodean la bahía.",
+            "fr": "La Creu de la Conquesta, le parc archéologique Puig de Na Morisca, le port de plaisance, des parcours de golf et des sentiers de randonnée dans les collines autour de la baie.",
+            "sv": "Creu de la Conquesta, den arkeologiska parken Puig de Na Morisca, småbåtshamnen, golfbanor och vandringsleder i kullarna runt bukten.",
+            "it": "La Creu de la Conquesta, il parco archeologico Puig de Na Morisca, il porto turistico, campi da golf e sentieri escursionistici sulle colline intorno alla baia.",
+            "el": "Ο Creu de la Conquesta, το αρχαιολογικό πάρκο Puig de Na Morisca, η μαρίνα, γήπεδα γκολφ και μονοπάτια πεζοπορίας στους λόφους γύρω από τον κόλπο."
           }
         },
         {
           "h": {
             "en": "Cafés & where to eat",
-            "de": "Cafés & wo man gut isst"
+            "de": "Cafés & wo man gut isst",
+            "es": "Cafés y dónde comer",
+            "fr": "Cafés & où manger",
+            "sv": "Kaféer & var man äter",
+            "it": "Caffè e dove mangiare",
+            "el": "Καφέ & πού να φάτε"
           },
           "p": {
             "en": "Along the beach and in the centre you will find cafés, bars and restaurants from Mallorcan to international. For Greek soul and Mediterranean cuisine – with grill, mezedes and a terrace – visit us at KALIMERA.",
-            "de": "Am Strand und im Zentrum finden Sie Cafés, Bars und Restaurants von mallorquinisch bis international. Für griechische Seele und mediterrane Küche – mit Grill, Mezedes und Terrasse – besuchen Sie uns im KALIMERA."
+            "de": "Am Strand und im Zentrum finden Sie Cafés, Bars und Restaurants von mallorquinisch bis international. Für griechische Seele und mediterrane Küche – mit Grill, Mezedes und Terrasse – besuchen Sie uns im KALIMERA.",
+            "es": "Junto a la playa y en el centro encontrará cafés, bares y restaurantes, de cocina mallorquina a internacional. Para alma griega y cocina mediterránea, con parrilla, mezedes y terraza, visítenos en KALIMERA.",
+            "fr": "Le long de la plage et dans le centre, vous trouverez cafés, bars et restaurants, de la cuisine majorquine à l'internationale. Pour l'âme grecque et la cuisine méditerranéenne, avec grill, mezedes et terrasse, rendez-nous visite chez KALIMERA.",
+            "sv": "Längs stranden och i centrum finns kaféer, barer och restauranger från mallorkinskt till internationellt. För grekisk själ och medelhavskök – med grill, mezedes och terrass – besök oss på KALIMERA.",
+            "it": "Lungo la spiaggia e in centro trovi caffè, bar e ristoranti, dalla cucina maiorchina a quella internazionale. Per anima greca e cucina mediterranea, con griglia, mezedes e terrazza, vieni a trovarci da KALIMERA.",
+            "el": "Κατά μήκος της παραλίας και στο κέντρο θα βρείτε καφέ, μπαρ και εστιατόρια, από μαγιορκίνικη ως διεθνή κουζίνα. Για ελληνική ψυχή και μεσογειακή κουζίνα – με ψητά, μεζέδες και βεράντα – ελάτε στο KALIMERA."
           }
         }
       ],
@@ -745,21 +1440,41 @@
         {
           "q": {
             "en": "Santa Ponsa or Santa Ponça?",
-            "de": "Santa Ponsa oder Santa Ponça?"
+            "de": "Santa Ponsa oder Santa Ponça?",
+            "es": "¿Santa Ponsa o Santa Ponça?",
+            "fr": "Santa Ponsa ou Santa Ponça ?",
+            "sv": "Santa Ponsa eller Santa Ponça?",
+            "it": "Santa Ponsa o Santa Ponça?",
+            "el": "Santa Ponsa ή Santa Ponça;"
           },
           "a": {
             "en": "Both are correct: Santa Ponça is the official Catalan name, Santa Ponsa the common Spanish spelling.",
-            "de": "Beides ist richtig: Santa Ponça ist der offizielle katalanische Name, Santa Ponsa die verbreitete spanische Schreibweise."
+            "de": "Beides ist richtig: Santa Ponça ist der offizielle katalanische Name, Santa Ponsa die verbreitete spanische Schreibweise.",
+            "es": "Ambas son correctas: Santa Ponça es el nombre oficial en catalán y Santa Ponsa la grafía castellana habitual.",
+            "fr": "Les deux sont corrects : Santa Ponça est le nom officiel catalan, Santa Ponsa l'orthographe espagnole courante.",
+            "sv": "Båda är rätt: Santa Ponça är det officiella katalanska namnet, Santa Ponsa den vanliga spanska stavningen.",
+            "it": "Sono corretti entrambi: Santa Ponça è il nome ufficiale catalano, Santa Ponsa la grafia spagnola diffusa.",
+            "el": "Και τα δύο είναι σωστά: Santa Ponça είναι η επίσημη καταλανική ονομασία και Santa Ponsa η συνηθισμένη ισπανική γραφή."
           }
         },
         {
           "q": {
             "en": "Is Santa Ponsa suitable for families?",
-            "de": "Ist Santa Ponsa für Familien geeignet?"
+            "de": "Ist Santa Ponsa für Familien geeignet?",
+            "es": "¿Es Santa Ponsa adecuada para familias?",
+            "fr": "Santa Ponsa convient-elle aux familles ?",
+            "sv": "Passar Santa Ponsa för familjer?",
+            "it": "Santa Ponsa è adatta alle famiglie?",
+            "el": "Είναι η Santa Ponsa κατάλληλη για οικογένειες;"
           },
           "a": {
             "en": "Yes – the shallow beach, the promenade and many restaurants make it popular with families.",
-            "de": "Ja – der flache Strand, die Promenade und viele Restaurants machen den Ort bei Familien beliebt."
+            "de": "Ja – der flache Strand, die Promenade und viele Restaurants machen den Ort bei Familien beliebt.",
+            "es": "Sí: la playa poco profunda, el paseo y los numerosos restaurantes la hacen muy popular entre las familias.",
+            "fr": "Oui : la plage peu profonde, la promenade et les nombreux restaurants la rendent très appréciée des familles.",
+            "sv": "Ja – den grunda stranden, promenaden och de många restaurangerna gör orten populär bland familjer.",
+            "it": "Sì: la spiaggia con acqua bassa, il lungomare e i numerosi ristoranti la rendono molto amata dalle famiglie.",
+            "el": "Ναι – η ρηχή παραλία, ο παραλιακός δρόμος και τα πολλά εστιατόρια την κάνουν αγαπημένη των οικογενειών."
           }
         }
       ]
@@ -780,11 +1495,21 @@
       "imageVis": true,
       "title": {
         "en": "Getting here: car, bus & airport",
-        "de": "Anreise: Auto, Bus & Flughafen"
+        "de": "Anreise: Auto, Bus & Flughafen",
+        "es": "Cómo llegar: coche, autobús y aeropuerto",
+        "fr": "Accès : voiture, bus & aéroport",
+        "sv": "Hitta hit: bil, buss & flygplats",
+        "it": "Come arrivare: auto, autobus e aeroporto",
+        "el": "Πρόσβαση: αυτοκίνητο, λεωφορείο & αεροδρόμιο"
       },
       "card": {
         "en": "From Palma by car or bus – and onwards.",
-        "de": "Von Palma mit Auto oder Bus – und weiter."
+        "de": "Von Palma mit Auto oder Bus – und weiter.",
+        "es": "Desde Palma en coche o autobús, y más allá.",
+        "fr": "Depuis Palma en voiture ou en bus, et au-delà.",
+        "sv": "Från Palma med bil eller buss – och vidare.",
+        "it": "Da Palma in auto o in autobus, e oltre.",
+        "el": "Από την Πάλμα με αυτοκίνητο ή λεωφορείο – και παραπέρα."
       },
       "seo": {
         "en": {
@@ -794,51 +1519,116 @@
         "de": {
           "title": "Von Palma nach Santa Ponsa mit Auto oder Bus | KALIMERA",
           "description": "So kommen Sie von Palma oder vom Flughafen nach Santa Ponsa: mit dem Auto über die Ma-1, mit dem TIB-Bus oder Taxi – und wohin es weitergeht."
+        },
+        "es": {
+          "title": "De Palma a Santa Ponsa en coche o autobús | KALIMERA",
+          "description": "Cómo llegar de Palma o del aeropuerto a Santa Ponsa: en coche por la Ma-1, en autobús TIB o en taxi, y adónde ir después."
+        },
+        "fr": {
+          "title": "De Palma à Santa Ponsa en voiture ou en bus | KALIMERA",
+          "description": "Comment aller de Palma ou de l'aéroport à Santa Ponsa : en voiture par la Ma-1, en bus TIB ou en taxi, et où aller ensuite."
+        },
+        "sv": {
+          "title": "Från Palma till Santa Ponsa med bil eller buss | KALIMERA",
+          "description": "Så tar du dig från Palma eller flygplatsen till Santa Ponsa: med bil via Ma-1, med TIB-buss eller taxi – och vart du kan åka sedan."
+        },
+        "it": {
+          "title": "Da Palma a Santa Ponsa in auto o in autobus | KALIMERA",
+          "description": "Come arrivare da Palma o dall'aeroporto a Santa Ponsa: in auto sulla Ma-1, con l'autobus TIB o in taxi, e dove andare dopo."
+        },
+        "el": {
+          "title": "Από την Πάλμα στη Santa Ponsa με αυτοκίνητο ή λεωφορείο | KALIMERA",
+          "description": "Πώς να πάτε από την Πάλμα ή το αεροδρόμιο στη Santa Ponsa: με αυτοκίνητο από τον Ma-1, με λεωφορείο TIB ή ταξί – και πού να πάτε μετά."
         }
       },
       "lead": {
         "en": "KALIMERA is located in Santa Ponsa, Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià). This is how you get here:",
-        "de": "Das KALIMERA liegt in Santa Ponsa, Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià). So kommen Sie zu uns:"
+        "de": "Das KALIMERA liegt in Santa Ponsa, Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià). So kommen Sie zu uns:",
+        "es": "KALIMERA se encuentra en Santa Ponsa, Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià). Así se llega:",
+        "fr": "KALIMERA se trouve à Santa Ponsa, Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià). Pour venir :",
+        "sv": "KALIMERA ligger i Santa Ponsa, Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià). Så hittar du hit:",
+        "it": "KALIMERA si trova a Santa Ponsa, Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià). Ecco come arrivare:",
+        "el": "Το KALIMERA βρίσκεται στη Santa Ponsa, Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià). Έτσι θα έρθετε:"
       },
       "sections": [
         {
           "h": {
             "en": "By car",
-            "de": "Mit dem Auto"
+            "de": "Mit dem Auto",
+            "es": "En coche",
+            "fr": "En voiture",
+            "sv": "Med bil",
+            "it": "In auto",
+            "el": "Με αυτοκίνητο"
           },
           "p": {
             "en": "From Palma take the Ma-1 motorway west towards Andratx and leave at the Santa Ponsa exit – about 20 kilometres or 20 minutes. From Palma airport it is about 30 to 35 minutes via the Ma-19/Ma-20 and Ma-1. Plenty of free parking is available 50 to 100 metres from the restaurant.",
-            "de": "Von Palma auf der Autobahn Ma-1 Richtung Westen (Andratx) bis zur Ausfahrt Santa Ponsa – etwa 20 Kilometer bzw. 20 Minuten. Vom Flughafen Palma sind es über Ma-19/Ma-20 und Ma-1 etwa 30 bis 35 Minuten. Kostenlose Parkplätze gibt es reichlich, nur 50 bis 100 Meter vom Restaurant entfernt."
+            "de": "Von Palma auf der Autobahn Ma-1 Richtung Westen (Andratx) bis zur Ausfahrt Santa Ponsa – etwa 20 Kilometer bzw. 20 Minuten. Vom Flughafen Palma sind es über Ma-19/Ma-20 und Ma-1 etwa 30 bis 35 Minuten. Kostenlose Parkplätze gibt es reichlich, nur 50 bis 100 Meter vom Restaurant entfernt.",
+            "es": "Desde Palma tome la autopista Ma-1 hacia el oeste (Andratx) hasta la salida de Santa Ponsa: unos 20 kilómetros o 20 minutos. Desde el aeropuerto de Palma son unos 30–35 minutos por la Ma-19/Ma-20 y la Ma-1. A 50–100 metros del restaurante hay numerosas plazas de aparcamiento gratuitas.",
+            "fr": "Depuis Palma, prenez l'autoroute Ma-1 vers l'ouest (Andratx) jusqu'à la sortie Santa Ponsa : environ 20 kilomètres ou 20 minutes. Depuis l'aéroport de Palma, comptez 30 à 35 minutes par la Ma-19/Ma-20 et la Ma-1. De nombreuses places de stationnement gratuites se trouvent à 50–100 mètres du restaurant.",
+            "sv": "Från Palma tar du motorvägen Ma-1 västerut mot Andratx till avfarten Santa Ponsa – cirka 20 kilometer eller 20 minuter. Från Palmas flygplats tar det cirka 30–35 minuter via Ma-19/Ma-20 och Ma-1. Gott om gratis parkering finns 50 till 100 meter från restaurangen.",
+            "it": "Da Palma prendi l'autostrada Ma-1 verso ovest (Andratx) fino all'uscita Santa Ponsa: circa 20 chilometri o 20 minuti. Dall'aeroporto di Palma servono circa 30–35 minuti via Ma-19/Ma-20 e Ma-1. A 50–100 metri dal ristorante ci sono numerosi parcheggi gratuiti.",
+            "el": "Από την Πάλμα πάρτε τον αυτοκινητόδρομο Ma-1 προς τα δυτικά (Andratx) ως την έξοδο Santa Ponsa – περίπου 20 χιλιόμετρα ή 20 λεπτά. Από το αεροδρόμιο της Πάλμας είναι περίπου 30–35 λεπτά μέσω Ma-19/Ma-20 και Ma-1. Πολλές δωρεάν θέσεις στάθμευσης υπάρχουν 50 έως 100 μέτρα από το εστιατόριο."
           }
         },
         {
           "h": {
             "en": "By bus",
-            "de": "Mit dem Bus"
+            "de": "Mit dem Bus",
+            "es": "En autobús",
+            "fr": "En bus",
+            "sv": "Med buss",
+            "it": "In autobus",
+            "el": "Με λεωφορείο"
           },
           "p": {
             "en": "The TIB public buses connect Palma (Estació Intermodal at Plaça d'Espanya) with Santa Ponsa several times an hour in high season; the journey takes about 30 to 45 minutes. Current lines and timetables: tib.org.",
-            "de": "Die öffentlichen TIB-Busse verbinden Palma (Estació Intermodal an der Plaça d'Espanya) in der Hauptsaison mehrmals pro Stunde mit Santa Ponsa; die Fahrt dauert etwa 30 bis 45 Minuten. Aktuelle Linien und Fahrpläne: tib.org."
+            "de": "Die öffentlichen TIB-Busse verbinden Palma (Estació Intermodal an der Plaça d'Espanya) in der Hauptsaison mehrmals pro Stunde mit Santa Ponsa; die Fahrt dauert etwa 30 bis 45 Minuten. Aktuelle Linien und Fahrpläne: tib.org.",
+            "es": "Los autobuses públicos TIB conectan Palma (Estació Intermodal, Plaça d'Espanya) con Santa Ponsa varias veces por hora en temporada alta; el trayecto dura unos 30–45 minutos. Líneas y horarios actuales: tib.org.",
+            "fr": "Les bus publics TIB relient Palma (Estació Intermodal, Plaça d'Espanya) à Santa Ponsa plusieurs fois par heure en haute saison ; le trajet dure environ 30 à 45 minutes. Lignes et horaires actuels : tib.org.",
+            "sv": "De allmänna TIB-bussarna förbinder Palma (Estació Intermodal vid Plaça d'Espanya) med Santa Ponsa flera gånger i timmen under högsäsong; resan tar cirka 30–45 minuter. Aktuella linjer och tidtabeller: tib.org.",
+            "it": "Gli autobus pubblici TIB collegano Palma (Estació Intermodal, Plaça d'Espanya) con Santa Ponsa più volte all'ora in alta stagione; il viaggio dura circa 30–45 minuti. Linee e orari aggiornati: tib.org.",
+            "el": "Τα δημόσια λεωφορεία TIB συνδέουν την Πάλμα (Estació Intermodal, Plaça d'Espanya) με τη Santa Ponsa αρκετές φορές την ώρα την υψηλή περίοδο· η διαδρομή διαρκεί περίπου 30–45 λεπτά. Τρέχουσες γραμμές και δρομολόγια: tib.org."
           }
         },
         {
           "h": {
             "en": "By taxi",
-            "de": "Mit dem Taxi"
+            "de": "Mit dem Taxi",
+            "es": "En taxi",
+            "fr": "En taxi",
+            "sv": "Med taxi",
+            "it": "In taxi",
+            "el": "Με ταξί"
           },
           "p": {
             "en": "Taxis are available in Palma and at the airport. The ride to Santa Ponsa takes about 20 to 30 minutes.",
-            "de": "Taxis gibt es in Palma und am Flughafen. Die Fahrt nach Santa Ponsa dauert etwa 20 bis 30 Minuten."
+            "de": "Taxis gibt es in Palma und am Flughafen. Die Fahrt nach Santa Ponsa dauert etwa 20 bis 30 Minuten.",
+            "es": "Hay taxis en Palma y en el aeropuerto. El trayecto a Santa Ponsa dura unos 20–30 minutos.",
+            "fr": "Des taxis sont disponibles à Palma et à l'aéroport. Le trajet jusqu'à Santa Ponsa dure environ 20 à 30 minutes.",
+            "sv": "Taxi finns i Palma och på flygplatsen. Resan till Santa Ponsa tar cirka 20–30 minuter.",
+            "it": "I taxi sono disponibili a Palma e all'aeroporto. Il tragitto fino a Santa Ponsa dura circa 20–30 minuti.",
+            "el": "Ταξί υπάρχουν στην Πάλμα και στο αεροδρόμιο. Η διαδρομή ως τη Santa Ponsa διαρκεί περίπου 20–30 λεπτά."
           }
         },
         {
           "h": {
             "en": "Where to go next",
-            "de": "Wohin es weitergeht"
+            "de": "Wohin es weitergeht",
+            "es": "Adónde ir después",
+            "fr": "Où aller ensuite",
+            "sv": "Vart du kan åka sedan",
+            "it": "Dove andare dopo",
+            "el": "Πού να πάτε μετά"
           },
           "p": {
             "en": "From Santa Ponsa it is easy to continue to Peguera, Camp de Mar, Port d'Andratx and Sant Elm with a view of the island of Sa Dragonera – or into the Serra de Tramuntana mountains.",
-            "de": "Von Santa Ponsa geht es leicht weiter nach Peguera, Camp de Mar, Port d'Andratx und Sant Elm mit Blick auf die Insel Sa Dragonera – oder in die Berge der Serra de Tramuntana."
+            "de": "Von Santa Ponsa geht es leicht weiter nach Peguera, Camp de Mar, Port d'Andratx und Sant Elm mit Blick auf die Insel Sa Dragonera – oder in die Berge der Serra de Tramuntana.",
+            "es": "Desde Santa Ponsa es fácil seguir hacia Peguera, Camp de Mar, Port d'Andratx y Sant Elm, con vistas a la isla de Sa Dragonera, o adentrarse en la Serra de Tramuntana.",
+            "fr": "Depuis Santa Ponsa, il est facile de continuer vers Peguera, Camp de Mar, Port d'Andratx et Sant Elm avec vue sur l'île de Sa Dragonera, ou de partir dans la Serra de Tramuntana.",
+            "sv": "Från Santa Ponsa är det lätt att fortsätta till Peguera, Camp de Mar, Port d'Andratx och Sant Elm med utsikt över ön Sa Dragonera – eller upp i bergen Serra de Tramuntana.",
+            "it": "Da Santa Ponsa è facile proseguire verso Peguera, Camp de Mar, Port d'Andratx e Sant Elm con vista sull'isola di Sa Dragonera, oppure verso i monti della Serra de Tramuntana.",
+            "el": "Από τη Santa Ponsa είναι εύκολο να συνεχίσετε προς Peguera, Camp de Mar, Port d'Andratx και Sant Elm με θέα στο νησί Sa Dragonera – ή προς τα βουνά της Serra de Tramuntana."
           }
         }
       ],
@@ -846,21 +1636,41 @@
         {
           "q": {
             "en": "Can I get from Palma to Santa Ponsa by bus?",
-            "de": "Kann man mit dem Bus von Palma nach Santa Ponsa fahren?"
+            "de": "Kann man mit dem Bus von Palma nach Santa Ponsa fahren?",
+            "es": "¿Se puede ir de Palma a Santa Ponsa en autobús?",
+            "fr": "Peut-on aller de Palma à Santa Ponsa en bus ?",
+            "sv": "Kan man åka buss från Palma till Santa Ponsa?",
+            "it": "Si può andare da Palma a Santa Ponsa in autobus?",
+            "el": "Μπορώ να πάω από την Πάλμα στη Santa Ponsa με λεωφορείο;"
           },
           "a": {
             "en": "Yes, TIB buses run regularly from Palma's Estació Intermodal. Check tib.org for current timetables.",
-            "de": "Ja, TIB-Busse fahren regelmäßig ab der Estació Intermodal in Palma. Aktuelle Fahrpläne finden Sie auf tib.org."
+            "de": "Ja, TIB-Busse fahren regelmäßig ab der Estació Intermodal in Palma. Aktuelle Fahrpläne finden Sie auf tib.org.",
+            "es": "Sí, los autobuses TIB salen con regularidad de la Estació Intermodal de Palma. Consulte los horarios en tib.org.",
+            "fr": "Oui, les bus TIB partent régulièrement de l'Estació Intermodal de Palma. Horaires actuels sur tib.org.",
+            "sv": "Ja, TIB-bussar går regelbundet från Estació Intermodal i Palma. Aktuella tidtabeller finns på tib.org.",
+            "it": "Sì, gli autobus TIB partono regolarmente dall'Estació Intermodal di Palma. Orari aggiornati su tib.org.",
+            "el": "Ναι, λεωφορεία TIB αναχωρούν τακτικά από την Estació Intermodal της Πάλμας. Τα τρέχοντα δρομολόγια θα βρείτε στο tib.org."
           }
         },
         {
           "q": {
             "en": "Is there parking near the restaurant?",
-            "de": "Gibt es Parkplätze in der Nähe?"
+            "de": "Gibt es Parkplätze in der Nähe?",
+            "es": "¿Hay aparcamiento cerca del restaurante?",
+            "fr": "Y a-t-il un parking près du restaurant ?",
+            "sv": "Finns det parkering nära restaurangen?",
+            "it": "C'è parcheggio vicino al ristorante?",
+            "el": "Υπάρχει στάθμευση κοντά στο εστιατόριο;"
           },
           "a": {
             "en": "Yes – there are plenty of free parking spaces just 50 to 100 metres from the restaurant.",
-            "de": "Ja – nur 50 bis 100 Meter vom Restaurant entfernt gibt es zahlreiche kostenlose Parkplätze."
+            "de": "Ja – nur 50 bis 100 Meter vom Restaurant entfernt gibt es zahlreiche kostenlose Parkplätze.",
+            "es": "Sí, a solo 50–100 metros del restaurante hay numerosas plazas de aparcamiento gratuitas.",
+            "fr": "Oui, de nombreuses places de stationnement gratuites se trouvent à seulement 50 à 100 mètres du restaurant.",
+            "sv": "Ja – bara 50 till 100 meter från restaurangen finns gott om gratis parkeringsplatser.",
+            "it": "Sì, a soli 50–100 metri dal ristorante ci sono numerosi parcheggi gratuiti.",
+            "el": "Ναι – μόλις 50 έως 100 μέτρα από το εστιατόριο υπάρχουν πολλές δωρεάν θέσεις στάθμευσης."
           }
         }
       ],
@@ -882,11 +1692,21 @@
       "imageVis": true,
       "title": {
         "en": "Calvià & the south-west of Mallorca",
-        "de": "Calvià & der Südwesten Mallorcas"
+        "de": "Calvià & der Südwesten Mallorcas",
+        "es": "Calvià y el suroeste de Mallorca",
+        "fr": "Calvià & le sud-ouest de Majorque",
+        "sv": "Calvià & sydvästra Mallorca",
+        "it": "Calvià e il sud-ovest di Maiorca",
+        "el": "Calvià & η νοτιοδυτική Μαγιόρκα"
       },
       "card": {
         "en": "Villages, coves and mountains around Santa Ponsa.",
-        "de": "Dörfer, Buchten und Berge rund um Santa Ponsa."
+        "de": "Dörfer, Buchten und Berge rund um Santa Ponsa.",
+        "es": "Pueblos, calas y montañas alrededor de Santa Ponsa.",
+        "fr": "Villages, criques et montagnes autour de Santa Ponsa.",
+        "sv": "Byar, vikar och berg runt Santa Ponsa.",
+        "it": "Paesi, calette e montagne intorno a Santa Ponsa.",
+        "el": "Χωριά, όρμοι και βουνά γύρω από τη Santa Ponsa."
       },
       "seo": {
         "en": {
@@ -896,41 +1716,96 @@
         "de": {
           "title": "Calvià, Mallorca – Orte, Strände & Tipps | KALIMERA Santa Ponsa",
           "description": "Die Gemeinde Calvià im Südwesten Mallorcas: Santa Ponsa, Peguera, Palmanova, Portals, Calvià Vila und Es Capdellà – Tipps für Entdecker."
+        },
+        "es": {
+          "title": "Calvià, Mallorca – pueblos, playas y consejos | KALIMERA Santa Ponsa",
+          "description": "El municipio de Calvià en el suroeste de Mallorca: Santa Ponsa, Peguera, Palmanova, Portals, Calvià Vila y Es Capdellà, consejos para descubrirlo."
+        },
+        "fr": {
+          "title": "Calvià, Majorque – villages, plages & conseils | KALIMERA Santa Ponsa",
+          "description": "La commune de Calvià dans le sud-ouest de Majorque : Santa Ponsa, Peguera, Palmanova, Portals, Calvià Vila et Es Capdellà, conseils pour la découvrir."
+        },
+        "sv": {
+          "title": "Calvià, Mallorca – byar, stränder & tips | KALIMERA Santa Ponsa",
+          "description": "Kommunen Calvià på sydvästra Mallorca: Santa Ponsa, Peguera, Palmanova, Portals, Calvià Vila och Es Capdellà – tips för upptäckare."
+        },
+        "it": {
+          "title": "Calvià, Maiorca – paesi, spiagge e consigli | KALIMERA Santa Ponsa",
+          "description": "Il comune di Calvià nel sud-ovest di Maiorca: Santa Ponsa, Peguera, Palmanova, Portals, Calvià Vila ed Es Capdellà, consigli per scoprirlo."
+        },
+        "el": {
+          "title": "Calvià, Μαγιόρκα – χωριά, παραλίες & συμβουλές | KALIMERA Santa Ponsa",
+          "description": "Ο δήμος Calvià στη νοτιοδυτική Μαγιόρκα: Santa Ponsa, Peguera, Palmanova, Portals, Calvià Vila και Es Capdellà – συμβουλές για εξερεύνηση."
         }
       },
       "lead": {
         "en": "Santa Ponsa belongs to the municipality of Calvià, which stretches from the bay of Palma to the foothills of the Serra de Tramuntana – with lively coastal towns, quiet coves and traditional inland villages.",
-        "de": "Santa Ponsa gehört zur Gemeinde Calvià, die sich von der Bucht von Palma bis zu den Ausläufern der Serra de Tramuntana erstreckt – mit lebhaften Küstenorten, stillen Buchten und traditionellen Dörfern im Inland."
+        "de": "Santa Ponsa gehört zur Gemeinde Calvià, die sich von der Bucht von Palma bis zu den Ausläufern der Serra de Tramuntana erstreckt – mit lebhaften Küstenorten, stillen Buchten und traditionellen Dörfern im Inland.",
+        "es": "Santa Ponsa pertenece al municipio de Calvià, que se extiende desde la bahía de Palma hasta las estribaciones de la Serra de Tramuntana, con animados pueblos costeros, calas tranquilas y pueblos tradicionales de interior.",
+        "fr": "Santa Ponsa fait partie de la commune de Calvià, qui s'étend de la baie de Palma aux contreforts de la Serra de Tramuntana, avec des stations balnéaires animées, des criques paisibles et des villages traditionnels dans l'arrière-pays.",
+        "sv": "Santa Ponsa tillhör kommunen Calvià, som sträcker sig från Palmabukten till utlöparna av Serra de Tramuntana – med livliga kustorter, lugna vikar och traditionella byar i inlandet.",
+        "it": "Santa Ponsa fa parte del comune di Calvià, che si estende dalla baia di Palma fino ai piedi della Serra de Tramuntana, con vivaci località costiere, calette tranquille e paesi tradizionali nell'entroterra.",
+        "el": "Η Santa Ponsa ανήκει στον δήμο Calvià, που εκτείνεται από τον κόλπο της Πάλμας ως τους πρόποδες της Serra de Tramuntana – με ζωντανά παραθαλάσσια θέρετρα, ήσυχους όρμους και παραδοσιακά χωριά στην ενδοχώρα."
       },
       "sections": [
         {
           "h": {
             "en": "Along the coast",
-            "de": "Entlang der Küste"
+            "de": "Entlang der Küste",
+            "es": "A lo largo de la costa",
+            "fr": "Le long de la côte",
+            "sv": "Längs kusten",
+            "it": "Lungo la costa",
+            "el": "Κατά μήκος της ακτής"
           },
           "p": {
             "en": "Portals Nous with the marina of Puerto Portals, Palmanova, Santa Ponsa, Peguera and Camp de Mar – each with its own beaches and atmosphere.",
-            "de": "Portals Nous mit dem Yachthafen Puerto Portals, Palmanova, Santa Ponsa, Peguera und Camp de Mar – jeder Ort mit eigenen Stränden und eigener Atmosphäre."
+            "de": "Portals Nous mit dem Yachthafen Puerto Portals, Palmanova, Santa Ponsa, Peguera und Camp de Mar – jeder Ort mit eigenen Stränden und eigener Atmosphäre.",
+            "es": "Portals Nous con el puerto de Puerto Portals, Palmanova, Santa Ponsa, Peguera y Camp de Mar, cada uno con sus propias playas y su ambiente.",
+            "fr": "Portals Nous et son port Puerto Portals, Palmanova, Santa Ponsa, Peguera et Camp de Mar, chacun avec ses plages et son ambiance.",
+            "sv": "Portals Nous med hamnen Puerto Portals, Palmanova, Santa Ponsa, Peguera och Camp de Mar – var och en med egna stränder och egen atmosfär.",
+            "it": "Portals Nous con il porto di Puerto Portals, Palmanova, Santa Ponsa, Peguera e Camp de Mar, ognuno con le sue spiagge e la sua atmosfera.",
+            "el": "Portals Nous με τη μαρίνα Puerto Portals, Palmanova, Santa Ponsa, Peguera και Camp de Mar – το καθένα με τις δικές του παραλίες και ατμόσφαιρα."
           }
         },
         {
           "h": {
             "en": "Inland",
-            "de": "Im Inland"
+            "de": "Im Inland",
+            "es": "En el interior",
+            "fr": "Dans l'arrière-pays",
+            "sv": "I inlandet",
+            "it": "Nell'entroterra",
+            "el": "Στην ενδοχώρα"
           },
           "p": {
             "en": "The village of Calvià with its church of Sant Joan Baptista and the small village of Es Capdellà show the quiet, traditional side of the municipality – surrounded by almond and olive trees.",
-            "de": "Das Dorf Calvià mit seiner Kirche Sant Joan Baptista und das kleine Es Capdellà zeigen die ruhige, traditionelle Seite der Gemeinde – umgeben von Mandel- und Olivenbäumen."
+            "de": "Das Dorf Calvià mit seiner Kirche Sant Joan Baptista und das kleine Es Capdellà zeigen die ruhige, traditionelle Seite der Gemeinde – umgeben von Mandel- und Olivenbäumen.",
+            "es": "El pueblo de Calvià con su iglesia de Sant Joan Baptista y el pequeño Es Capdellà muestran la cara tranquila y tradicional del municipio, rodeados de almendros y olivos.",
+            "fr": "Le village de Calvià avec son église Sant Joan Baptista et le petit village d'Es Capdellà montrent le visage calme et traditionnel de la commune, entourés d'amandiers et d'oliviers.",
+            "sv": "Byn Calvià med kyrkan Sant Joan Baptista och lilla Es Capdellà visar kommunens lugna, traditionella sida – omgivna av mandel- och olivträd.",
+            "it": "Il paese di Calvià con la chiesa di Sant Joan Baptista e il piccolo Es Capdellà mostrano il volto tranquillo e tradizionale del comune, circondati da mandorli e ulivi.",
+            "el": "Το χωριό Calvià με την εκκλησία Sant Joan Baptista και το μικρό Es Capdellà δείχνουν την ήσυχη, παραδοσιακή πλευρά του δήμου – ανάμεσα σε αμυγδαλιές και ελιές."
           }
         },
         {
           "h": {
             "en": "Mallorca – the island",
-            "de": "Mallorca – die Insel"
+            "de": "Mallorca – die Insel",
+            "es": "Mallorca, la isla",
+            "fr": "Majorque, l'île",
+            "sv": "Mallorca – ön",
+            "it": "Maiorca, l'isola",
+            "el": "Μαγιόρκα – το νησί"
           },
           "p": {
             "en": "Mallorca is the largest of the Balearic Islands and one of Spain's most popular holiday destinations – known for its impressive coastline, crystal-clear water and charming villages, its beaches, nightlife, rich cultural heritage and outstanding gastronomy.",
-            "de": "Mallorca ist die größte der Balearischen Inseln und eines der beliebtesten Urlaubsziele Spaniens – bekannt für seine beeindruckende Küste, kristallklares Wasser und charmante Dörfer, für Strände, Nachtleben, reiches kulturelles Erbe und außergewöhnliche Gastronomie."
+            "de": "Mallorca ist die größte der Balearischen Inseln und eines der beliebtesten Urlaubsziele Spaniens – bekannt für seine beeindruckende Küste, kristallklares Wasser und charmante Dörfer, für Strände, Nachtleben, reiches kulturelles Erbe und außergewöhnliche Gastronomie.",
+            "es": "Mallorca es la mayor de las Islas Baleares y uno de los destinos vacacionales más populares de España, conocida por su impresionante costa, sus aguas cristalinas y sus encantadores pueblos, sus playas, su vida nocturna, su rico patrimonio cultural y su excelente gastronomía.",
+            "fr": "Majorque est la plus grande des îles Baléares et l'une des destinations de vacances les plus populaires d'Espagne, connue pour son littoral impressionnant, ses eaux cristallines et ses villages charmants, ses plages, sa vie nocturne, son riche patrimoine culturel et sa gastronomie exceptionnelle.",
+            "sv": "Mallorca är den största av Balearerna och ett av Spaniens populäraste semestermål – känd för sin imponerande kust, kristallklara vatten och charmiga byar, sina stränder, sitt nattliv, sitt rika kulturarv och sin enastående gastronomi.",
+            "it": "Maiorca è la più grande delle Isole Baleari e una delle mete di vacanza più amate della Spagna, famosa per la sua costa spettacolare, l'acqua cristallina e i paesi incantevoli, per le spiagge, la vita notturna, il ricco patrimonio culturale e la gastronomia eccezionale.",
+            "el": "Η Μαγιόρκα είναι το μεγαλύτερο από τα Βαλεαρίδα νησιά και ένας από τους πιο δημοφιλείς προορισμούς της Ισπανίας – γνωστή για τις εντυπωσιακές ακτές, τα κρυστάλλινα νερά και τα γραφικά χωριά της, τις παραλίες, τη νυχτερινή ζωή, την πλούσια πολιτιστική κληρονομιά και την εξαιρετική γαστρονομία."
           }
         }
       ]
@@ -950,11 +1825,21 @@
       "imageVis": true,
       "nav": {
         "en": "About us",
-        "de": "Über uns"
+        "de": "Über uns",
+        "es": "Sobre nosotros",
+        "fr": "À propos",
+        "sv": "Om oss",
+        "it": "Chi siamo",
+        "el": "Σχετικά με εμάς"
       },
       "title": {
         "en": "About KALIMERA",
-        "de": "Über KALIMERA"
+        "de": "Über KALIMERA",
+        "es": "Sobre KALIMERA",
+        "fr": "À propos de KALIMERA",
+        "sv": "Om KALIMERA",
+        "it": "Chi siamo – KALIMERA",
+        "el": "Σχετικά με το KALIMERA"
       },
       "seo": {
         "en": {
@@ -964,41 +1849,96 @@
         "de": {
           "title": "Über uns – griechisches Restaurant KALIMERA in Santa Ponsa",
           "description": "KALIMERA – Greek Soul & Mediterranean Kitchen in Santa Ponsa, Mallorca: unsere Idee, unser Küchenchef aus Griechenland und unsere Eröffnung am 7. März 2027."
+        },
+        "es": {
+          "title": "Sobre nosotros – restaurante griego KALIMERA en Santa Ponsa",
+          "description": "KALIMERA – Greek Soul & Mediterranean Kitchen en Santa Ponsa, Mallorca: nuestra idea, nuestro chef griego y nuestra apertura el 7 de marzo de 2027."
+        },
+        "fr": {
+          "title": "À propos – restaurant grec KALIMERA à Santa Ponsa",
+          "description": "KALIMERA – Greek Soul & Mediterranean Kitchen à Santa Ponsa, Majorque : notre idée, notre chef grec et notre ouverture le 7 mars 2027."
+        },
+        "sv": {
+          "title": "Om oss – grekisk restaurang KALIMERA i Santa Ponsa",
+          "description": "KALIMERA – Greek Soul & Mediterranean Kitchen i Santa Ponsa, Mallorca: vår idé, vår grekiske köksmästare och vår öppning den 7 mars 2027."
+        },
+        "it": {
+          "title": "Chi siamo – ristorante greco KALIMERA a Santa Ponsa",
+          "description": "KALIMERA – Greek Soul & Mediterranean Kitchen a Santa Ponsa, Maiorca: la nostra idea, il nostro chef greco e l'apertura il 7 marzo 2027."
+        },
+        "el": {
+          "title": "Σχετικά με εμάς – ελληνικό εστιατόριο KALIMERA στη Santa Ponsa",
+          "description": "KALIMERA – Greek Soul & Mediterranean Kitchen στη Santa Ponsa, Μαγιόρκα: η ιδέα μας, ο Έλληνας σεφ μας και τα εγκαίνια στις 7 Μαρτίου 2027."
         }
       },
       "lead": {
         "en": "Kalimera means “good morning” in Greek – a greeting full of warmth and optimism. That is exactly the spirit we want to bring to Santa Ponsa.",
-        "de": "Kalimera bedeutet auf Griechisch „Guten Morgen“ – ein Gruß voller Wärme und Zuversicht. Genau diesen Geist möchten wir nach Santa Ponsa bringen."
+        "de": "Kalimera bedeutet auf Griechisch „Guten Morgen“ – ein Gruß voller Wärme und Zuversicht. Genau diesen Geist möchten wir nach Santa Ponsa bringen.",
+        "es": "Kalimera significa «buenos días» en griego, un saludo lleno de calidez y optimismo. Ese es exactamente el espíritu que queremos llevar a Santa Ponsa.",
+        "fr": "Kalimera signifie « bonjour » en grec, une salutation pleine de chaleur et d'optimisme. C'est exactement l'esprit que nous voulons apporter à Santa Ponsa.",
+        "sv": "Kalimera betyder ”god morgon” på grekiska – en hälsning full av värme och optimism. Det är precis den andan vi vill ta med till Santa Ponsa.",
+        "it": "Kalimera significa «buongiorno» in greco: un saluto pieno di calore e ottimismo. È proprio lo spirito che vogliamo portare a Santa Ponsa.",
+        "el": "Καλημέρα – ένας χαιρετισμός γεμάτος ζεστασιά και αισιοδοξία. Αυτό ακριβώς το πνεύμα θέλουμε να φέρουμε στη Santa Ponsa."
       },
       "sections": [
         {
           "h": {
             "en": "Our idea",
-            "de": "Unsere Idee"
+            "de": "Unsere Idee",
+            "es": "Nuestra idea",
+            "fr": "Notre idée",
+            "sv": "Vår idé",
+            "it": "La nostra idea",
+            "el": "Η ιδέα μας"
           },
           "p": {
             "en": "Greek soul and Mediterranean kitchen in the south-west of Mallorca: honest dishes, fresh ingredients, generous hospitality and a place where guests feel at home – whether for a quick lunch, a takeaway or a long evening with friends.",
-            "de": "Griechische Seele und mediterrane Küche im Südwesten Mallorcas: ehrliche Gerichte, frische Zutaten, herzliche Gastfreundschaft und ein Ort, an dem sich Gäste zu Hause fühlen – ob beim schnellen Mittagessen, zum Mitnehmen oder an einem langen Abend mit Freunden."
+            "de": "Griechische Seele und mediterrane Küche im Südwesten Mallorcas: ehrliche Gerichte, frische Zutaten, herzliche Gastfreundschaft und ein Ort, an dem sich Gäste zu Hause fühlen – ob beim schnellen Mittagessen, zum Mitnehmen oder an einem langen Abend mit Freunden.",
+            "es": "Alma griega y cocina mediterránea en el suroeste de Mallorca: platos honestos, ingredientes frescos, hospitalidad generosa y un lugar donde sentirse como en casa, ya sea para una comida rápida, para llevar o para una larga velada con amigos.",
+            "fr": "L'âme grecque et la cuisine méditerranéenne dans le sud-ouest de Majorque : des plats sincères, des ingrédients frais, une hospitalité généreuse et un lieu où l'on se sent chez soi, que ce soit pour un déjeuner rapide, un plat à emporter ou une longue soirée entre amis.",
+            "sv": "Grekisk själ och medelhavskök på sydvästra Mallorca: ärliga rätter, färska råvaror, generös gästfrihet och en plats där gästerna känner sig hemma – vare sig det gäller en snabb lunch, takeaway eller en lång kväll med vänner.",
+            "it": "Anima greca e cucina mediterranea nel sud-ovest di Maiorca: piatti sinceri, ingredienti freschi, ospitalità generosa e un luogo dove sentirsi a casa, per un pranzo veloce, un asporto o una lunga serata con gli amici.",
+            "el": "Ελληνική ψυχή και μεσογειακή κουζίνα στη νοτιοδυτική Μαγιόρκα: τίμια πιάτα, φρέσκα υλικά, γενναιόδωρη φιλοξενία και ένα μέρος όπου οι επισκέπτες νιώθουν σαν στο σπίτι τους – για ένα γρήγορο μεσημεριανό, για take away ή για ένα μεγάλο βράδυ με φίλους."
           }
         },
         {
           "h": {
             "en": "Our kitchen",
-            "de": "Unsere Küche"
+            "de": "Unsere Küche",
+            "es": "Nuestra cocina",
+            "fr": "Notre cuisine",
+            "sv": "Vårt kök",
+            "it": "La nostra cucina",
+            "el": "Η κουζίνα μας"
           },
           "p": {
             "en": "Our head chef comes from Greece and brings the recipes and techniques of his homeland to Mallorca: from mezedes to grill classics and dishes from the oven, everything is freshly prepared.",
-            "de": "Unser Küchenchef kommt aus Griechenland und bringt die Rezepte und Techniken seiner Heimat nach Mallorca: von Mezedes über Grillklassiker bis zu Ofengerichten wird alles frisch zubereitet."
+            "de": "Unser Küchenchef kommt aus Griechenland und bringt die Rezepte und Techniken seiner Heimat nach Mallorca: von Mezedes über Grillklassiker bis zu Ofengerichten wird alles frisch zubereitet.",
+            "es": "Nuestro chef viene de Grecia y trae a Mallorca las recetas y técnicas de su tierra: de los mezedes a los clásicos de la parrilla y los platos al horno, todo se prepara al momento.",
+            "fr": "Notre chef vient de Grèce et apporte à Majorque les recettes et techniques de son pays : des mezedes aux classiques du grill et aux plats au four, tout est préparé à la minute.",
+            "sv": "Vår köksmästare kommer från Grekland och tar med sig hemlandets recept och tekniker till Mallorca: från mezedes till grillklassiker och ugnsrätter – allt tillagas från grunden.",
+            "it": "Il nostro chef viene dalla Grecia e porta a Maiorca le ricette e le tecniche della sua terra: dai mezedes ai classici della griglia fino ai piatti al forno, tutto è preparato al momento.",
+            "el": "Ο σεφ μας έρχεται από την Ελλάδα και φέρνει στη Μαγιόρκα τις συνταγές και τις τεχνικές του τόπου του: από μεζέδες μέχρι κλασικά ψητά και φαγητά φούρνου, όλα ετοιμάζονται φρέσκα."
           }
         },
         {
           "h": {
             "en": "Our restaurant",
-            "de": "Unser Restaurant"
+            "de": "Unser Restaurant",
+            "es": "Nuestro restaurante",
+            "fr": "Notre restaurant",
+            "sv": "Vår restaurang",
+            "it": "Il nostro ristorante",
+            "el": "Το εστιατόριό μας"
           },
           "p": {
             "en": "Warm wood, green tones, rattan lamps and a terrace with olive trees – the design was created by Moysig Design. We open on 7 March 2027 and are then open daily.",
-            "de": "Warmes Holz, grüne Töne, Rattanleuchten und eine Terrasse mit Olivenbäumen – das Design stammt von Moysig Design. Wir eröffnen am 7. März 2027 und sind dann täglich für Sie da."
+            "de": "Warmes Holz, grüne Töne, Rattanleuchten und eine Terrasse mit Olivenbäumen – das Design stammt von Moysig Design. Wir eröffnen am 7. März 2027 und sind dann täglich für Sie da.",
+            "es": "Madera cálida, tonos verdes, lámparas de ratán y una terraza con olivos: el diseño es obra de Moysig Design. Abrimos el 7 de marzo de 2027 y desde entonces estaremos abiertos todos los días.",
+            "fr": "Bois chaleureux, tons verts, suspensions en rotin et terrasse plantée d'oliviers : le design est signé Moysig Design. Nous ouvrons le 7 mars 2027 et serons ensuite ouverts tous les jours.",
+            "sv": "Varmt trä, gröna toner, rottinglampor och en terrass med olivträd – designen är skapad av Moysig Design. Vi öppnar den 7 mars 2027 och har sedan öppet varje dag.",
+            "it": "Legno caldo, toni verdi, lampade in rattan e una terrazza con ulivi: il design è firmato Moysig Design. Apriamo il 7 marzo 2027 e da allora saremo aperti tutti i giorni.",
+            "el": "Ζεστό ξύλο, πράσινοι τόνοι, φωτιστικά από ρατάν και βεράντα με ελιές – η σχεδίαση είναι της Moysig Design. Ανοίγουμε στις 7 Μαρτίου 2027 και από τότε θα είμαστε ανοιχτά κάθε μέρα."
           }
         }
       ],
