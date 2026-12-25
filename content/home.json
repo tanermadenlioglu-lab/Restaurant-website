@@ -22,7 +22,7 @@
         }
       },
       {
-        "img": "/assets/menu/gyros-plate.webp",
+        "img": "/assets/menu/souvlaki-grill.webp",
         "t": {
           "en": "Main dishes & grill",
           "de": "Hauptgerichte & Grill"
@@ -158,8 +158,8 @@
           "de": "Gibt es Parkplätze?"
         },
         "a": {
-          "en": "Information about parking near the restaurant will follow before the opening.",
-          "de": "Informationen zu Parkmöglichkeiten in der Nähe folgen vor der Eröffnung."
+          "en": "Yes – there are plenty of free parking spaces just 50 to 100 metres from the restaurant.",
+          "de": "Ja – nur 50 bis 100 Meter vom Restaurant entfernt gibt es zahlreiche kostenlose Parkplätze."
         }
       },
       {
