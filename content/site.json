@@ -3,7 +3,8 @@
   "name": "KALIMERA",
   "claim": "Greek Soul & Mediterranean Kitchen",
   "baseUrl": "https://kalimera.restaurant",
-  "preview": true,
+  "preview": false,
+  "indexPages": ["home", "contact"],
   "openingDate": "2027-03-07",
   "showOpeningNotice": true,
   "address": {

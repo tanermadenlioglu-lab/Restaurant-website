@@ -19,6 +19,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--cappuccino); o
 .skip { position: absolute; left: -999px; top: 0; background: #fff; padding: .5rem 1rem; z-index: 100; }
 .skip:focus { left: 1rem; }
 .preview-banner { background: #7a3b1d; color: #fff; text-align: center; font-size: .85rem; padding: .3rem; }
+.opening-banner { background: #2f4a3a; }
 
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(247, 241, 233, .96); border-bottom: 1px solid var(--latte); }
 .bar { max-width: 72rem; margin: auto; display: flex; align-items: center; gap: 1rem; padding: .6rem 1.25rem; flex-wrap: wrap; }
