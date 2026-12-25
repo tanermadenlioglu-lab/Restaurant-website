@@ -1,0 +1,217 @@
+{
+  "_comment": "Homepage text blocks. Missing languages fall back to English.",
+  "kitchen": {
+    "title": {
+      "en": "Our kitchen",
+      "de": "Unsere Küche"
+    },
+    "text": {
+      "en": "Our menu stands for Greek quality: fresh ingredients, Greek and Mediterranean products and recipes prepared with care by our Greek head chef. Alongside our main dishes we offer a wide choice of mezedes to share, crisp salads, grill and fish, sweet desserts and a selection of Greek and Mediterranean wines.",
+      "de": "Unsere Speisekarte steht für griechische Qualität: frische Zutaten, griechische und mediterrane Produkte und Rezepte, die unser Küchenchef aus Griechenland mit Sorgfalt zubereitet. Neben unseren Hauptgerichten bieten wir zahlreiche Mezedes zum Teilen, knackige Salate, Grill und Fisch, süße Desserts und eine Auswahl griechischer und mediterraner Weine."
+    },
+    "tiles": [
+      {
+        "img": "/assets/menu/tzatziki.webp",
+        "t": {
+          "en": "Mezedes",
+          "de": "Mezedes"
+        },
+        "d": {
+          "en": "Small dishes to share",
+          "de": "Kleine Gerichte zum Teilen"
+        }
+      },
+      {
+        "img": "/assets/menu/gyros-plate.webp",
+        "t": {
+          "en": "Main dishes & grill",
+          "de": "Hauptgerichte & Grill"
+        },
+        "d": {
+          "en": "Souvlaki, gyros, moussaka",
+          "de": "Souvlaki, Gyros, Moussaka"
+        }
+      },
+      {
+        "img": "/assets/renderings/innen-1-800.webp",
+        "t": {
+          "en": "Salads",
+          "de": "Salate"
+        },
+        "d": {
+          "en": "Horiatiki & more",
+          "de": "Horiatiki & mehr"
+        }
+      },
+      {
+        "img": "/assets/renderings/bar-800.webp",
+        "t": {
+          "en": "Wines",
+          "de": "Weine"
+        },
+        "d": {
+          "en": "Greek & Mediterranean",
+          "de": "Griechisch & mediterran"
+        }
+      },
+      {
+        "img": "/assets/menu/baklava.webp",
+        "t": {
+          "en": "Desserts",
+          "de": "Desserts"
+        },
+        "d": {
+          "en": "Baklava, loukoumades",
+          "de": "Baklava, Loukoumades"
+        }
+      }
+    ]
+  },
+  "area": {
+    "title": {
+      "en": "Surroundings & venue",
+      "de": "Umgebung & Räumlichkeiten"
+    },
+    "blocks": [
+      {
+        "h": {
+          "en": "Mallorca",
+          "de": "Mallorca"
+        },
+        "p": {
+          "en": "Mallorca is Spain's most popular holiday destination and the largest of the Balearic Islands – known for its impressive coastline, crystal-clear water and charming villages. The island offers beautiful beaches, exciting nightlife, a rich cultural heritage and outstanding gastronomy.",
+          "de": "Mallorca ist das beliebteste Urlaubsziel Spaniens und die größte der Balearischen Inseln – bekannt für seine beeindruckende Küste, kristallklares Wasser und charmante Dörfer. Die Insel bietet schöne Strände, aufregendes Nachtleben, ein reiches kulturelles Erbe und außergewöhnliche Gastronomie."
+        }
+      },
+      {
+        "h": {
+          "en": "Santa Ponsa",
+          "de": "Santa Ponsa"
+        },
+        "p": {
+          "en": "Santa Ponsa in the municipality of Calvià has one of the most beautiful beaches on the island: a wide bay with fine sand and turquoise water, a marina, golf courses and the historic Creu de la Conquesta, where King James I landed in 1229.",
+          "de": "Santa Ponsa in der Gemeinde Calvià hat einen der schönsten Strände der Insel: eine weite Bucht mit feinem Sand und türkisfarbenem Wasser, einen Yachthafen, Golfplätze und die historische Creu de la Conquesta, wo König Jakob I. im Jahr 1229 landete."
+        }
+      },
+      {
+        "h": {
+          "en": "From Palma to Santa Ponsa",
+          "de": "Von Palma nach Santa Ponsa"
+        },
+        "p": {
+          "en": "By car about 20 minutes on the Ma-1 motorway towards Andratx, exit Santa Ponsa. TIB buses run from Palma's Estació Intermodal (Plaça d'Espanya) in about 30 to 45 minutes.",
+          "de": "Mit dem Auto etwa 20 Minuten über die Autobahn Ma-1 Richtung Andratx, Ausfahrt Santa Ponsa. TIB-Busse fahren ab der Estació Intermodal in Palma (Plaça d'Espanya) in etwa 30 bis 45 Minuten."
+        }
+      },
+      {
+        "h": {
+          "en": "Our venue",
+          "de": "Unsere Räumlichkeiten"
+        },
+        "p": {
+          "en": "Warm wood, green tones and rattan lamps inside, a bar for an aperitif and a terrace with olive trees under the Mallorcan sky.",
+          "de": "Warmes Holz, grüne Töne und Rattanleuchten im Innenraum, eine Bar für den Aperitif und eine Terrasse mit Olivenbäumen unter mallorquinischem Himmel."
+        }
+      }
+    ]
+  },
+  "faq": {
+    "title": {
+      "en": "Good to know before your visit",
+      "de": "Gut zu wissen vor Ihrem Besuch"
+    },
+    "items": [
+      {
+        "q": {
+          "en": "What are KALIMERA's opening hours?",
+          "de": "Wie sind die Öffnungszeiten von KALIMERA?"
+        },
+        "a": {
+          "en": "Opening on 7 March 2027.",
+          "de": "Eröffnung am 7. März 2027."
+        },
+        "hours": true
+      },
+      {
+        "q": {
+          "en": "Do I need to reserve a table?",
+          "de": "Muss ich einen Tisch reservieren?"
+        },
+        "a": {
+          "en": "We recommend it, especially in the evening and at weekends. Reserve online or send a request via WhatsApp – it is confirmed once we reply.",
+          "de": "Wir empfehlen es, besonders abends und am Wochenende. Reservieren Sie online oder schicken Sie eine Anfrage per WhatsApp – sie ist bestätigt, sobald wir antworten."
+        }
+      },
+      {
+        "q": {
+          "en": "Where exactly is KALIMERA located?",
+          "de": "Wo genau liegt das KALIMERA?"
+        },
+        "a": {
+          "en": "Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià), in the south-west of Mallorca – about 20 minutes from Palma.",
+          "de": "Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià), im Südwesten Mallorcas – etwa 20 Minuten von Palma."
+        }
+      },
+      {
+        "q": {
+          "en": "Is there parking?",
+          "de": "Gibt es Parkplätze?"
+        },
+        "a": {
+          "en": "Information about parking near the restaurant will follow before the opening.",
+          "de": "Informationen zu Parkmöglichkeiten in der Nähe folgen vor der Eröffnung."
+        }
+      },
+      {
+        "q": {
+          "en": "What cuisine does KALIMERA offer?",
+          "de": "Welche Küche bietet KALIMERA?"
+        },
+        "a": {
+          "en": "Greek and Mediterranean cuisine by our Greek head chef: mezedes to share, grill and fish, dishes from the oven, salads, desserts and Greek wines.",
+          "de": "Griechische und mediterrane Küche von unserem Küchenchef aus Griechenland: Mezedes zum Teilen, Grill und Fisch, Ofengerichte, Salate, Desserts und griechische Weine."
+        }
+      },
+      {
+        "q": {
+          "en": "Does the restaurant have a terrace?",
+          "de": "Hat das Restaurant eine Terrasse?"
+        },
+        "a": {
+          "en": "Yes, our terrace with olive trees is perfect for lunch and warm evenings.",
+          "de": "Ja, unsere Terrasse mit Olivenbäumen ist ideal für das Mittagessen und laue Abende."
+        }
+      },
+      {
+        "q": {
+          "en": "Are there vegetarian options?",
+          "de": "Gibt es vegetarische Optionen?"
+        },
+        "a": {
+          "en": "Yes, many mezedes, salads and desserts are vegetarian – for example tzatziki, saganaki, spanakopita and horiatiki.",
+          "de": "Ja, viele Mezedes, Salate und Desserts sind vegetarisch – zum Beispiel Tzatziki, Saganaki, Spanakopita und Horiatiki."
+        }
+      },
+      {
+        "q": {
+          "en": "Is there takeaway or delivery?",
+          "de": "Gibt es Takeaway oder Lieferung?"
+        },
+        "a": {
+          "en": "All dishes are available to take away – send your request via WhatsApp. We do not offer delivery.",
+          "de": "Alle Gerichte gibt es zum Mitnehmen – schicken Sie Ihre Anfrage per WhatsApp. Eine Lieferung bieten wir nicht an."
+        }
+      },
+      {
+        "q": {
+          "en": "When does the restaurant open?",
+          "de": "Wann eröffnet das Restaurant?"
+        },
+        "a": {
+          "en": "On 7 March 2027.",
+          "de": "Am 7. März 2027."
+        }
+      }
+    ]
+  }
+}

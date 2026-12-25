@@ -13,7 +13,11 @@ const hours = read('content/hours.json');
 const menu = read('content/menu.json');
 const LANGS = ['en', 'es', 'de', 'fr', 'sv', 'it', 'el'];
 const T = Object.fromEntries(LANGS.map((l) => [l, read(`content/i18n/${l}.json`)]));
-const PAGES = ['home', 'menu', 'contact', 'imprint', 'privacy'];
+const HOME = read('content/home.json');
+const CP = read('content/pages.json').pages;
+const CPK = Object.fromEntries(CP.map((p) => [p.key, p]));
+for (const l of LANGS) for (const p of CP) T[l].slugs[p.key] = p.key === 'about' || !p.group ? p.slugs[l] : `${CPK[p.group].slugs[l]}/${p.slugs[l]}`;
+const PAGES = ['home', 'menu', 'contact', ...CP.map((p) => p.key), 'imprint', 'privacy'];
 const DAY_CODES = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
 const base = site.baseUrl.replace(/\/$/, '');
 
@@ -103,11 +107,47 @@ function homeBody(lang) {
 <div class="btns"><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.hero.reserve)}</a><a class="btn ghost" href="${urlOf(lang, 'menu')}">${esc(t.hero.viewMenu)}</a></div></div></section>
 <section class="wrap"><h2>${esc(t.concept.title)}</h2><p class="lead">${esc(t.concept.text)}</p></section>
 ${gallery(lang)}
-<section class="wrap band"><h2>${esc(t.preview.title)}</h2>${menuItems(lang, true)}<p><a class="btn ghost" href="${urlOf(lang, 'menu')}">${esc(t.preview.cta)}</a></p></section>
+<section class="wrap band kitchen"><h2>${esc(loc(HOME.kitchen.title, lang))}</h2><p class="lead">${esc(loc(HOME.kitchen.text, lang))}</p>
+<ul class="tiles">${HOME.kitchen.tiles.map((x) => `<li><a class="lift" href="${urlOf(lang, 'menu')}"><img src="${esc(x.img)}" alt="" loading="lazy"><span class="tt">${esc(loc(x.t, lang))}</span><span class="td">${esc(loc(x.d, lang))}</span></a></li>`).join('')}</ul>
+<p><a class="btn ghost" href="${urlOf(lang, 'menu')}">${esc(t.preview.cta)}</a></p></section>
+${cardGrid(lang, 'experiences')}
 <section class="wrap" id="takeaway"${sil('takeaway')}><h2>${esc(t.takeaway.title)}</h2><p>${esc(t.takeaway.text)}</p><p><strong>${esc(t.takeaway.note)}</strong></p>${waButtons(lang)}</section>
 <section class="wrap grid2"${sil('contact')}><div><h2>${esc(t.hours.title)}</h2>${hoursTable(lang)}</div><div><h2>${esc(t.contact.title)}</h2>${contactBlock(lang)}<p><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.nav.reserve)}</a></p></div></section>
 <section class="wrap">${mapBlock(lang)}</section>
-<section class="wrap faq"><h2>${esc(t.faq.title)}</h2>${t.faq.items.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>`;
+<section class="wrap area"><h2>${esc(loc(HOME.area.title, lang))}</h2><div class="grid2">${HOME.area.blocks.map((b) => `<div><h3>${esc(loc(b.h, lang))}</h3><p>${esc(loc(b.p, lang))}</p></div>`).join('')}</div>
+<p><a class="btn ghost" href="${urlOf(lang, 'visit')}">${esc(loc(CPK.visit.nav, lang))} →</a></p></section>
+${faqBlock(lang, loc(HOME.faq.title, lang), HOME.faq.items)}`;
+}
+
+function faqBlock(lang, title, items) {
+  if (!items || !items.length) return '';
+  return `<section class="wrap faq"><h2>${esc(title)}</h2>${items.map((f) => `<details><summary>${esc(loc(f.q, lang))}</summary><div class="ans">${f.hours ? hoursTable(lang) : ''}<p>${esc(loc(f.a, lang))}</p></div></details>`).join('')}</section>`;
+}
+
+function cardGrid(lang, group) {
+  const hub = CPK[group];
+  const kids = CP.filter((p) => p.group === group);
+  return `<section class="wrap cards-sec"><h2>${esc(loc(hub.title, lang))}</h2><ul class="cards">${kids.map((p) => `<li><a class="card lift" href="${urlOf(lang, p.key)}"><img src="${esc(p.image.replace('-1600', '-800'))}" alt="" loading="lazy"><span class="ct">${esc(loc(p.title, lang))}</span><span class="cd">${esc(loc(p.card, lang))}</span></a></li>`).join('')}</ul></section>`;
+}
+
+const reserveBtn = (lang) => `<a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(T[lang].nav.reserve)}</a>`;
+
+function contentBody(key) {
+  return (lang) => {
+    const p = CPK[key]; const t = T[lang];
+    const vis = p.imageVis ? `<span class="vis-badge">${esc(t.hero.visual)}${site.renderingCredit ? ' · ' + esc(site.renderingCredit) : ''}</span>` : '';
+    const credit = p.imageCredit ? `<a class="vis-badge" href="${esc(p.imageCreditUrl)}" target="_blank" rel="noopener">${esc(p.imageCredit)}</a>` : '';
+    const crumbs = p.group ? `<p class="crumbs"><a href="${urlOf(lang, p.group)}">${esc(loc(CPK[p.group].nav, lang))}</a></p>` : '';
+    return `<section class="page-hero"><img src="${esc(p.image)}" alt="" fetchpriority="high">${vis}${credit}<div class="page-hero-text">${crumbs}<h1>${esc(loc(p.title, lang))}</h1><div class="btns">${reserveBtn(lang)}<a class="btn ghost" href="${urlOf(lang, 'menu')}">${esc(t.hero.viewMenu)}</a></div></div></section>
+<section class="wrap"><p class="lead">${esc(loc(p.lead, lang))}</p></section>
+${(p.sections || []).map((x) => `<section class="wrap prose"><h2>${esc(loc(x.h, lang))}</h2><p>${esc(loc(x.p, lang))}</p></section>`).join('')}
+${p.showHours ? `<section class="wrap"><h2>${esc(t.hours.title)}</h2>${hoursTable(lang)}</section>` : ''}
+${p.showMap ? `<section class="wrap">${contactBlock(lang)}${mapBlock(lang)}</section>` : ''}
+${!p.group && CP.some((c) => c.group === key) ? cardGrid(lang, key).replace(/<h2>.*?<\/h2>/, '') : ''}
+${p.note ? `<section class="wrap"><p class="small">${esc(loc(p.note, lang))}</p></section>` : ''}
+<section class="wrap cta-band"><p>${reserveBtn(lang)}<a class="btn wa" href="${esc(waHref(lang, 'table'))}"${ext(waHref(lang, 'table'))}>${esc(t.wa.table)}</a></p></section>
+${faqBlock(lang, t.faq.title, p.faq)}`;
+  };
 }
 
 function menuBody(lang) {
@@ -138,7 +178,7 @@ const legalBody = (kind) => (lang) => {
   return `<section class="wrap"><h1>${esc(t.legal[kind + 'Title'])}</h1><p>${esc(t.legal[kind + 'Text'])}</p></section>`;
 };
 
-const BODIES = { home: homeBody, menu: menuBody, contact: contactBody, imprint: legalBody('imprint'), privacy: legalBody('privacy') };
+const BODIES = { home: homeBody, menu: menuBody, contact: contactBody, imprint: legalBody('imprint'), privacy: legalBody('privacy'), ...Object.fromEntries(CP.map((p) => [p.key, contentBody(p.key)])) };
 
 // ---------- structured data (confirmed values only) ----------
 function jsonLd(lang) {
@@ -167,7 +207,9 @@ function layout(lang, page, { isRoot = false } = {}) {
   const canonical = `${base}${urlOf(lang, page)}`;
   const alternates = LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${base}${urlOf(l, page)}">`).join('\n')
     + `\n<link rel="alternate" hreflang="x-default" href="${base}${page === 'home' ? '/' : urlOf('en', page)}">`;
-  const nav = ['home', 'menu', 'contact'].map((p) => `<li><a href="${urlOf(lang, p)}"${p === page ? ' aria-current="page"' : ''}>${esc(t.nav[p])}</a></li>`).join('');
+  const navLabel = (p) => t.nav[p] || loc(CPK[p].nav, lang);
+  const cur = CPK[page] && CPK[page].group ? CPK[page].group : page;
+  const nav = ['home', 'menu', 'experiences', 'visit', 'about', 'contact'].map((p) => `<li><a href="${urlOf(lang, p)}"${p === cur ? ' aria-current="page"' : ''}>${esc(navLabel(p))}</a></li>`).join('');
   const langLinks = LANGS.map((l) => `<li><a href="${urlOf(l, page)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${l.toUpperCase()} · ${esc(T[l].langName)}</a></li>`).join('');
   const detect = isRoot ? `<script>(function(){var S=${JSON.stringify(LANGS)},l;try{l=localStorage.getItem('kalimera-lang')}catch(e){}
 if(!l){var n=((navigator.languages&&navigator.languages[0])||navigator.language||'en').slice(0,2).toLowerCase();l=S.indexOf(n)>-1?n:'en'}
@@ -175,7 +217,7 @@ if(l!=='en'&&S.indexOf(l)>-1)location.replace('/'+l+'/');})();</script>` : '';
   const social = [['Instagram', site.instagram, '<path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 3c-2.4 0-2.7 0-3.7.1-3.3.2-5 1.9-5.2 5.2C3 9.3 3 9.6 3 12s0 2.7.1 3.7c.2 3.3 1.9 5 5.2 5.2 1 .1 1.3.1 3.7.1s2.7 0 3.7-.1c3.3-.2 5-1.9 5.2-5.2.1-1 .1-1.3.1-3.7s0-2.7-.1-3.7c-.2-3.3-1.9-5-5.2-5.2C14.7 3 14.4 3 12 3z"/>'],
     ['Facebook', site.facebook, '<path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.8c0-.9.3-1.5 1.6-1.5h1.7V3.5c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.3H7.6V13h2.8v8h3.1z"/>']]
     .filter(([, u]) => u).map(([n, u, d]) => `<a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${n}"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">${d}</svg></a>`).join('');
-  const seo = t.seo[page];
+  const seo = t.seo[page] || loc(CPK[page].seo, lang);
   return `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
@@ -191,7 +233,8 @@ ${alternates}
 <meta property="og:url" content="${canonical}">
 <meta property="og:locale" content="${t.locale}">
 <meta name="theme-color" content="#2f4a3a">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="preload" href="/assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.css?v=2">
 ${page === 'home' || page === 'contact' ? `<script type="application/ld+json">${jsonLd(lang)}</script>\n` : ''}${detect}
 </head>
 <body>
