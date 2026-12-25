@@ -1,0 +1,1008 @@
+{
+  "_comment": "Content pages (Erlebnisse, Besuch, Über uns). Text per language; missing languages fall back to English (those versions get canonical → English and are left out of hreflang/sitemap until translated). 'group' puts a page on the hub page 'experiences' or 'visit'. 'image' = hero image, 'imageVis' true marks it as visualisation.",
+  "pages": [
+    {
+      "key": "experiences",
+      "slugs": {
+        "en": "experiences",
+        "de": "erlebnisse",
+        "es": "experiencias",
+        "fr": "experiences",
+        "sv": "upplevelser",
+        "it": "esperienze",
+        "el": "empeiries"
+      },
+      "image": "/assets/renderings/terrasse-1-1600.webp",
+      "imageVis": true,
+      "nav": {
+        "en": "Experiences",
+        "de": "Erlebnisse"
+      },
+      "title": {
+        "en": "Experiences at KALIMERA",
+        "de": "Erlebnisse im KALIMERA"
+      },
+      "seo": {
+        "en": {
+          "title": "Experiences – Grill, sharing plates, terrace & events | KALIMERA Santa Ponsa",
+          "description": "Grill and fish, Greek dishes to share, a terrace under the Mallorcan sky, romantic dinners and group events at KALIMERA in Santa Ponsa."
+        },
+        "de": {
+          "title": "Erlebnisse – Grill, Gerichte zum Teilen, Terrasse & Events | KALIMERA Santa Ponsa",
+          "description": "Grill und Fisch, griechische Gerichte zum Teilen, Terrasse unter mallorquinischem Himmel, romantische Dinner und Gruppen-Events im KALIMERA in Santa Ponsa."
+        }
+      },
+      "lead": {
+        "en": "A meal at KALIMERA is more than food on a plate. Choose your moment: sizzling grill and fresh fish, a table full of mezedes to share, a warm evening on our terrace or a celebration with friends.",
+        "de": "Ein Essen im KALIMERA ist mehr als ein Teller auf dem Tisch. Wählen Sie Ihren Moment: Grill und frischer Fisch, ein Tisch voller Mezedes zum Teilen, ein lauer Abend auf unserer Terrasse oder ein Fest mit Freunden."
+      }
+    },
+    {
+      "key": "exp-grill",
+      "group": "experiences",
+      "slugs": {
+        "en": "grill-and-fish",
+        "de": "grill-und-fisch",
+        "es": "parrilla-y-pescado",
+        "fr": "grill-et-poisson",
+        "sv": "grill-och-fisk",
+        "it": "griglia-e-pesce",
+        "el": "psistaria-kai-psari"
+      },
+      "image": "/assets/menu/souvlaki-grill.webp",
+      "title": {
+        "en": "Grill & fish",
+        "de": "Grill & Fisch"
+      },
+      "card": {
+        "en": "Souvlaki, bifteki, gyros and fish – straight from the grill.",
+        "de": "Souvlaki, Bifteki, Gyros und Fisch – direkt vom Grill."
+      },
+      "seo": {
+        "en": {
+          "title": "Greek grill & fish in Santa Ponsa | KALIMERA",
+          "description": "Souvlaki, gyros, bifteki, lamb and fresh fish from the grill – Greek grill classics at KALIMERA in Santa Ponsa, Mallorca."
+        },
+        "de": {
+          "title": "Griechischer Grill & Fisch in Santa Ponsa | KALIMERA",
+          "description": "Souvlaki, Gyros, Bifteki, Lamm und frischer Fisch vom Grill – griechische Grillklassiker im KALIMERA in Santa Ponsa, Mallorca."
+        }
+      },
+      "lead": {
+        "en": "The grill is the heart of every Greek taverna – and of our kitchen. Meat and fish are seasoned simply with olive oil, lemon and oregano and cooked to order, so that the flavour of the product comes first.",
+        "de": "Der Grill ist das Herz jeder griechischen Taverne – und unserer Küche. Fleisch und Fisch würzen wir schlicht mit Olivenöl, Zitrone und Oregano und grillen alles frisch auf Bestellung, damit der Geschmack des Produkts im Mittelpunkt steht."
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "Grill classics",
+            "de": "Grillklassiker"
+          },
+          "p": {
+            "en": "Souvlaki skewers, juicy bifteki filled with feta, gyros fresh from the spit and slow-cooked lamb kleftiko. Served the Greek way with pita, tzatziki, salad and fries or rice.",
+            "de": "Souvlaki-Spieße, saftiges Bifteki mit Feta-Füllung, Gyros frisch vom Spieß und langsam geschmortes Lamm-Kleftiko. Serviert auf griechische Art mit Pita, Tzatziki, Salat und Pommes oder Reis."
+          }
+        },
+        {
+          "h": {
+            "en": "Fish & seafood",
+            "de": "Fisch & Meeresfrüchte"
+          },
+          "p": {
+            "en": "Mallorca and Greece share the same sea. Depending on season and availability we grill fresh fish and serve crispy kalamarakia – simple, with lemon and good olive oil.",
+            "de": "Mallorca und Griechenland teilen dasselbe Meer. Je nach Saison und Angebot grillen wir frischen Fisch und servieren knusprige Kalamarakia – schlicht, mit Zitrone und gutem Olivenöl."
+          }
+        },
+        {
+          "h": {
+            "en": "The perfect match",
+            "de": "Dazu passt"
+          },
+          "p": {
+            "en": "Start with a few mezedes to share, add a Greek salad and a glass of Greek or Mediterranean wine – and finish with baklava.",
+            "de": "Starten Sie mit ein paar Mezedes zum Teilen, dazu ein griechischer Salat und ein Glas griechischer oder mediterraner Wein – und zum Abschluss Baklava."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "q": {
+            "en": "Do you serve fresh fish every day?",
+            "de": "Gibt es jeden Tag frischen Fisch?"
+          },
+          "a": {
+            "en": "Our fish selection depends on season and availability. Just ask our team about today's fish.",
+            "de": "Unser Fischangebot richtet sich nach Saison und Verfügbarkeit. Fragen Sie unser Team einfach nach dem Fisch des Tages."
+          }
+        },
+        {
+          "q": {
+            "en": "Are there vegetarian options?",
+            "de": "Gibt es auch vegetarische Gerichte?"
+          },
+          "a": {
+            "en": "Yes. Many of our mezedes, salads and desserts are vegetarian, for example tzatziki, saganaki, spanakopita and horiatiki.",
+            "de": "Ja. Viele unserer Mezedes, Salate und Desserts sind vegetarisch, zum Beispiel Tzatziki, Saganaki, Spanakopita und Horiatiki."
+          }
+        },
+        {
+          "q": {
+            "en": "Can I take grill dishes away?",
+            "de": "Kann ich Grillgerichte mitnehmen?"
+          },
+          "a": {
+            "en": "Yes, all dishes are available to take away. Send us your request via WhatsApp – we do not deliver.",
+            "de": "Ja, alle Gerichte gibt es auch zum Mitnehmen. Schicken Sie uns Ihre Anfrage per WhatsApp – eine Lieferung bieten wir nicht an."
+          }
+        }
+      ]
+    },
+    {
+      "key": "exp-sharing",
+      "group": "experiences",
+      "slugs": {
+        "en": "dishes-to-share",
+        "de": "gerichte-zum-teilen",
+        "es": "platos-para-compartir",
+        "fr": "plats-a-partager",
+        "sv": "ratter-att-dela",
+        "it": "piatti-da-condividere",
+        "el": "piata-gia-moirasma"
+      },
+      "image": "/assets/menu/tzatziki.webp",
+      "imageCredit": "Foto: Nikodem Nijaki · CC BY-SA 3.0 · Wikimedia Commons",
+      "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Tzatziki_meze_or_appetizer,_also_used_as_a_sauce.jpg",
+      "title": {
+        "en": "Greek & Mediterranean dishes to share",
+        "de": "Griechische & mediterrane Gerichte zum Teilen"
+      },
+      "card": {
+        "en": "Mezedes in the middle of the table – everyone tastes everything.",
+        "de": "Mezedes in der Tischmitte – jeder probiert von allem."
+      },
+      "seo": {
+        "en": {
+          "title": "Mezedes – Greek dishes to share in Santa Ponsa | KALIMERA",
+          "description": "Tzatziki, saganaki, dolmadakia, spanakopita and more: Greek and Mediterranean dishes to share at KALIMERA in Santa Ponsa, Mallorca."
+        },
+        "de": {
+          "title": "Mezedes – griechische Gerichte zum Teilen in Santa Ponsa | KALIMERA",
+          "description": "Tzatziki, Saganaki, Dolmadakia, Spanakopita und mehr: griechische und mediterrane Gerichte zum Teilen im KALIMERA in Santa Ponsa, Mallorca."
+        }
+      },
+      "lead": {
+        "en": "In Greece you rarely eat alone from your own plate. Small dishes – mezedes – are placed in the middle of the table, everyone shares and the evening takes its time. That is exactly how we like to eat at KALIMERA.",
+        "de": "In Griechenland isst man selten allein vom eigenen Teller. Kleine Gerichte – Mezedes – kommen in die Tischmitte, alle greifen zu, und der Abend nimmt sich Zeit. Genau so essen wir am liebsten im KALIMERA."
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "What is Greek-Mediterranean cuisine?",
+            "de": "Was ist griechisch-mediterrane Küche?"
+          },
+          "p": {
+            "en": "Fresh vegetables, olive oil, herbs such as oregano, mint and dill, yoghurt, feta, grilled meat and fish from the sea. Few ingredients, cooked with care – light, aromatic and made to be shared.",
+            "de": "Frisches Gemüse, Olivenöl, Kräuter wie Oregano, Minze und Dill, Joghurt, Feta, Gegrilltes und Fisch aus dem Meer. Wenige Zutaten, sorgfältig zubereitet – leicht, aromatisch und zum Teilen gemacht."
+          }
+        },
+        {
+          "h": {
+            "en": "Perfect for sharing",
+            "de": "Unbedingt zum Teilen"
+          },
+          "p": {
+            "en": "Tzatziki and melitzanosalata with warm pita, golden saganaki, dolmadakia, spanakopita, keftedes and crispy kalamarakia. Order three or four for two people – and add more as the evening goes on.",
+            "de": "Tzatziki und Melitzanosalata mit warmer Pita, goldenes Saganaki, Dolmadakia, Spanakopita, Keftedes und knusprige Kalamarakia. Für zwei Personen bestellen Sie drei oder vier – und im Laufe des Abends gern noch mehr."
+          }
+        },
+        {
+          "h": {
+            "en": "With a glass of wine",
+            "de": "Mit einem Glas Wein"
+          },
+          "p": {
+            "en": "Mezedes and wine belong together. Ask our team for a recommendation from our Greek and Mediterranean wines.",
+            "de": "Mezedes und Wein gehören zusammen. Fragen Sie unser Team nach einer Empfehlung aus unseren griechischen und mediterranen Weinen."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "q": {
+            "en": "How many mezedes should we order?",
+            "de": "Wie viele Mezedes sollten wir bestellen?"
+          },
+          "a": {
+            "en": "As a rule of thumb: two dishes per person as a starter, or three to four per person as a full meal.",
+            "de": "Als Faustregel: zwei Gerichte pro Person als Vorspeise oder drei bis vier pro Person als ganze Mahlzeit."
+          }
+        },
+        {
+          "q": {
+            "en": "Are the sharing dishes vegetarian?",
+            "de": "Sind die Gerichte zum Teilen vegetarisch?"
+          },
+          "a": {
+            "en": "Many of them are, for example tzatziki, melitzanosalata, saganaki, dolmadakia and spanakopita. Allergen information is on our menu.",
+            "de": "Viele davon, zum Beispiel Tzatziki, Melitzanosalata, Saganaki, Dolmadakia und Spanakopita. Allergenangaben finden Sie in unserer Speisekarte."
+          }
+        },
+        {
+          "q": {
+            "en": "Is sharing also possible for groups?",
+            "de": "Geht das Teilen auch für Gruppen?"
+          },
+          "a": {
+            "en": "Absolutely – for groups we gladly put together a mezedes selection. Contact us in advance.",
+            "de": "Sehr gern – für Gruppen stellen wir Ihnen gern eine Mezedes-Auswahl zusammen. Sprechen Sie uns vorher an."
+          }
+        }
+      ]
+    },
+    {
+      "key": "exp-terrace",
+      "group": "experiences",
+      "slugs": {
+        "en": "terrace",
+        "de": "terrasse",
+        "es": "terraza",
+        "fr": "terrasse",
+        "sv": "terrass",
+        "it": "terrazza",
+        "el": "veranta"
+      },
+      "image": "/assets/renderings/terrasse-2-1600.webp",
+      "imageVis": true,
+      "title": {
+        "en": "Our terrace",
+        "de": "Unsere Terrasse"
+      },
+      "card": {
+        "en": "Olive trees, warm light and the Mallorcan evening.",
+        "de": "Olivenbäume, warmes Licht und der mallorquinische Abend."
+      },
+      "seo": {
+        "en": {
+          "title": "Restaurant with terrace in Santa Ponsa | KALIMERA",
+          "description": "Dine on the terrace of KALIMERA in Santa Ponsa: olive trees, warm lights and Greek-Mediterranean cuisine under the Mallorcan sky."
+        },
+        "de": {
+          "title": "Restaurant mit Terrasse in Santa Ponsa | KALIMERA",
+          "description": "Essen auf der Terrasse des KALIMERA in Santa Ponsa: Olivenbäume, warmes Licht und griechisch-mediterrane Küche unter mallorquinischem Himmel."
+        }
+      },
+      "lead": {
+        "en": "Mallorcan evenings are made for eating outdoors. Our terrace with olive trees, a shaded canopy and warm string lights is the place for long lunches and relaxed dinners.",
+        "de": "Mallorquinische Abende sind gemacht für das Essen im Freien. Unsere Terrasse mit Olivenbäumen, Sonnensegel und warmen Lichterketten ist der Ort für lange Mittagessen und entspannte Abende."
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "Outdoors all year",
+            "de": "Draußen sitzen – fast das ganze Jahr"
+          },
+          "p": {
+            "en": "Thanks to the mild climate of the south-west of Mallorca, the terrace is the favourite place of many guests from spring to autumn.",
+            "de": "Dank des milden Klimas im Südwesten Mallorcas ist die Terrasse von Frühling bis Herbst der Lieblingsplatz vieler Gäste."
+          }
+        },
+        {
+          "h": {
+            "en": "Reserve your terrace table",
+            "de": "Terrassenplatz reservieren"
+          },
+          "p": {
+            "en": "Terrace tables are popular, especially in the evening. Reserve online and note your wish for a terrace table – we do our best to make it happen.",
+            "de": "Terrassenplätze sind beliebt, besonders am Abend. Reservieren Sie online und vermerken Sie Ihren Wunsch nach einem Platz auf der Terrasse – wir tun unser Bestes."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "q": {
+            "en": "Can I reserve a table on the terrace?",
+            "de": "Kann ich einen Tisch auf der Terrasse reservieren?"
+          },
+          "a": {
+            "en": "Please note your wish when reserving. We cannot guarantee a terrace table, but we will do our best.",
+            "de": "Bitte vermerken Sie Ihren Wunsch bei der Reservierung. Garantieren können wir einen Terrassenplatz nicht, wir tun aber unser Bestes."
+          }
+        },
+        {
+          "q": {
+            "en": "What happens if the weather turns bad?",
+            "de": "Was passiert bei schlechtem Wetter?"
+          },
+          "a": {
+            "en": "If the weather changes, we will find you a place inside whenever possible.",
+            "de": "Wenn das Wetter umschlägt, finden wir nach Möglichkeit einen Platz für Sie im Innenbereich."
+          }
+        }
+      ],
+      "note": {
+        "en": "Images: architectural visualisations – real photos will follow after the opening.",
+        "de": "Bilder: Architektur-Visualisierungen – echte Fotos folgen nach der Eröffnung."
+      }
+    },
+    {
+      "key": "exp-romantic",
+      "group": "experiences",
+      "slugs": {
+        "en": "romantic-dinner",
+        "de": "romantisches-dinner",
+        "es": "cena-romantica",
+        "fr": "diner-romantique",
+        "sv": "romantisk-middag",
+        "it": "cena-romantica",
+        "el": "romantiko-deipno"
+      },
+      "image": "/assets/renderings/innen-3-1600.webp",
+      "imageVis": true,
+      "title": {
+        "en": "Romantic dinner",
+        "de": "Romantisches Dinner"
+      },
+      "card": {
+        "en": "Candlelight, good wine and dishes to share for two.",
+        "de": "Kerzenlicht, guter Wein und Gerichte für zwei."
+      },
+      "seo": {
+        "en": {
+          "title": "Romantic dinner in Santa Ponsa | KALIMERA",
+          "description": "A romantic dinner for two in Santa Ponsa: warm light, Greek-Mediterranean dishes to share and a good glass of wine at KALIMERA."
+        },
+        "de": {
+          "title": "Romantisches Dinner in Santa Ponsa | KALIMERA",
+          "description": "Ein romantisches Abendessen zu zweit in Santa Ponsa: warmes Licht, griechisch-mediterrane Gerichte zum Teilen und ein gutes Glas Wein im KALIMERA."
+        }
+      },
+      "lead": {
+        "en": "An anniversary, a proposal or simply an evening for the two of you: warm light, a quiet table and dishes you share with each other.",
+        "de": "Ein Jahrestag, ein Antrag oder einfach ein Abend nur für Sie beide: warmes Licht, ein ruhiger Tisch und Gerichte, die man miteinander teilt."
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "Our suggestion for two",
+            "de": "Unser Vorschlag für zwei"
+          },
+          "p": {
+            "en": "Start with two or three mezedes and a glass of wine, continue with grilled fish or lamb kleftiko and end with baklava or loukoumades.",
+            "de": "Beginnen Sie mit zwei oder drei Mezedes und einem Glas Wein, danach gegrillter Fisch oder Lamm-Kleftiko, und zum Schluss Baklava oder Loukoumades."
+          }
+        },
+        {
+          "h": {
+            "en": "Tell us about your occasion",
+            "de": "Verraten Sie uns den Anlass"
+          },
+          "p": {
+            "en": "Note your occasion when reserving or send us a WhatsApp message – we will try to give you a particularly nice table.",
+            "de": "Vermerken Sie den Anlass bei der Reservierung oder schreiben Sie uns per WhatsApp – wir versuchen, Ihnen einen besonders schönen Tisch zu geben."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "q": {
+            "en": "Can you prepare something special for an anniversary or proposal?",
+            "de": "Können Sie für einen Jahrestag oder Antrag etwas vorbereiten?"
+          },
+          "a": {
+            "en": "Contact us in advance by WhatsApp or email and we will see together what is possible.",
+            "de": "Sprechen Sie uns vorher per WhatsApp oder E-Mail an – gemeinsam schauen wir, was möglich ist."
+          }
+        },
+        {
+          "q": {
+            "en": "When is the best time for a quiet dinner?",
+            "de": "Wann ist es am ruhigsten?"
+          },
+          "a": {
+            "en": "Early evenings are usually quieter. Reserve in advance, especially at weekends.",
+            "de": "Am frühen Abend ist es meist ruhiger. Reservieren Sie besonders am Wochenende rechtzeitig."
+          }
+        }
+      ]
+    },
+    {
+      "key": "exp-groups",
+      "group": "experiences",
+      "slugs": {
+        "en": "events-and-groups",
+        "de": "events-und-gruppen",
+        "es": "eventos-y-grupos",
+        "fr": "evenements-et-groupes",
+        "sv": "event-och-grupper",
+        "it": "eventi-e-gruppi",
+        "el": "ekdiloseis-kai-omades"
+      },
+      "image": "/assets/renderings/terrasse-1-1600.webp",
+      "imageVis": true,
+      "title": {
+        "en": "Events & groups",
+        "de": "Events & Gruppen"
+      },
+      "card": {
+        "en": "Birthdays, team dinners and celebrations with friends.",
+        "de": "Geburtstage, Firmenessen und Feiern mit Freunden."
+      },
+      "seo": {
+        "en": {
+          "title": "Group dinners & events in Santa Ponsa | KALIMERA",
+          "description": "Birthdays, team dinners and celebrations: KALIMERA in Santa Ponsa welcomes groups with Greek-Mediterranean dishes to share."
+        },
+        "de": {
+          "title": "Gruppenessen & Events in Santa Ponsa | KALIMERA",
+          "description": "Geburtstage, Firmenessen und Feiern: Das KALIMERA in Santa Ponsa empfängt Gruppen mit griechisch-mediterranen Gerichten zum Teilen."
+        }
+      },
+      "lead": {
+        "en": "Greek cuisine is made for big tables. Whether birthday, team dinner, family celebration or a holiday evening with friends – we look forward to your group.",
+        "de": "Die griechische Küche ist für große Tische gemacht. Ob Geburtstag, Firmenessen, Familienfeier oder Urlaubsabend mit Freunden – wir freuen uns auf Ihre Gruppe."
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "How it works",
+            "de": "So funktioniert's"
+          },
+          "p": {
+            "en": "Send us your request by email or WhatsApp with date, time and number of guests. We will reply with availability and suggestions – for example a mezedes selection for the whole table.",
+            "de": "Schicken Sie uns Ihre Anfrage per E-Mail oder WhatsApp mit Datum, Uhrzeit und Personenzahl. Wir antworten mit Verfügbarkeit und Vorschlägen – zum Beispiel einer Mezedes-Auswahl für den ganzen Tisch."
+          }
+        },
+        {
+          "h": {
+            "en": "Lunch or dinner",
+            "de": "Mittag- oder Abendessen"
+          },
+          "p": {
+            "en": "Group lunches are possible from Thursday to Sunday, dinners every day. Your request is only confirmed once we have replied.",
+            "de": "Gruppen-Mittagessen sind von Donnerstag bis Sonntag möglich, Abendessen täglich. Ihre Anfrage ist erst nach unserer Antwort bestätigt."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "q": {
+            "en": "From how many people is it a group?",
+            "de": "Ab wie vielen Personen gilt man als Gruppe?"
+          },
+          "a": {
+            "en": "For eight or more guests, please contact us directly by email or WhatsApp instead of booking online.",
+            "de": "Ab etwa acht Personen schreiben Sie uns bitte direkt per E-Mail oder WhatsApp, statt online zu buchen."
+          }
+        },
+        {
+          "q": {
+            "en": "Is there a group menu?",
+            "de": "Gibt es ein Gruppenmenü?"
+          },
+          "a": {
+            "en": "On request we put together a menu or a sharing selection for your group.",
+            "de": "Auf Anfrage stellen wir für Ihre Gruppe ein Menü oder eine Auswahl zum Teilen zusammen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "exp-lunch-dinner",
+      "group": "experiences",
+      "slugs": {
+        "en": "lunch-and-dinner",
+        "de": "mittag-und-abendessen",
+        "es": "comida-y-cena",
+        "fr": "dejeuner-et-diner",
+        "sv": "lunch-och-middag",
+        "it": "pranzo-e-cena",
+        "el": "mesimeriano-kai-deipno"
+      },
+      "image": "/assets/renderings/innen-2-1600.webp",
+      "imageVis": true,
+      "title": {
+        "en": "Lunch & dinner",
+        "de": "Mittag- & Abendessen"
+      },
+      "card": {
+        "en": "Lunch Thursday to Sunday, dinner every day.",
+        "de": "Mittags Donnerstag bis Sonntag, abends täglich."
+      },
+      "seo": {
+        "en": {
+          "title": "Lunch & dinner in Santa Ponsa | KALIMERA",
+          "description": "Lunch from Thursday to Sunday from 12:30 and dinner every day: Greek-Mediterranean cuisine at KALIMERA in Santa Ponsa, Mallorca."
+        },
+        "de": {
+          "title": "Mittag- & Abendessen in Santa Ponsa | KALIMERA",
+          "description": "Mittagessen Donnerstag bis Sonntag ab 12:30 Uhr, Abendessen täglich: griechisch-mediterrane Küche im KALIMERA in Santa Ponsa, Mallorca."
+        }
+      },
+      "lead": {
+        "en": "A light lunch after the beach or a long dinner into the night: KALIMERA is open daily – for lunch from Thursday to Sunday and in the evening every day.",
+        "de": "Ein leichtes Mittagessen nach dem Strand oder ein langes Abendessen bis in die Nacht: Das KALIMERA ist täglich geöffnet – mittags von Donnerstag bis Sonntag und abends jeden Tag."
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "Lunch",
+            "de": "Mittagessen"
+          },
+          "p": {
+            "en": "Thursday to Sunday from 12:30: a gyros pita, a Greek salad or a few mezedes – ideal after a morning on the beach of Santa Ponsa.",
+            "de": "Donnerstag bis Sonntag ab 12:30 Uhr: eine Gyros Pita, ein griechischer Salat oder ein paar Mezedes – ideal nach einem Vormittag am Strand von Santa Ponsa."
+          }
+        },
+        {
+          "h": {
+            "en": "Dinner",
+            "de": "Abendessen"
+          },
+          "p": {
+            "en": "Every evening: grill and fish, dishes from the oven such as moussaka and pastitsio, and dishes to share with a glass of wine.",
+            "de": "Jeden Abend: Grill und Fisch, Ofengerichte wie Moussaka und Pastitsio sowie Gerichte zum Teilen mit einem Glas Wein."
+          }
+        }
+      ],
+      "showHours": true
+    },
+    {
+      "key": "visit",
+      "slugs": {
+        "en": "visit",
+        "de": "besuch",
+        "es": "visita",
+        "fr": "visite",
+        "sv": "besok",
+        "it": "visita",
+        "el": "episkepsi"
+      },
+      "image": "/assets/renderings/aussen-1600.webp",
+      "imageVis": true,
+      "nav": {
+        "en": "Visit",
+        "de": "Besuch"
+      },
+      "title": {
+        "en": "Visit Santa Ponsa",
+        "de": "Besuch in Santa Ponsa"
+      },
+      "seo": {
+        "en": {
+          "title": "Visit Santa Ponsa – day trips, getting here, Calvià | KALIMERA",
+          "description": "Tips for your visit: day trip from Palma to Santa Ponsa, getting here by car or bus, beaches, cafés and the municipality of Calvià."
+        },
+        "de": {
+          "title": "Besuch in Santa Ponsa – Ausflüge, Anreise, Calvià | KALIMERA",
+          "description": "Tipps für Ihren Besuch: Tagesausflug von Palma nach Santa Ponsa, Anreise mit Auto oder Bus, Strände, Cafés und die Gemeinde Calvià."
+        }
+      },
+      "lead": {
+        "en": "Santa Ponsa lies in the south-west of Mallorca, about 20 kilometres from Palma. Here you will find everything for a great day: how to get here, what to see and where to eat.",
+        "de": "Santa Ponsa liegt im Südwesten Mallorcas, etwa 20 Kilometer von Palma entfernt. Hier finden Sie alles für einen gelungenen Tag: Anreise, Sehenswertes und wo man gut isst."
+      }
+    },
+    {
+      "key": "visit-daytrip",
+      "group": "visit",
+      "slugs": {
+        "en": "day-trip-from-palma",
+        "de": "tagesausflug-ab-palma",
+        "es": "excursion-desde-palma",
+        "fr": "excursion-depuis-palma",
+        "sv": "dagsutflykt-fran-palma",
+        "it": "gita-da-palma",
+        "el": "ekdromi-apo-palma"
+      },
+      "image": "/assets/renderings/terrasse-1-1600.webp",
+      "imageVis": true,
+      "title": {
+        "en": "Day trip from Palma to Santa Ponsa",
+        "de": "Tagesausflug ab Palma nach Santa Ponsa"
+      },
+      "card": {
+        "en": "Beach, history and a Greek lunch – a day plan.",
+        "de": "Strand, Geschichte und griechisches Mittagessen – ein Tagesplan."
+      },
+      "seo": {
+        "en": {
+          "title": "Day trip from Palma to Santa Ponsa – tips & plan | KALIMERA",
+          "description": "How to spend a day in Santa Ponsa from Palma: beach, the Creu de la Conquesta, the marina, lunch and sunset – with travel tips."
+        },
+        "de": {
+          "title": "Tagesausflug von Palma nach Santa Ponsa – Tipps & Plan | KALIMERA",
+          "description": "So verbringen Sie einen Tag in Santa Ponsa ab Palma: Strand, Creu de la Conquesta, Hafen, Mittagessen und Sonnenuntergang – mit Anreisetipps."
+        }
+      },
+      "lead": {
+        "en": "Santa Ponsa is close enough to Palma for a spontaneous trip and different enough to feel like a holiday within the holiday. Our suggestion for a relaxed day:",
+        "de": "Santa Ponsa liegt nah genug an Palma für einen spontanen Ausflug – und ist doch anders genug, um sich wie Urlaub im Urlaub anzufühlen. Unser Vorschlag für einen entspannten Tag:"
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "Morning: the bay",
+            "de": "Vormittag: die Bucht"
+          },
+          "p": {
+            "en": "Arrive by car (about 20 minutes on the Ma-1) or by bus and start on the wide sandy beach of Santa Ponsa with its calm, clear water.",
+            "de": "Anreise mit dem Auto (etwa 20 Minuten über die Ma-1) oder mit dem Bus, dann ab an den breiten Sandstrand von Santa Ponsa mit seinem ruhigen, klaren Wasser."
+          }
+        },
+        {
+          "h": {
+            "en": "Midday: history and lunch",
+            "de": "Mittag: Geschichte und Mittagessen"
+          },
+          "p": {
+            "en": "Walk to the Creu de la Conquesta, the stone cross that commemorates the landing of King James I in 1229 – the beginning of the Christian conquest of Mallorca. Then lunch at KALIMERA (Thursday to Sunday from 12:30).",
+            "de": "Spaziergang zur Creu de la Conquesta, dem Steinkreuz, das an die Landung König Jakobs I. im Jahr 1229 erinnert – den Beginn der christlichen Eroberung Mallorcas. Danach Mittagessen im KALIMERA (Donnerstag bis Sonntag ab 12:30 Uhr)."
+          }
+        },
+        {
+          "h": {
+            "en": "Afternoon and evening",
+            "de": "Nachmittag und Abend"
+          },
+          "p": {
+            "en": "Stroll around the marina, visit the archaeological park Puig de Na Morisca or relax at the beach. In the evening: dinner on our terrace before heading back to Palma.",
+            "de": "Bummel am Yachthafen, Besuch des archäologischen Parks Puig de Na Morisca oder einfach Strandzeit. Abends: Essen auf unserer Terrasse, bevor es zurück nach Palma geht."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "q": {
+            "en": "How long does it take from Palma to Santa Ponsa?",
+            "de": "Wie lange fährt man von Palma nach Santa Ponsa?"
+          },
+          "a": {
+            "en": "By car about 20 minutes via the Ma-1 motorway; by bus usually 30 to 45 minutes, depending on the line.",
+            "de": "Mit dem Auto etwa 20 Minuten über die Autobahn Ma-1, mit dem Bus meist 30 bis 45 Minuten, je nach Linie."
+          }
+        },
+        {
+          "q": {
+            "en": "Is Santa Ponsa worth a day trip?",
+            "de": "Lohnt sich ein Tagesausflug nach Santa Ponsa?"
+          },
+          "a": {
+            "en": "Yes – beach, history, marina, nature and good food are all within walking distance.",
+            "de": "Ja – Strand, Geschichte, Hafen, Natur und gutes Essen liegen nah beieinander."
+          }
+        }
+      ]
+    },
+    {
+      "key": "visit-santa-ponsa",
+      "group": "visit",
+      "slugs": {
+        "en": "santa-ponsa",
+        "de": "santa-ponsa",
+        "es": "santa-ponsa",
+        "fr": "santa-ponsa",
+        "sv": "santa-ponsa",
+        "it": "santa-ponsa",
+        "el": "santa-ponsa"
+      },
+      "image": "/assets/renderings/aussen-1600.webp",
+      "imageVis": true,
+      "title": {
+        "en": "Discover Santa Ponsa: beaches, cafés & where to eat",
+        "de": "Santa Ponsa entdecken: Strände, Cafés & wo man gut isst"
+      },
+      "card": {
+        "en": "Beaches, marina, cafés – and where to eat well.",
+        "de": "Strände, Hafen, Cafés – und wo man gut isst."
+      },
+      "seo": {
+        "en": {
+          "title": "Santa Ponsa guide – beaches, cafés & where to eat | KALIMERA",
+          "description": "Santa Ponsa (Santa Ponça) in Calvià, Mallorca: beaches, the Malgrats islands, golf, marina, cafés and where to eat Greek food."
+        },
+        "de": {
+          "title": "Santa Ponsa – Strände, Cafés & wo man gut isst | KALIMERA",
+          "description": "Santa Ponsa (Santa Ponça) in Calvià, Mallorca: Strände, die Malgrats-Inseln, Golf, Yachthafen, Cafés und wo man griechisch isst."
+        }
+      },
+      "lead": {
+        "en": "Santa Ponsa (Catalan: Santa Ponça) is one of the best-known places on Mallorca's south-west coast – with a wide bay, turquoise water, green hills and a lively promenade.",
+        "de": "Santa Ponsa (katalanisch: Santa Ponça) gehört zu den bekanntesten Orten an Mallorcas Südwestküste – mit weiter Bucht, türkisfarbenem Wasser, grünen Hügeln und lebhafter Promenade."
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "Beaches",
+            "de": "Strände"
+          },
+          "p": {
+            "en": "The main beach of Santa Ponsa is one of the most beautiful on the island: fine sand, shallow water and ideal for families. Smaller coves nearby invite you to snorkel, and offshore lie the small Malgrats islands.",
+            "de": "Der Hauptstrand von Santa Ponsa gehört zu den schönsten der Insel: feiner Sand, flaches Wasser, ideal für Familien. Kleinere Buchten in der Nähe laden zum Schnorcheln ein, vor der Küste liegen die kleinen Malgrats-Inseln."
+          }
+        },
+        {
+          "h": {
+            "en": "Sights & activities",
+            "de": "Sehenswertes & Aktivitäten"
+          },
+          "p": {
+            "en": "The Creu de la Conquesta, the archaeological park Puig de Na Morisca, the marina, golf courses and hiking trails in the hills around the bay.",
+            "de": "Die Creu de la Conquesta, der archäologische Park Puig de Na Morisca, der Yachthafen, Golfplätze und Wanderwege in den Hügeln rund um die Bucht."
+          }
+        },
+        {
+          "h": {
+            "en": "Cafés & where to eat",
+            "de": "Cafés & wo man gut isst"
+          },
+          "p": {
+            "en": "Along the beach and in the centre you will find cafés, bars and restaurants from Mallorcan to international. For Greek soul and Mediterranean cuisine – with grill, mezedes and a terrace – visit us at KALIMERA.",
+            "de": "Am Strand und im Zentrum finden Sie Cafés, Bars und Restaurants von mallorquinisch bis international. Für griechische Seele und mediterrane Küche – mit Grill, Mezedes und Terrasse – besuchen Sie uns im KALIMERA."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "q": {
+            "en": "Santa Ponsa or Santa Ponça?",
+            "de": "Santa Ponsa oder Santa Ponça?"
+          },
+          "a": {
+            "en": "Both are correct: Santa Ponça is the official Catalan name, Santa Ponsa the common Spanish spelling.",
+            "de": "Beides ist richtig: Santa Ponça ist der offizielle katalanische Name, Santa Ponsa die verbreitete spanische Schreibweise."
+          }
+        },
+        {
+          "q": {
+            "en": "Is Santa Ponsa suitable for families?",
+            "de": "Ist Santa Ponsa für Familien geeignet?"
+          },
+          "a": {
+            "en": "Yes – the shallow beach, the promenade and many restaurants make it popular with families.",
+            "de": "Ja – der flache Strand, die Promenade und viele Restaurants machen den Ort bei Familien beliebt."
+          }
+        }
+      ]
+    },
+    {
+      "key": "visit-getting-here",
+      "group": "visit",
+      "slugs": {
+        "en": "getting-here",
+        "de": "anreise",
+        "es": "como-llegar",
+        "fr": "acces",
+        "sv": "hitta-hit",
+        "it": "come-arrivare",
+        "el": "prosvasi"
+      },
+      "image": "/assets/renderings/aussen-1600.webp",
+      "imageVis": true,
+      "title": {
+        "en": "Getting here: car, bus & airport",
+        "de": "Anreise: Auto, Bus & Flughafen"
+      },
+      "card": {
+        "en": "From Palma by car or bus – and onwards.",
+        "de": "Von Palma mit Auto oder Bus – und weiter."
+      },
+      "seo": {
+        "en": {
+          "title": "From Palma to Santa Ponsa by car or bus | KALIMERA",
+          "description": "How to get from Palma or the airport to Santa Ponsa: by car via the Ma-1, by TIB bus or taxi – and where to go next."
+        },
+        "de": {
+          "title": "Von Palma nach Santa Ponsa mit Auto oder Bus | KALIMERA",
+          "description": "So kommen Sie von Palma oder vom Flughafen nach Santa Ponsa: mit dem Auto über die Ma-1, mit dem TIB-Bus oder Taxi – und wohin es weitergeht."
+        }
+      },
+      "lead": {
+        "en": "KALIMERA is located in Santa Ponsa, Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià). This is how you get here:",
+        "de": "Das KALIMERA liegt in Santa Ponsa, Puig de Massanella, Local 4-6, 07180 Santa Ponsa (Calvià). So kommen Sie zu uns:"
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "By car",
+            "de": "Mit dem Auto"
+          },
+          "p": {
+            "en": "From Palma take the Ma-1 motorway west towards Andratx and leave at the Santa Ponsa exit – about 20 kilometres or 20 minutes. From Palma airport it is about 30 to 35 minutes via the Ma-19/Ma-20 and Ma-1. Plenty of free parking is available 50 to 100 metres from the restaurant.",
+            "de": "Von Palma auf der Autobahn Ma-1 Richtung Westen (Andratx) bis zur Ausfahrt Santa Ponsa – etwa 20 Kilometer bzw. 20 Minuten. Vom Flughafen Palma sind es über Ma-19/Ma-20 und Ma-1 etwa 30 bis 35 Minuten. Kostenlose Parkplätze gibt es reichlich, nur 50 bis 100 Meter vom Restaurant entfernt."
+          }
+        },
+        {
+          "h": {
+            "en": "By bus",
+            "de": "Mit dem Bus"
+          },
+          "p": {
+            "en": "The TIB public buses connect Palma (Estació Intermodal at Plaça d'Espanya) with Santa Ponsa several times an hour in high season; the journey takes about 30 to 45 minutes. Current lines and timetables: tib.org.",
+            "de": "Die öffentlichen TIB-Busse verbinden Palma (Estació Intermodal an der Plaça d'Espanya) in der Hauptsaison mehrmals pro Stunde mit Santa Ponsa; die Fahrt dauert etwa 30 bis 45 Minuten. Aktuelle Linien und Fahrpläne: tib.org."
+          }
+        },
+        {
+          "h": {
+            "en": "By taxi",
+            "de": "Mit dem Taxi"
+          },
+          "p": {
+            "en": "Taxis are available in Palma and at the airport. The ride to Santa Ponsa takes about 20 to 30 minutes.",
+            "de": "Taxis gibt es in Palma und am Flughafen. Die Fahrt nach Santa Ponsa dauert etwa 20 bis 30 Minuten."
+          }
+        },
+        {
+          "h": {
+            "en": "Where to go next",
+            "de": "Wohin es weitergeht"
+          },
+          "p": {
+            "en": "From Santa Ponsa it is easy to continue to Peguera, Camp de Mar, Port d'Andratx and Sant Elm with a view of the island of Sa Dragonera – or into the Serra de Tramuntana mountains.",
+            "de": "Von Santa Ponsa geht es leicht weiter nach Peguera, Camp de Mar, Port d'Andratx und Sant Elm mit Blick auf die Insel Sa Dragonera – oder in die Berge der Serra de Tramuntana."
+          }
+        }
+      ],
+      "faq": [
+        {
+          "q": {
+            "en": "Can I get from Palma to Santa Ponsa by bus?",
+            "de": "Kann man mit dem Bus von Palma nach Santa Ponsa fahren?"
+          },
+          "a": {
+            "en": "Yes, TIB buses run regularly from Palma's Estació Intermodal. Check tib.org for current timetables.",
+            "de": "Ja, TIB-Busse fahren regelmäßig ab der Estació Intermodal in Palma. Aktuelle Fahrpläne finden Sie auf tib.org."
+          }
+        },
+        {
+          "q": {
+            "en": "Is there parking near the restaurant?",
+            "de": "Gibt es Parkplätze in der Nähe?"
+          },
+          "a": {
+            "en": "Yes – there are plenty of free parking spaces just 50 to 100 metres from the restaurant.",
+            "de": "Ja – nur 50 bis 100 Meter vom Restaurant entfernt gibt es zahlreiche kostenlose Parkplätze."
+          }
+        }
+      ],
+      "showMap": true
+    },
+    {
+      "key": "visit-calvia",
+      "group": "visit",
+      "slugs": {
+        "en": "calvia",
+        "de": "calvia",
+        "es": "calvia",
+        "fr": "calvia",
+        "sv": "calvia",
+        "it": "calvia",
+        "el": "calvia"
+      },
+      "image": "/assets/renderings/terrasse-2-1600.webp",
+      "imageVis": true,
+      "title": {
+        "en": "Calvià & the south-west of Mallorca",
+        "de": "Calvià & der Südwesten Mallorcas"
+      },
+      "card": {
+        "en": "Villages, coves and mountains around Santa Ponsa.",
+        "de": "Dörfer, Buchten und Berge rund um Santa Ponsa."
+      },
+      "seo": {
+        "en": {
+          "title": "Calvià, Mallorca – villages, beaches & tips | KALIMERA Santa Ponsa",
+          "description": "The municipality of Calvià in south-west Mallorca: Santa Ponsa, Peguera, Palmanova, Portals, Calvià Vila and Es Capdellà – tips for exploring."
+        },
+        "de": {
+          "title": "Calvià, Mallorca – Orte, Strände & Tipps | KALIMERA Santa Ponsa",
+          "description": "Die Gemeinde Calvià im Südwesten Mallorcas: Santa Ponsa, Peguera, Palmanova, Portals, Calvià Vila und Es Capdellà – Tipps für Entdecker."
+        }
+      },
+      "lead": {
+        "en": "Santa Ponsa belongs to the municipality of Calvià, which stretches from the bay of Palma to the foothills of the Serra de Tramuntana – with lively coastal towns, quiet coves and traditional inland villages.",
+        "de": "Santa Ponsa gehört zur Gemeinde Calvià, die sich von der Bucht von Palma bis zu den Ausläufern der Serra de Tramuntana erstreckt – mit lebhaften Küstenorten, stillen Buchten und traditionellen Dörfern im Inland."
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "Along the coast",
+            "de": "Entlang der Küste"
+          },
+          "p": {
+            "en": "Portals Nous with the marina of Puerto Portals, Palmanova, Santa Ponsa, Peguera and Camp de Mar – each with its own beaches and atmosphere.",
+            "de": "Portals Nous mit dem Yachthafen Puerto Portals, Palmanova, Santa Ponsa, Peguera und Camp de Mar – jeder Ort mit eigenen Stränden und eigener Atmosphäre."
+          }
+        },
+        {
+          "h": {
+            "en": "Inland",
+            "de": "Im Inland"
+          },
+          "p": {
+            "en": "The village of Calvià with its church of Sant Joan Baptista and the small village of Es Capdellà show the quiet, traditional side of the municipality – surrounded by almond and olive trees.",
+            "de": "Das Dorf Calvià mit seiner Kirche Sant Joan Baptista und das kleine Es Capdellà zeigen die ruhige, traditionelle Seite der Gemeinde – umgeben von Mandel- und Olivenbäumen."
+          }
+        },
+        {
+          "h": {
+            "en": "Mallorca – the island",
+            "de": "Mallorca – die Insel"
+          },
+          "p": {
+            "en": "Mallorca is the largest of the Balearic Islands and one of Spain's most popular holiday destinations – known for its impressive coastline, crystal-clear water and charming villages, its beaches, nightlife, rich cultural heritage and outstanding gastronomy.",
+            "de": "Mallorca ist die größte der Balearischen Inseln und eines der beliebtesten Urlaubsziele Spaniens – bekannt für seine beeindruckende Küste, kristallklares Wasser und charmante Dörfer, für Strände, Nachtleben, reiches kulturelles Erbe und außergewöhnliche Gastronomie."
+          }
+        }
+      ]
+    },
+    {
+      "key": "about",
+      "slugs": {
+        "en": "about-us",
+        "de": "ueber-uns",
+        "es": "sobre-nosotros",
+        "fr": "a-propos",
+        "sv": "om-oss",
+        "it": "chi-siamo",
+        "el": "schetika"
+      },
+      "image": "/assets/renderings/bar-1600.webp",
+      "imageVis": true,
+      "nav": {
+        "en": "About us",
+        "de": "Über uns"
+      },
+      "title": {
+        "en": "About KALIMERA",
+        "de": "Über KALIMERA"
+      },
+      "seo": {
+        "en": {
+          "title": "About us – Greek restaurant KALIMERA in Santa Ponsa",
+          "description": "KALIMERA – Greek Soul & Mediterranean Kitchen in Santa Ponsa, Mallorca: our idea, our Greek head chef and our opening on 7 March 2027."
+        },
+        "de": {
+          "title": "Über uns – griechisches Restaurant KALIMERA in Santa Ponsa",
+          "description": "KALIMERA – Greek Soul & Mediterranean Kitchen in Santa Ponsa, Mallorca: unsere Idee, unser Küchenchef aus Griechenland und unsere Eröffnung am 7. März 2027."
+        }
+      },
+      "lead": {
+        "en": "Kalimera means “good morning” in Greek – a greeting full of warmth and optimism. That is exactly the spirit we want to bring to Santa Ponsa.",
+        "de": "Kalimera bedeutet auf Griechisch „Guten Morgen“ – ein Gruß voller Wärme und Zuversicht. Genau diesen Geist möchten wir nach Santa Ponsa bringen."
+      },
+      "sections": [
+        {
+          "h": {
+            "en": "Our idea",
+            "de": "Unsere Idee"
+          },
+          "p": {
+            "en": "Greek soul and Mediterranean kitchen in the south-west of Mallorca: honest dishes, fresh ingredients, generous hospitality and a place where guests feel at home – whether for a quick lunch, a takeaway or a long evening with friends.",
+            "de": "Griechische Seele und mediterrane Küche im Südwesten Mallorcas: ehrliche Gerichte, frische Zutaten, herzliche Gastfreundschaft und ein Ort, an dem sich Gäste zu Hause fühlen – ob beim schnellen Mittagessen, zum Mitnehmen oder an einem langen Abend mit Freunden."
+          }
+        },
+        {
+          "h": {
+            "en": "Our kitchen",
+            "de": "Unsere Küche"
+          },
+          "p": {
+            "en": "Our head chef comes from Greece and brings the recipes and techniques of his homeland to Mallorca: from mezedes to grill classics and dishes from the oven, everything is freshly prepared.",
+            "de": "Unser Küchenchef kommt aus Griechenland und bringt die Rezepte und Techniken seiner Heimat nach Mallorca: von Mezedes über Grillklassiker bis zu Ofengerichten wird alles frisch zubereitet."
+          }
+        },
+        {
+          "h": {
+            "en": "Our restaurant",
+            "de": "Unser Restaurant"
+          },
+          "p": {
+            "en": "Warm wood, green tones, rattan lamps and a terrace with olive trees – the design was created by Moysig Design. We open on 7 March 2027 and are then open daily.",
+            "de": "Warmes Holz, grüne Töne, Rattanleuchten und eine Terrasse mit Olivenbäumen – das Design stammt von Moysig Design. Wir eröffnen am 7. März 2027 und sind dann täglich für Sie da."
+          }
+        }
+      ],
+      "showHours": true
+    }
+  ]
+}
