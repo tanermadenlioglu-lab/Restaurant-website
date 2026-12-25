@@ -27,6 +27,8 @@ Rules built in:
 - An opening day with `"closes": null` is displayed as "from 17:00" and left **out** of the JSON-LD.
 - Menu translations fall back to English. While `categories` is empty, a "menu coming soon" note is shown.
 - `"preview": true` → `noindex` on every page, `robots.txt` blocks everything, preview banner visible. Set to `false` only at launch.
+- `"indexPages"` → only these pages may appear in Google (e.g. ["home", "contact"]); all others get `noindex` and are left out of the sitemap. Without the line every page is open (current state).
+- While `"placeholder": true` in `content/menu.json`, the sample menu is hidden outside preview mode and "menu is being finalised" is shown instead.
 
 A Git-based CMS with preview (e.g. Decap CMS or TinaCMS) can be connected to `content/` later. The JSON structure is ready for it.
 

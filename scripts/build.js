@@ -18,6 +18,9 @@ const CP = read('content/pages.json').pages;
 const CPK = Object.fromEntries(CP.map((p) => [p.key, p]));
 for (const l of LANGS) for (const p of CP) T[l].slugs[p.key] = p.key === 'about' || !p.group ? p.slugs[l] : `${CPK[p.group].slugs[l]}/${p.slugs[l]}`;
 const PAGES = ['home', 'menu', 'contact', ...CP.map((p) => p.key), 'imprint', 'privacy'];
+// Pages search engines may show. Without 'indexPages' in site.json: all pages. Preview blocks everything.
+const indexable = (page) => !site.preview && (!site.indexPages || site.indexPages.includes(page));
+const openingText = (lang) => site.showOpeningNotice ? T[lang].hero.opening.replace('{date}', fmtDate(site.openingDate, lang)) : '';
 const DAY_CODES = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
 const base = site.baseUrl.replace(/\/$/, '');
 
@@ -43,7 +46,7 @@ function hoursTable(lang) {
   }).join('');
   const special = hours.special.length ? `<h3>${esc(t.hours.special)}</h3><ul class="special">${hours.special.map((s) =>
     `<li><time datetime="${s.date}">${esc(fmtDate(s.date, lang))}</time>: ${esc(s.opens && s.closes ? `${s.opens}–${s.closes}` : '')} ${esc(loc(s.note, lang))}</li>`).join('')}</ul>` : '';
-  return `<p>${esc(t.hours.intro)}</p><table class="hours">${rows}</table>${special}`;
+  return `<p>${esc(openingText(lang) || t.hours.intro)}</p><table class="hours">${rows}</table>${special}`;
 }
 
 function waButtons(lang) {
@@ -67,7 +70,8 @@ function contactBlock(lang) {
 function menuItems(lang, onlyFeatured) {
   const t = T[lang];
   const cats = menu.categories.map((c) => ({ ...c, items: c.items.filter((i) => !onlyFeatured || i.featured) })).filter((c) => c.items.length);
-  if (!cats.length) return `<p class="pending">${esc(t.menuPending)}</p>`;
+  // The placeholder menu (sample dishes, prices, allergens) is only ever shown in preview mode.
+  if (!cats.length || (menu.placeholder && !site.preview)) return `<p class="pending">${esc(t.menuPending)}</p>`;
   return (menu.placeholder ? `<p class="sample-note">${esc(t.sampleMenu)}</p>` : '') + cats.map((c) => `<section class="menu-cat"><h${onlyFeatured ? 3 : 2}>${esc(loc(c.title, lang))}</h${onlyFeatured ? 3 : 2}><ul class="dishes">${c.items.map((i) => {
     const al = (i.allergens || []).map((n) => t.allergens[n - 1]).filter(Boolean);
     const img = i.image
@@ -153,7 +157,7 @@ function menuBody(lang) {
   return `<section class="wrap"><h1>${esc(t.nav.menu)}</h1>
 <p><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.nav.reserve)}</a>${site.menuPdf ? ` <a class="btn ghost" href="${esc(site.menuPdf)}">${esc(t.pdf)}</a>` : ''}</p>
 ${menuItems(lang, false)}
-${menu.categories.length ? `<details class="legend"><summary>${esc(t.allergensTitle)}</summary><ol>${t.allergens.map((a) => `<li>${esc(a)}</li>`).join('')}</ol></details>` : ''}
+${menu.categories.length && (!menu.placeholder || site.preview) ? `<details class="legend"><summary>${esc(t.allergensTitle)}</summary><ol>${t.allergens.map((a) => `<li>${esc(a)}</li>`).join('')}</ol></details>` : ''}
 <h2>${esc(t.takeaway.title)}</h2><p>${esc(t.takeaway.text)} <strong>${esc(t.takeaway.note)}</strong></p>${waButtons(lang)}</section>`;
 }
 
@@ -187,7 +191,7 @@ function jsonLd(lang) {
     servesCuisine: ['Greek', 'Mediterranean'],
     address: { '@type': 'PostalAddress', streetAddress: a.street || undefined, postalCode: a.postalCode || undefined, addressLocality: a.locality, addressRegion: 'Illes Balears', addressCountry: a.country },
     areaServed: `${a.locality} / ${a.localityAlt}, ${a.municipality}, Mallorca`,
-    hasMenu: `${base}${urlOf(lang, 'menu')}`,
+    hasMenu: menu.placeholder ? undefined : `${base}${urlOf(lang, 'menu')}`,
     acceptsReservations: site.restooUrl || undefined,
     telephone: site.phone || undefined, email: site.email || undefined,
     geo: site.geo ? { '@type': 'GeoCoordinates', latitude: site.geo.lat, longitude: site.geo.lng } : undefined,
@@ -224,7 +228,7 @@ if(l!=='en'&&S.indexOf(l)>-1)location.replace('/'+l+'/');})();</script>` : '';
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(seo.title)}</title>
 <meta name="description" content="${esc(seo.description)}">
-${site.preview ? '<meta name="robots" content="noindex, nofollow">\n' : ''}<link rel="canonical" href="${canonical}">
+${site.preview ? '<meta name="robots" content="noindex, nofollow">\n' : indexable(page) ? '' : '<meta name="robots" content="noindex, follow">\n'}<link rel="canonical" href="${canonical}">
 ${alternates}
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="${esc(seo.title)}">
@@ -233,12 +237,12 @@ ${alternates}
 <meta property="og:locale" content="${t.locale}">
 <meta name="theme-color" content="#2f4a3a">
 <link rel="preload" href="/assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=2">
+<link rel="stylesheet" href="/assets/style.css?v=3">
 ${page === 'home' || page === 'contact' ? `<script type="application/ld+json">${jsonLd(lang)}</script>\n` : ''}${detect}
 </head>
 <body>
 <a class="skip" href="#main">${esc(t.skip)}</a>
-${site.preview ? `<div class="preview-banner" role="note">${esc(t.previewBanner)}</div>` : ''}
+${site.preview ? `<div class="preview-banner" role="note">${esc(t.previewBanner)}</div>` : openingText(lang) ? `<div class="preview-banner opening-banner" role="note">${esc(openingText(lang))}</div>` : ''}
 <header class="site-header"><div class="bar">
 <a class="logo" href="${urlOf(lang, 'home')}">${esc(site.name)}</a>
 <nav aria-label="Main"><ul class="nav">${nav}</ul></nav>
@@ -280,7 +284,7 @@ fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${LANGS.flatMap((lang) => PAGES.map((page) => `<url><loc>${base}${urlOf(lang, page)}</loc>
+${LANGS.flatMap((lang) => PAGES.filter((p) => site.preview || indexable(p)).map((page) => `<url><loc>${base}${urlOf(lang, page)}</loc>
 ${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${base}${urlOf(l, page)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${base}${page === 'home' ? '/' : urlOf('en', page)}"/></url>`)).join('\n')}
 </urlset>
 `;
