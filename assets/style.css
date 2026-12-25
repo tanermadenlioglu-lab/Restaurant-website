@@ -179,3 +179,12 @@ body { font-weight: 400; letter-spacing: .005em; }
 .cta-band { text-align: center; }
 .area h3 { font-size: 1.5rem; margin: .5rem 0 .3rem; }
 @media (max-width: 760px) { .nav { flex-wrap: wrap; justify-content: flex-start; gap: .3rem .9rem; } .page-hero { min-height: 20rem; } }
+
+/* dropdown sub-navigation */
+.nav .has-sub { position: relative; }
+.nav .has-sub > a span { font-size: .7em; color: var(--cappuccino); }
+.nav .sub { display: none; position: absolute; left: -1rem; top: 100%; list-style: none; margin: 0; padding: .5rem; min-width: 17rem; background: #fff; border: 1px solid var(--latte); border-radius: .7rem; box-shadow: 0 12px 28px rgba(0,0,0,.12); z-index: 30; }
+.nav .has-sub:hover .sub, .nav .has-sub:focus-within .sub { display: block; }
+.nav .sub a { display: block; padding: .5rem .8rem; border-radius: .4rem; border: 0; }
+.nav .sub a:hover { background: var(--cream); transform: none; }
+@media (max-width: 760px) { .nav .sub { display: none !important; } }

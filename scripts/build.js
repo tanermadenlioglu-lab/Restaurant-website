@@ -114,8 +114,6 @@ ${cardGrid(lang, 'experiences')}
 <section class="wrap" id="takeaway"${sil('takeaway')}><h2>${esc(t.takeaway.title)}</h2><p>${esc(t.takeaway.text)}</p><p><strong>${esc(t.takeaway.note)}</strong></p>${waButtons(lang)}</section>
 <section class="wrap grid2"${sil('contact')}><div><h2>${esc(t.hours.title)}</h2>${hoursTable(lang)}</div><div><h2>${esc(t.contact.title)}</h2>${contactBlock(lang)}<p><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.nav.reserve)}</a></p></div></section>
 <section class="wrap">${mapBlock(lang)}</section>
-<section class="wrap area"><h2>${esc(loc(HOME.area.title, lang))}</h2><div class="grid2">${HOME.area.blocks.map((b) => `<div><h3>${esc(loc(b.h, lang))}</h3><p>${esc(loc(b.p, lang))}</p></div>`).join('')}</div>
-<p><a class="btn ghost" href="${urlOf(lang, 'visit')}">${esc(loc(CPK.visit.nav, lang))} →</a></p></section>
 ${faqBlock(lang, loc(HOME.faq.title, lang), HOME.faq.items)}`;
 }
 
@@ -209,7 +207,8 @@ function layout(lang, page, { isRoot = false } = {}) {
     + `\n<link rel="alternate" hreflang="x-default" href="${base}${page === 'home' ? '/' : urlOf('en', page)}">`;
   const navLabel = (p) => t.nav[p] || loc(CPK[p].nav, lang);
   const cur = CPK[page] && CPK[page].group ? CPK[page].group : page;
-  const nav = ['home', 'menu', 'experiences', 'visit', 'about', 'contact'].map((p) => `<li><a href="${urlOf(lang, p)}"${p === cur ? ' aria-current="page"' : ''}>${esc(navLabel(p))}</a></li>`).join('');
+  const sub = (p) => { const kids = CP.filter((c) => c.group === p); return kids.length ? `<ul class="sub">${kids.map((c) => `<li><a href="${urlOf(lang, c.key)}"${c.key === page ? ' aria-current="page"' : ''}>${esc(loc(c.title, lang))}</a></li>`).join('')}</ul>` : ''; };
+  const nav = ['home', 'menu', 'experiences', 'visit', 'about', 'contact'].map((p) => `<li${sub(p) ? ' class="has-sub"' : ''}><a href="${urlOf(lang, p)}"${p === cur ? ' aria-current="page"' : ''}>${esc(navLabel(p))}${sub(p) ? ' <span aria-hidden="true">▾</span>' : ''}</a>${sub(p)}</li>`).join('');
   const langLinks = LANGS.map((l) => `<li><a href="${urlOf(l, page)}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${l.toUpperCase()} · ${esc(T[l].langName)}</a></li>`).join('');
   const detect = isRoot ? `<script>(function(){var S=${JSON.stringify(LANGS)},l;try{l=localStorage.getItem('kalimera-lang')}catch(e){}
 if(!l){var n=((navigator.languages&&navigator.languages[0])||navigator.language||'en').slice(0,2).toLowerCase();l=S.indexOf(n)>-1?n:'en'}
