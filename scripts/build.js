@@ -14,6 +14,7 @@ const menu = read('content/menu.json');
 const LANGS = ['en', 'es', 'de', 'fr', 'sv', 'it', 'el'];
 const T = Object.fromEntries(LANGS.map((l) => [l, read(`content/i18n/${l}.json`)]));
 const HOME = read('content/home.json');
+const privacy = read('content/privacy.json');
 const CP = read('content/pages.json').pages;
 const CPK = Object.fromEntries(CP.map((p) => [p.key, p]));
 for (const l of LANGS) for (const p of CP) T[l].slugs[p.key] = p.key === 'about' || !p.group ? p.slugs[l] : `${CPK[p.group].slugs[l]}/${p.slugs[l]}`;
@@ -176,6 +177,13 @@ const legalBody = (kind) => (lang) => {
     const tel = o.phone ? `<br>${esc(t.contact.phone)}: <a href="tel:${esc(o.phone.replace(/[^\d+]/g, ''))}">${esc(o.phone)}</a>` : '';
     const mail = site.email ? `<br>${esc(t.contact.email)}: <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>` : '';
     return `<section class="wrap"><h1>${esc(t.legal.imprintTitle)}</h1><p><strong>${esc(o.legalName)}</strong><br>${esc(o.address || '')}<br>${esc(o.taxId || '')}${tel}${mail}</p><p>${esc(t.legal.imprintBrand.replace('{name}', site.name))}</p></section>`;
+  }
+  const pol = kind === 'privacy' && privacy[lang];
+  if (pol && o.legalName) {
+    const vars = { company: o.legalName, taxId: o.taxId, address: o.address, email: site.email, phone: o.phone };
+    const fill = (x) => esc(x.replace(/\{(\w+)\}/g, (m, k) => vars[k] || m));
+    const secs = pol.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((x) => `<p>${fill(x)}</p>`).join('')}`).join('\n');
+    return `<section class="wrap legal"><h1>${esc(t.legal.privacyTitle)}</h1>${secs}<p>${esc(pol.updatedLabel)}: ${esc(fmtDate(privacy.updated, lang))}</p></section>`;
   }
   return `<section class="wrap"><h1>${esc(t.legal[kind + 'Title'])}</h1><p>${esc(t.legal[kind + 'Text'])}</p></section>`;
 };
