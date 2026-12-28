@@ -14,6 +14,7 @@ const menu = read('content/menu.json');
 const LANGS = ['en', 'es', 'de', 'fr', 'sv', 'it', 'el'];
 const T = Object.fromEntries(LANGS.map((l) => [l, read(`content/i18n/${l}.json`)]));
 const HOME = read('content/home.json');
+const privacy = read('content/privacy.json');
 const CP = read('content/pages.json').pages;
 const CPK = Object.fromEntries(CP.map((p) => [p.key, p]));
 for (const l of LANGS) for (const p of CP) T[l].slugs[p.key] = p.key === 'about' || !p.group ? p.slugs[l] : `${CPK[p.group].slugs[l]}/${p.slugs[l]}`;
@@ -177,6 +178,13 @@ const legalBody = (kind) => (lang) => {
     const mail = site.email ? `<br>${esc(t.contact.email)}: <a href="mailto:${esc(site.email)}">${esc(site.email)}</a>` : '';
     return `<section class="wrap"><h1>${esc(t.legal.imprintTitle)}</h1><p><strong>${esc(o.legalName)}</strong><br>${esc(o.address || '')}<br>${esc(o.taxId || '')}${tel}${mail}</p><p>${esc(t.legal.imprintBrand.replace('{name}', site.name))}</p></section>`;
   }
+  const pol = kind === 'privacy' && privacy[lang];
+  if (pol && o.legalName) {
+    const vars = { company: o.legalName, taxId: o.taxId, address: o.address, email: site.email, phone: o.phone };
+    const fill = (x) => esc(x.replace(/\{(\w+)\}/g, (m, k) => vars[k] || m));
+    const secs = pol.sections.map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((x) => `<p>${fill(x)}</p>`).join('')}`).join('\n');
+    return `<section class="wrap legal"><h1>${esc(t.legal.privacyTitle)}</h1>${secs}<p>${esc(pol.updatedLabel)}: ${esc(fmtDate(privacy.updated, lang))}</p></section>`;
+  }
   return `<section class="wrap"><h1>${esc(t.legal[kind + 'Title'])}</h1><p>${esc(t.legal[kind + 'Text'])}</p></section>`;
 };
 
@@ -208,7 +216,7 @@ function layout(lang, page, { isRoot = false } = {}) {
   const t = T[lang];
   const canonical = `${base}${urlOf(lang, page)}`;
   const alternates = LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${base}${urlOf(l, page)}">`).join('\n')
-    + `\n<link rel="alternate" hreflang="x-default" href="${base}${page === 'home' ? '/' : urlOf('en', page)}">`;
+    + `\n<link rel="alternate" hreflang="x-default" href="${base}${urlOf('en', page)}">`;
   const navLabel = (p) => t.nav[p] || loc(CPK[p].nav, lang);
   const cur = CPK[page] && CPK[page].group ? CPK[page].group : page;
   const sub = (p) => { const kids = CP.filter((c) => c.group === p); return kids.length ? `<ul class="sub">${kids.map((c) => `<li><a href="${urlOf(lang, c.key)}"${c.key === page ? ' aria-current="page"' : ''}>${esc(loc(c.title, lang))}</a></li>`).join('')}</ul>` : ''; };
@@ -285,7 +293,7 @@ fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${LANGS.flatMap((lang) => PAGES.filter((p) => site.preview || indexable(p)).map((page) => `<url><loc>${base}${urlOf(lang, page)}</loc>
-${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${base}${urlOf(l, page)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${base}${page === 'home' ? '/' : urlOf('en', page)}"/></url>`)).join('\n')}
+${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${base}${urlOf(l, page)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${base}${urlOf('en', page)}"/></url>`)).join('\n')}
 </urlset>
 `;
 write('sitemap.xml', sitemap);

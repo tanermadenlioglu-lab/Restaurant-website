@@ -189,3 +189,6 @@ body { font-weight: 400; letter-spacing: .005em; }
 .nav .sub a { display: block; padding: .5rem .8rem; border-radius: .4rem; border: 0; }
 .nav .sub a:hover { background: var(--cream); transform: none; }
 @media (max-width: 760px) { .nav .sub { display: none !important; } }
+
+.legal h2 { font-size: 1.4rem; margin: 2rem 0 .5rem; }
+.legal p { max-width: 46rem; }
