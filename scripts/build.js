@@ -216,7 +216,7 @@ function layout(lang, page, { isRoot = false } = {}) {
   const t = T[lang];
   const canonical = `${base}${urlOf(lang, page)}`;
   const alternates = LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${base}${urlOf(l, page)}">`).join('\n')
-    + `\n<link rel="alternate" hreflang="x-default" href="${base}${page === 'home' ? '/' : urlOf('en', page)}">`;
+    + `\n<link rel="alternate" hreflang="x-default" href="${base}${urlOf('en', page)}">`;
   const navLabel = (p) => t.nav[p] || loc(CPK[p].nav, lang);
   const cur = CPK[page] && CPK[page].group ? CPK[page].group : page;
   const sub = (p) => { const kids = CP.filter((c) => c.group === p); return kids.length ? `<ul class="sub">${kids.map((c) => `<li><a href="${urlOf(lang, c.key)}"${c.key === page ? ' aria-current="page"' : ''}>${esc(loc(c.title, lang))}</a></li>`).join('')}</ul>` : ''; };
@@ -293,7 +293,7 @@ fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { recursive: true
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${LANGS.flatMap((lang) => PAGES.filter((p) => site.preview || indexable(p)).map((page) => `<url><loc>${base}${urlOf(lang, page)}</loc>
-${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${base}${urlOf(l, page)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${base}${page === 'home' ? '/' : urlOf('en', page)}"/></url>`)).join('\n')}
+${LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${base}${urlOf(l, page)}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${base}${urlOf('en', page)}"/></url>`)).join('\n')}
 </urlset>
 `;
 write('sitemap.xml', sitemap);
