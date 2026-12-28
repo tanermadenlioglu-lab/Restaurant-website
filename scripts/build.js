@@ -89,8 +89,14 @@ function gallery(lang) {
   const r = site.renderings || [];
   if (!r.length) return '';
   const t = T[lang];
-  return `<section class="wrap gallery"><h2>${esc(t.gallery.title)}</h2><div class="gal">${r.map((src) =>
-    `<figure><img src="${esc(src)}" alt="${esc(t.gallery.alt)}" loading="lazy"><figcaption>${esc(t.hero.visual)}${site.renderingCredit ? ' · ' + esc(site.renderingCredit) : ''}</figcaption></figure>`).join('')}</div></section>`;
+  return `<section class="hz" data-hz><div class="hz-stick"><div class="hz-track"><h2 class="hz-title">${esc(t.gallery.title)}</h2>${r.map((src) =>
+    `<figure><img src="${esc(src)}" alt="${esc(t.gallery.alt)}" loading="lazy"><figcaption>${esc(t.hero.visual)}${site.renderingCredit ? ' · ' + esc(site.renderingCredit) : ''}</figcaption></figure>`).join('')}</div></div></section>`;
+}
+
+function marquee(lang) {
+  const names = menu.categories.flatMap((c) => c.items.map((i) => loc(i.name, lang))).slice(0, 12);
+  const row = names.map((n) => `<span>${esc(n)}</span>`).join('<span class="dot">·</span>');
+  return `<div class="marquee" aria-hidden="true"><div>${row}<span class="dot">·</span>${row}<span class="dot">·</span></div></div>`;
 }
 
 function mapBlock(lang) {
@@ -107,15 +113,17 @@ function homeBody(lang) {
   const opening = site.showOpeningNotice ? `<p class="opening">${esc(t.hero.opening.replace('{date}', fmtDate(site.openingDate, lang)))}</p>` : '';
   const hero = `<div class="hero-img placeholder" aria-hidden="true">${site.heroImage ? `<img class="silhouette" src="${esc(site.heroImage)}" alt="" fetchpriority="high">` : ''}</div>${site.heroImage && site.heroIsVisualisation ? `<span class="vis-badge">${esc(t.hero.visual)}${site.renderingCredit ? ' · ' + esc(site.renderingCredit) : ''}</span>` : ''}`;
   return `<section class="hero">${hero}<div class="hero-text">
-<h1><span class="logo-word">${esc(site.name)}</span><span class="claim">${esc(site.claim)}</span></h1>
+<h1><span class="logo-word" aria-label="${esc(site.name)}">${[...site.name].map((c, i) => `<span aria-hidden="true" style="--d:${(i * 0.1).toFixed(1)}s">${esc(c)}</span>`).join('')}</span><span class="claim">${esc(site.claim)}</span></h1>
 <p class="where">${esc(site.address.locality)} · ${esc(site.address.municipality)} · Mallorca</p>${opening}
 <div class="btns"><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.hero.reserve)}</a><a class="btn ghost" href="${urlOf(lang, 'menu')}">${esc(t.hero.viewMenu)}</a></div></div></section>
-<section class="wrap"><h2>${esc(t.concept.title)}</h2><p class="lead">${esc(t.concept.text)}</p></section>
+<section class="wrap"><h2>${esc(t.concept.title)}</h2><p class="lead" data-words>${esc(t.concept.text)}</p></section>
 ${gallery(lang)}
 <section class="wrap band kitchen"><h2>${esc(loc(HOME.kitchen.title, lang))}</h2><p class="lead">${esc(loc(HOME.kitchen.text, lang))}</p>
 <ul class="tiles">${HOME.kitchen.tiles.map((x) => `<li><a class="lift" href="${urlOf(lang, 'menu')}"><img src="${esc(x.img)}" alt="" loading="lazy"><span class="tt">${esc(loc(x.t, lang))}</span><span class="td">${esc(loc(x.d, lang))}</span></a></li>`).join('')}</ul>
 <p><a class="btn ghost" href="${urlOf(lang, 'menu')}">${esc(t.preview.cta)}</a></p></section>
+${marquee(lang)}
 ${cardGrid(lang, 'experiences')}
+<section class="para" aria-hidden="true"><img src="/assets/renderings/terrasse-1-1600.webp" alt="" loading="lazy" data-para><p>${esc(site.claim)}</p></section>
 <section class="wrap" id="takeaway"${sil('takeaway')}><h2>${esc(t.takeaway.title)}</h2><p>${esc(t.takeaway.text)}</p><p><strong>${esc(t.takeaway.note)}</strong></p>${waButtons(lang)}</section>
 <section class="wrap grid2"${sil('contact')}><div><h2>${esc(t.hours.title)}</h2>${hoursTable(lang)}</div><div><h2>${esc(t.contact.title)}</h2>${contactBlock(lang)}<p><a class="btn primary" href="${esc(reserveHref(lang))}"${ext(reserveHref(lang))}>${esc(t.nav.reserve)}</a></p></div></section>
 <section class="wrap">${mapBlock(lang)}</section>
@@ -272,6 +280,15 @@ ${BODIES[page](lang)}
 <a class="wa" href="${esc(waHref(lang, 'takeaway'))}"${ext(waHref(lang, 'takeaway'))}>WhatsApp · ${esc(t.takeaway.title)}</a>
 </nav>
 <script>document.querySelectorAll('.map button').forEach(function(btn){btn.addEventListener('click',function(){var m=btn.closest('.map');var f=document.createElement('iframe');f.src=m.dataset.src;f.title='Google Maps';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';m.innerHTML='';m.appendChild(f);m.classList.add('loaded')})});</script>
+<script>(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var d=document;d.documentElement.classList.add('fx');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+d.querySelectorAll('main section > h2, .tiles li, .cards li, .faq details, .grid2 > div, .area .grid2 > div').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=((i%4)*0.1)+'s';io.observe(el)});
+var w=d.querySelector('[data-words]'),ws=[];if(w){w.innerHTML=w.textContent.split(' ').map(function(x){return '<span class="w">'+x.replace(/[<&]/g,'')+'</span>'}).join(' ');ws=[].slice.call(w.querySelectorAll('.w'))}
+var pi=d.querySelector('[data-para]'),hz=d.querySelector('[data-hz]'),tr=hz&&hz.querySelector('.hz-track'),mob=matchMedia('(max-width: 760px)');
+function f(){var H=innerHeight;if(pi){var r=pi.parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<H)pi.style.transform='translate3d(0,'+((r.top-H/2)*-.25)+'px,0)'}
+if(w){var b=w.getBoundingClientRect(),k=Math.min(1,Math.max(0,(H*.9-b.top)/(b.height+H*.35)));ws.forEach(function(x,i){x.classList.toggle('on',i<k*ws.length+1)})}
+if(tr&&!mob.matches){var h=hz.getBoundingClientRect(),q=Math.min(1,Math.max(0,-h.top/(h.height-H)));tr.style.transform='translate3d('+(-q*Math.max(0,tr.scrollWidth-innerWidth))+'px,0,0)'}}
+addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()})();</script>
 <script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('kalimera-lang',a.dataset.lang)}catch(e){}})});</script>
 </body>
 </html>
