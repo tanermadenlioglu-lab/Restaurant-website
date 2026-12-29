@@ -24,6 +24,7 @@ const indexable = (page) => !site.preview && (!site.indexPages || site.indexPage
 const openingText = (lang) => site.showOpeningNotice ? T[lang].hero.opening.replace('{date}', fmtDate(site.openingDate, lang)) : '';
 const DAY_CODES = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
 const base = site.baseUrl.replace(/\/$/, '');
+const CSS_V = require('crypto').createHash('md5').update(fs.readFileSync(path.join(ROOT, 'assets/style.css'))).digest('hex').slice(0, 8);
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const loc = (obj, lang) => (obj && (obj[lang] ?? obj.en)) || '';
@@ -253,7 +254,7 @@ ${alternates}
 <meta property="og:locale" content="${t.locale}">
 <meta name="theme-color" content="#2f4a3a">
 <link rel="preload" href="/assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=3">
+<link rel="stylesheet" href="/assets/style.css?v=${CSS_V}">
 ${page === 'home' || page === 'contact' ? `<script type="application/ld+json">${jsonLd(lang)}</script>\n` : ''}${detect}
 </head>
 <body>
@@ -327,6 +328,11 @@ write('.htaccess', [
   `RewriteRule ^ ${base}%{REQUEST_URI} [L,R=301]`,
   'ErrorDocument 404 /404.html',
   'AddType image/webp .webp',
+  '<IfModule mod_headers.c>',
+  '  <FilesMatch "\\.(html|xml|txt)$">',
+  '    Header set Cache-Control "no-cache"',
+  '  </FilesMatch>',
+  '</IfModule>',
   ...(site.preview ? ['<IfModule mod_headers.c>', '  Header set X-Robots-Tag "noindex, nofollow"', '</IfModule>'] : []),
 ].join('\n') + '\n');
 write('robots.txt', site.preview ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${base}/sitemap.xml\n`);
